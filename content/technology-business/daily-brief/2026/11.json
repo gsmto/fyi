@@ -2,8 +2,189 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-11",
-  "updatedAt": "2026-11-28T01:02:22Z",
+  "updatedAt": "2026-11-29T01:05:24Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-11-29",
+      "collectionId": "daily-brief",
+      "date": "2026-11-29",
+      "title": "最新资讯｜2026-11-29",
+      "summary": "关注MCP参考服务器安全修复、HFE可靠性研究、美国黑五线上支出、Hy4 flash本地部署约束，以及Team Cherry的独立发行布局。",
+      "analysis": "周末优先保留有一手资料与实质变化的事件：最新消费数据为11月28日，其余补收近期未归档内容，明确原始日期。工程实践重点是工具执行边界、重复运行可靠性和真实部署成本。",
+      "rawText": "# 最新资讯｜2026-11-29\n\n截至2026年11月29日北京时间晨间，精选5条。黑五数据为11月28日新公布；其余补收最近一周本栏目未收录的重要事件，分别注明日期，不将周末转载当作首次发布。\n\n## 1. MCP参考服务器修复安全缺陷：只读工具也需检查执行边界\n\n11月27日发布，近7天补收：MCP Servers v2.6.0修复三个参考服务器的8项漏洞，并补完前版两项修复。Git服务器的特定LFS配置可让包括git_status在内的操作运行仓库指定程序，修复还涉及凭据遮盖、环境变量展开和仓库边界；这些问题不等于MCP协议或所有MCP产品都有同样漏洞。\n\n**为什么值得关注：接入仓库、文件和持久记忆的智能体不能仅按工具名称判断风险。应按包核对Git／Fetch 2026.11.27、Memory 2.2.2及Windows Filesystem 2.4.1；日期版npm包需显式迁移，且官方仍承认Windows检查不能捕获操作期间瞬间换回的目录替换。重要性4/5：直接影响工具接入与本地执行安全。**\n\n缺图原因：本次安全公告没有专用图；官方架构图直链请求被拒绝（403），不使用未经确认可访问或无关的配图。\n\n[官方v2.6.0发布说明与受影响版本表](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0)\n\n## 2. DeepMind用HFE测可靠性下限：答对一次不代表重复执行可靠\n\n11月24日原始报告，近7天补收：Humanity’s First Exam以544道文本与图像提示、20类基础能力评测18个模型。前五模型单次准确率达96%—98%，但要求同题族变体和重复运行持续正确的严格指标平均仅85.8%；研究将73%的错误归于视觉感知。该研究限定单轮任务，不能直接当作完整智能体或真实业务的成功率。\n\n**为什么值得关注：开发者应加入重复采样、语义等价变体和视觉边界测试，而不只记录最佳一次结果。数据由研究团队设计与评测，包含Google自家模型，仍需结合独立复现与自己的业务集判断。重要性4/5：为上线验收提供比单次榜单更贴近可靠性的问题框架。**\n\n![HFE官方公开测试题中的多色霓虹字母图片](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-1440x810.png)\n\n图片出处：[官方基准题图，用于测试字母位置与辨色；并非实景新闻照片。](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/)\n\n[Google 11月24日正式公告](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/) · [原始技术报告PDF：方法、结果及局限](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf)\n\n## 3. 美国黑五网购达131亿美元：线上增长仍不能代表整体消费转强\n\n11月28日新公布数据：据Reuters与AP引述Adobe Analytics，11月27日美国黑色星期五线上支出达131亿美元，同比约增11%，超过此前预测。电子、游戏相关商品及日用品受到促销带动；Adobe预测网络星期一线上支出151亿美元、增长6.2%，这是预测而非已完成交易。\n\n**为什么值得关注：它提供电商与科技消费旺季的最新信号，但统计覆盖线上名义金额，不能直接推导扣除通胀后的全零售增长。不同平台的样本与口径有差异，单个促销日也不足以判断长期消费或投资趋势。重要性4/5：最新交易数据有市场参考价值，需等待完整旺季与企业利润验证。**\n\n![AP黑色星期五消费报道配图中的商圈人流](https://dims.apnews.com/dims4/default/ecd5c68/2147483647/strip/true/crop/6475x4317+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7c%2F24%2Fe48649a6cb7218dc6dad0f200d18%2F4ed579cc90eb41808483a9de7bfd36a0)\n\n图片出处：[AP原报道图片；人流照片不代表线上支出统计样本。](https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b)\n\n[Reuters 11月28日：Adobe黑五实际数据与后续预测](https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/) · [AP 11月28日：线上与线下、统计样本差异](https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b)\n\n## 4. Hy4 flash量化部署方案可借SSD运行，64GB内存不等于装下全部权重\n\n补收11月25日的量化部署报道，并于11月29日核对官方模型卡：AngelSlim提供Hy4 flash五种GGUF构建，权重约125.73—156.79GiB。厂商报告64GB M4 Pro Mac mini通过Strata的SSD专家流式加载，在IQ2、MTP k=2、8K上下文设置下解码17.3 token/s；统计为256个生成token、四道提示各自中位数的几何平均。\n\n**为什么值得关注：大MoE本地部署需要同时评估存储带宽、卸载、上下文和量化质量，而不是只看激活参数或内存容量。官方指南仍依赖特定分支，所引llama.cpp PR #32517已关闭且未合并；部署前需确认后续适配，不能把自动生成的通用安装按钮当作已验证配置。重要性4/5：提供可复查的桌面推理路径与明确工程约束，速度为厂商测试。**\n\n![AngelSlim模型卡对Hy4 flash及不同量化构建的厂商评测对比图](https://huggingface.co/AngelSlim/Hy4-flash-GGUF/resolve/main/hy4-flash-gguf-benchmark.png)\n\n图片出处：[厂商特定基准对比；不等于独立复现或所有量化方案质量不变。](https://huggingface.co/AngelSlim/Hy4-flash-GGUF)\n\n[官方量化模型卡：文件大小、测试条件与分支指南](https://huggingface.co/AngelSlim/Hy4-flash-GGUF) · [llama.cpp适配PR #32517当前状态](https://github.com/ggml-org/llama.cpp/pull/32517) · [动点科技11月26日报道：个人设备部署与SSD卸载](https://cn.technode.com/post/2026-11-26/tencent-hy4-flash-gguf-local-deployment/)\n\n## 5. Team Cherry进入独立发行：三款新作与《丝之歌》免费扩展同场亮相\n\n11月27日公告，近7天补收：Team Cherry设立Team Cherry Presents，支持《Blokkan》《Radio Rain》《The Botanist and the Translator》三款PC独立新作，日期均未定。新成员Huy Le将提供技术基础、定制工具与持续支持；《空洞骑士：丝之歌》Sea of Sorrow扩展另确认12月11日免费推出，并公开新预告。\n\n**为什么值得关注：小型成功工作室开始把技术支撑和发行资源用于其他创作者，值得观察其能否形成可持续的独立开发模式。新作仍属公布阶段，预告不能替代成品评测；扩展日期已明确，但本期不推定更远期DLC计划。重要性3/5：有实质作品和技术支持安排的独立发行变化。**\n\n![《丝之歌》Sea of Sorrow免费扩展官方宣传图](https://clan.fastly.steamstatic.com/images/34523478/1dd285331e6891497f51e0e6c6e9988c49628888.png)\n\n图片出处：[同场公布的扩展配图；非Team Cherry Presents三款新作的合集封面。](https://store.steampowered.com/news/app/1030300/view/687523504123283104)\n\n[Team Cherry 11月27日原始公告](https://www.teamcherry.com.au/blog/its-cherry-time) · [《丝之歌》官方Steam扩展公告](https://store.steampowered.com/news/app/1030300/view/687523504123283104)\n\n值得继续跟进：安全修复后的实际版本覆盖、HFE的独立复现、本地推理分支适配，以及促销后消费与利润能否延续。以上为资料核验后的观察，不把厂商测试、销售预测或新作预告当作已验证的长期结果。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-11-29T01:05:24Z（Asia/Shanghai 2026-11-29）；优先检索最近24小时，补充2026-11-23至29日未归档事件；覆盖中英文科技与商业媒体、GitHub发布与PR、官方模型卡、Google原始研究及游戏开发商公告。已读取本栏目近期月档去重，打开HFE论文并核对原文；图片为实际提取的官方或报道HTTPS直链，经公开访问及画面检查。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-11-29-mcp-security",
+          "title": "MCP参考服务器修复安全缺陷：只读工具也需检查执行边界",
+          "category": "软件工程 / 开发工具",
+          "summary": "11月27日发布，近7天补收：MCP Servers v2.6.0修复三个参考服务器的8项漏洞，并补完前版两项修复。Git服务器的特定LFS配置可让包括git_status在内的操作运行仓库指定程序，修复还涉及凭据遮盖、环境变量展开和仓库边界；这些问题不等于MCP协议或所有MCP产品都有同样漏洞。",
+          "analysis": "为什么值得关注：接入仓库、文件和持久记忆的智能体不能仅按工具名称判断风险。应按包核对Git／Fetch 2026.11.27、Memory 2.2.2及Windows Filesystem 2.4.1；日期版npm包需显式迁移，且官方仍承认Windows检查不能捕获操作期间瞬间换回的目录替换。重要性4/5：直接影响工具接入与本地执行安全。",
+          "importance": 4,
+          "tags": [
+            "MCP",
+            "开源",
+            "安全",
+            "Git",
+            "智能体",
+            "开发工具"
+          ],
+          "sources": [
+            {
+              "title": "官方v2.6.0发布说明与受影响版本表",
+              "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图原因：本次安全公告没有专用图；官方架构图直链请求被拒绝（403），不使用未经确认可访问或无关的配图。"
+        },
+        {
+          "id": "daily-brief-2026-11-29-hfe-reliability",
+          "title": "DeepMind用HFE测可靠性下限：答对一次不代表重复执行可靠",
+          "category": "AI / 研究",
+          "summary": "11月24日原始报告，近7天补收：Humanity’s First Exam以544道文本与图像提示、20类基础能力评测18个模型。前五模型单次准确率达96%—98%，但要求同题族变体和重复运行持续正确的严格指标平均仅85.8%；研究将73%的错误归于视觉感知。该研究限定单轮任务，不能直接当作完整智能体或真实业务的成功率。",
+          "analysis": "为什么值得关注：开发者应加入重复采样、语义等价变体和视觉边界测试，而不只记录最佳一次结果。数据由研究团队设计与评测，包含Google自家模型，仍需结合独立复现与自己的业务集判断。重要性4/5：为上线验收提供比单次榜单更贴近可靠性的问题框架。",
+          "importance": 4,
+          "tags": [
+            "Google DeepMind",
+            "HFE",
+            "评测",
+            "可靠性",
+            "多模态",
+            "研究"
+          ],
+          "sources": [
+            {
+              "title": "Google 11月24日正式公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+            },
+            {
+              "title": "原始技术报告PDF：方法、结果及局限",
+              "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.max-1440x810.png",
+              "alt": "HFE官方公开测试题中的多色霓虹字母图片",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+              "caption": "官方基准题图，用于测试字母位置与辨色；并非实景新闻照片。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-11-29-black-friday-online",
+          "title": "美国黑五网购达131亿美元：线上增长仍不能代表整体消费转强",
+          "category": "财经 / 科技商业",
+          "summary": "11月28日新公布数据：据Reuters与AP引述Adobe Analytics，11月27日美国黑色星期五线上支出达131亿美元，同比约增11%，超过此前预测。电子、游戏相关商品及日用品受到促销带动；Adobe预测网络星期一线上支出151亿美元、增长6.2%，这是预测而非已完成交易。",
+          "analysis": "为什么值得关注：它提供电商与科技消费旺季的最新信号，但统计覆盖线上名义金额，不能直接推导扣除通胀后的全零售增长。不同平台的样本与口径有差异，单个促销日也不足以判断长期消费或投资趋势。重要性4/5：最新交易数据有市场参考价值，需等待完整旺季与企业利润验证。",
+          "importance": 4,
+          "tags": [
+            "美国消费",
+            "电商",
+            "Adobe Analytics",
+            "Black Friday",
+            "市场"
+          ],
+          "sources": [
+            {
+              "title": "Reuters 11月28日：Adobe黑五实际数据与后续预测",
+              "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+            },
+            {
+              "title": "AP 11月28日：线上与线下、统计样本差异",
+              "url": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://dims.apnews.com/dims4/default/ecd5c68/2147483647/strip/true/crop/6475x4317+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7c%2F24%2Fe48649a6cb7218dc6dad0f200d18%2F4ed579cc90eb41808483a9de7bfd36a0",
+              "alt": "AP黑色星期五消费报道配图中的商圈人流",
+              "sourceUrl": "https://apnews.com/article/202af21d2cc7899131eaf7ecbf171b1b",
+              "caption": "AP原报道图片；人流照片不代表线上支出统计样本。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-11-29-hy4-local-quantization",
+          "title": "Hy4 flash量化部署方案可借SSD运行，64GB内存不等于装下全部权重",
+          "category": "AI / 开源与工程",
+          "summary": "补收11月25日的量化部署报道，并于11月29日核对官方模型卡：AngelSlim提供Hy4 flash五种GGUF构建，权重约125.73—156.79GiB。厂商报告64GB M4 Pro Mac mini通过Strata的SSD专家流式加载，在IQ2、MTP k=2、8K上下文设置下解码17.3 token/s；统计为256个生成token、四道提示各自中位数的几何平均。",
+          "analysis": "为什么值得关注：大MoE本地部署需要同时评估存储带宽、卸载、上下文和量化质量，而不是只看激活参数或内存容量。官方指南仍依赖特定分支，所引llama.cpp PR #32517已关闭且未合并；部署前需确认后续适配，不能把自动生成的通用安装按钮当作已验证配置。重要性4/5：提供可复查的桌面推理路径与明确工程约束，速度为厂商测试。",
+          "importance": 4,
+          "tags": [
+            "腾讯混元",
+            "AngelSlim",
+            "Hy4 flash",
+            "GGUF",
+            "Strata",
+            "本地模型",
+            "开源",
+            "SSD"
+          ],
+          "sources": [
+            {
+              "title": "官方量化模型卡：文件大小、测试条件与分支指南",
+              "url": "https://huggingface.co/AngelSlim/Hy4-flash-GGUF"
+            },
+            {
+              "title": "llama.cpp适配PR #32517当前状态",
+              "url": "https://github.com/ggml-org/llama.cpp/pull/32517"
+            },
+            {
+              "title": "动点科技11月26日报道：个人设备部署与SSD卸载",
+              "url": "https://cn.technode.com/post/2026-11-26/tencent-hy4-flash-gguf-local-deployment/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://huggingface.co/AngelSlim/Hy4-flash-GGUF/resolve/main/hy4-flash-gguf-benchmark.png",
+              "alt": "AngelSlim模型卡对Hy4 flash及不同量化构建的厂商评测对比图",
+              "sourceUrl": "https://huggingface.co/AngelSlim/Hy4-flash-GGUF",
+              "caption": "厂商特定基准对比；不等于独立复现或所有量化方案质量不变。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-11-29-team-cherry-presents",
+          "title": "Team Cherry进入独立发行：三款新作与《丝之歌》免费扩展同场亮相",
+          "category": "游戏开发 / 行业",
+          "summary": "11月27日公告，近7天补收：Team Cherry设立Team Cherry Presents，支持《Blokkan》《Radio Rain》《The Botanist and the Translator》三款PC独立新作，日期均未定。新成员Huy Le将提供技术基础、定制工具与持续支持；《空洞骑士：丝之歌》Sea of Sorrow扩展另确认12月11日免费推出，并公开新预告。",
+          "analysis": "为什么值得关注：小型成功工作室开始把技术支撑和发行资源用于其他创作者，值得观察其能否形成可持续的独立开发模式。新作仍属公布阶段，预告不能替代成品评测；扩展日期已明确，但本期不推定更远期DLC计划。重要性3/5：有实质作品和技术支持安排的独立发行变化。",
+          "importance": 3,
+          "tags": [
+            "Team Cherry",
+            "独立游戏",
+            "PC",
+            "发行",
+            "游戏开发",
+            "丝之歌",
+            "Sea of Sorrow"
+          ],
+          "sources": [
+            {
+              "title": "Team Cherry 11月27日原始公告",
+              "url": "https://www.teamcherry.com.au/blog/its-cherry-time"
+            },
+            {
+              "title": "《丝之歌》官方Steam扩展公告",
+              "url": "https://store.steampowered.com/news/app/1030300/view/687523504123283104"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://clan.fastly.steamstatic.com/images/34523478/1dd285331e6891497f51e0e6c6e9988c49628888.png",
+              "alt": "《丝之歌》Sea of Sorrow免费扩展官方宣传图",
+              "sourceUrl": "https://store.steampowered.com/news/app/1030300/view/687523504123283104",
+              "caption": "同场公布的扩展配图；非Team Cherry Presents三款新作的合集封面。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-11-28",
       "collectionId": "daily-brief",
