@@ -2,8 +2,112 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-11",
-  "updatedAt": "2026-11-28T01:25:14Z",
+  "updatedAt": "2026-11-29T01:26:17Z",
   "briefs": [
+    {
+      "id": "llm-2026-11-29",
+      "collectionId": "llm",
+      "date": "2026-11-29",
+      "title": "大模型｜2026-11-29",
+      "summary": "补收HFE可靠性评测、AWS语音智能体预览接口，以及OpenAI与苹果硬件诉讼进展；均注明原事件日期。",
+      "analysis": "区分自建评测与独立测试、预览与正式可用、当事人指控与已证实事实；不将旧闻包装成当天发布。",
+      "rawText": "# 大模型｜2026-11-29\n\n过去24小时未核得足够重要且未归档的新增模型／API发布，以下补收近7日内本栏目尚未收录的3条，按重要程度排序并注明原日期。共享用量、Claude Ship、MCP扩展及Grok Bot等已归档消息不重复。\n\n## 1．Google发布HFE：评测模型是否能反复答对简单问题\n\n近7日补收｜11月24日Google DeepMind公布Humanity’s First Exam：544道文字与图像题覆盖20类基础能力，关注多次作答及相近题面的一致性，而非仅看一次成功。技术报告评测18个模型，指出高单次正确率仍可能掩盖可靠性缺口；公开约20%的分层题目与Kaggle榜单，征题活动持续至12月15日。这是Google自建研究评测，并非独立机构排行，选题刻意关注曾暴露的简单错误，不能直接代表全部真实工作流。\n\n为什么值得关注：开发者可在业务回归测试中加入重复运行和题面变体，检查稳定性；单次跑通不应自动视为可长期无人值守。重要性4：直接影响模型与智能体评测方法，不是新Gemini版本发布。\n\n![HFE官方多模态评测样例：要求识别霓虹字母的颜色](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.width-1200.format-webp.webp)\n\n[图片出处](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/)。官方题目样例，非本报告生成图，也不作为真实酒吧现场摄影使用。\n\n[Google官方发布公告（11月24日）](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/)｜[Google DeepMind原始技术报告（11月24日）](https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf)\n\n## 2．AWS Transcribe Turbo公测：语音智能体新增语义轮次检测和逐轮提示\n\n近7日补收｜AWS于11月25日宣布Turbo在美国东部俄亥俄区域公开预览；英语批处理已在多数区域正式可用，含中文的多语言批处理仍为预览，流式首批六种语言不含中文。新增语义轮次检测与运行时ASR提示首发仅限英语，帮助识别用户是否说完，并按每轮问题提供词语和实体上下文。基础模型沿用现有API／SDK；高级功能需显式启用，官方称不额外收费，但不代表整个转写服务免费；预览仅供测试流量。\n\n为什么值得关注：可改善语音智能体被停顿误触发或听错账号等实体的问题；接入时需回归检查日期、号码等输出格式。重要性4：有实质接口与交互能力新增，性能收益仍是厂商测试，其他语言及更多区域开放是后续计划。\n\n缺图：官方公告及接入说明未提供与本次功能对应、可核验的实图直链；不使用通用AWS标识或无关机房照片。\n\n[AWS官方新增公告（11月25日）](https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/)｜[AWS工程师接入说明、语言区域表及预览限制](https://builder.aws.com/content/3MbnTQKvOMxTZQbm34D6XV7hv8q/getting-started-with-amazon-transcribe-turbo-and-voice-agent-features)\n\n## 3．OpenAI反诉苹果，AI硬件竞争延伸至供应链与人才争议\n\n近7日补收｜据路透社11月27日及中文媒体11月28日报道，OpenAI当地时间11月27日在加州联邦法院反诉苹果，指控其窃取机密、阻挠硬件供应商合作并限制人才流动。苹果否认相关指控，并称反诉是在转移原诉争议；本次未核得这些反诉指控已有责任判决。这是诉讼进展，不是新设备上市或双方ChatGPT合作终止公告。\n\n为什么值得关注：争议涉及AI硬件研发所需的人员与制造合作，可能影响竞争布局，但不能把一方诉状当作已证实事实。重要性3：重要公司动态，尚无本条可核验的产品、API或价格变化。\n\n缺图：未核得可公开复用、与本次反诉对应的原始文件图或实景图；中文报道图片有转载限制，不用人物或公司标识凑图。\n\n[Reuters：11月27日反诉报道及苹果回应](https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/)｜[每日经济新闻：11月28日报道](https://m.nbd.com.cn/articles/2026-11-28/4661963.html)\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "生成于2026-11-29T01:26:17Z；Asia/Shanghai 2026-11-29。通过GitHub读取归档规范、catalog、month schema、llm索引及11月全部报告，重点核读最近7日并针对拟收事件全月去重。检索范围为过去24小时，补充11月22—29日OpenAI、Anthropic、Google／DeepMind／Gemini、xAI、Meta及重大头部公司AI动态；检索官方新闻和日志、中英文媒体及研究资料。实际打开Google公告、AWS官方公告与工程师接入说明，核读Google技术报告已下载全文；Reuters正文打开受限，使用其检索返回报道并以实际HTTPS获取的每日经济新闻HTML交叉核对，未获取原始反诉文件。未采纳未读原文的Meta／AMI研究线索及聚合站传闻。HFE样例图片由原公告提取、实际下载HTTP200并目视核验为WebP；原服务器返回application/octet-stream但文件为有效图像。其余条目未取得适合且可复用的事件图片，逐条注明并保留空images。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-11-29-hfe",
+          "title": "Google发布HFE：评测模型是否能反复答对简单问题",
+          "category": "Google",
+          "summary": "近7日补收｜11月24日Google DeepMind公布Humanity’s First Exam：544道文字与图像题覆盖20类基础能力，关注多次作答及相近题面的一致性，而非仅看一次成功。技术报告评测18个模型，指出高单次正确率仍可能掩盖可靠性缺口；公开约20%的分层题目与Kaggle榜单，征题活动持续至12月15日。这是Google自建研究评测，并非独立机构排行，选题刻意关注曾暴露的简单错误，不能直接代表全部真实工作流。",
+          "analysis": "为什么值得关注：开发者可在业务回归测试中加入重复运行和题面变体，检查稳定性；单次跑通不应自动视为可长期无人值守。重要性4：直接影响模型与智能体评测方法，不是新Gemini版本发布。",
+          "importance": 4,
+          "tags": [
+            "Google",
+            "DeepMind",
+            "HFE",
+            "可靠性",
+            "多模态",
+            "评测"
+          ],
+          "sources": [
+            {
+              "title": "Google官方发布公告（11月24日）",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/"
+            },
+            {
+              "title": "Google DeepMind原始技术报告（11月24日）",
+              "url": "https://storage.googleapis.com/deepmind-media/papers/hfe_tech_paper.pdf"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Neon_Sign.width-1200.format-webp.webp",
+              "alt": "HFE官方多模态评测样例：要求识别霓虹字母的颜色",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+              "caption": "官方题目样例，非本报告生成图，也不作为真实酒吧现场摄影使用。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-11-29-transcribe-turbo",
+          "title": "AWS Transcribe Turbo公测：语音智能体新增语义轮次检测和逐轮提示",
+          "category": "其他",
+          "summary": "近7日补收｜AWS于11月25日宣布Turbo在美国东部俄亥俄区域公开预览；英语批处理已在多数区域正式可用，含中文的多语言批处理仍为预览，流式首批六种语言不含中文。新增语义轮次检测与运行时ASR提示首发仅限英语，帮助识别用户是否说完，并按每轮问题提供词语和实体上下文。基础模型沿用现有API／SDK；高级功能需显式启用，官方称不额外收费，但不代表整个转写服务免费；预览仅供测试流量。",
+          "analysis": "为什么值得关注：可改善语音智能体被停顿误触发或听错账号等实体的问题；接入时需回归检查日期、号码等输出格式。重要性4：有实质接口与交互能力新增，性能收益仍是厂商测试，其他语言及更多区域开放是后续计划。",
+          "importance": 4,
+          "tags": [
+            "Amazon",
+            "AWS",
+            "Transcribe Turbo",
+            "语音智能体",
+            "ASR",
+            "公开预览"
+          ],
+          "sources": [
+            {
+              "title": "AWS官方新增公告（11月25日）",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
+            },
+            {
+              "title": "AWS工程师接入说明、语言区域表及预览限制",
+              "url": "https://builder.aws.com/content/3MbnTQKvOMxTZQbm34D6XV7hv8q/getting-started-with-amazon-transcribe-turbo-and-voice-agent-features"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：官方公告及接入说明未提供与本次功能对应、可核验的实图直链；不使用通用AWS标识或无关机房照片。"
+        },
+        {
+          "id": "llm-2026-11-29-openai-apple",
+          "title": "OpenAI反诉苹果，AI硬件竞争延伸至供应链与人才争议",
+          "category": "OpenAI",
+          "summary": "近7日补收｜据路透社11月27日及中文媒体11月28日报道，OpenAI当地时间11月27日在加州联邦法院反诉苹果，指控其窃取机密、阻挠硬件供应商合作并限制人才流动。苹果否认相关指控，并称反诉是在转移原诉争议；本次未核得这些反诉指控已有责任判决。这是诉讼进展，不是新设备上市或双方ChatGPT合作终止公告。",
+          "analysis": "为什么值得关注：争议涉及AI硬件研发所需的人员与制造合作，可能影响竞争布局，但不能把一方诉状当作已证实事实。重要性3：重要公司动态，尚无本条可核验的产品、API或价格变化。",
+          "importance": 3,
+          "tags": [
+            "OpenAI",
+            "Apple",
+            "AI硬件",
+            "供应链",
+            "诉讼"
+          ],
+          "sources": [
+            {
+              "title": "Reuters：11月27日反诉报道及苹果回应",
+              "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+            },
+            {
+              "title": "每日经济新闻：11月28日报道",
+              "url": "https://m.nbd.com.cn/articles/2026-11-28/4661963.html"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：未核得可公开复用、与本次反诉对应的原始文件图或实景图；中文报道图片有转载限制，不用人物或公司标识凑图。"
+        }
+      ]
+    },
     {
       "id": "llm-2026-11-28",
       "collectionId": "llm",
