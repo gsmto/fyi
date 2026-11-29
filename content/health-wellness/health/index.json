@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "collectionId": "health",
-  "updatedAt": "2026-11-28T01:17:26Z",
+  "updatedAt": "2026-11-29T01:21:09.062050Z",
   "shards": [
     {
       "month": "2026-11",
       "path": "2026/11.json",
-      "briefCount": 28,
-      "itemCount": 80,
-      "updatedAt": "2026-11-28T01:17:26Z"
+      "briefCount": 29,
+      "itemCount": 83,
+      "updatedAt": "2026-11-29T01:21:09.062050Z"
     },
     {
       "month": "2026-10",
