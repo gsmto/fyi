@@ -2,8 +2,214 @@
   "schemaVersion": 1,
   "collectionId": "games",
   "month": "2026-11",
-  "updatedAt": "2026-11-28T01:20:55Z",
+  "updatedAt": "2026-11-29T01:18:06.528089Z",
   "briefs": [
+    {
+      "id": "games-2026-11-29",
+      "collectionId": "games",
+      "date": "2026-11-29",
+      "title": "游戏｜2026-11-29",
+      "summary": "《Phantom Echoes》分区定档与《影之刃零》补丁领衔；补收增强版、独立恐怖新作及Switch延期后发售节点。",
+      "analysis": "区分地区日期、提前游玩、正式发售与增强再版；厂商性能规格尚待独立验证。",
+      "rawText": "# 游戏｜2026-11-29\n\n## 今日重点\n\n今天优先关注《Phantom Echoes》新定档与《影之刃零》11月28日补丁；其余为近7日内尚未归档的补收，均列原日期。重要性4表示新作定档或显著影响游玩的更新，3表示值得关注的独立新作或版本升级；分区按主要开发／发行主体，非报道语言。\n\n## 国内\n\n### 《影之刃零》1.0304629：修流程阻塞，调整异常伤害构筑\n\n事件：官网11月26日刊登，明确11月28日发布约7GB补丁；对象为已发售的PC／PS5版。更新修复任务推进、物品与100%收集度等问题，并降低部分场景的显存及内存占用，新增镜头和鼠标锁定控制选项。“泥头车”“舞扇”等异常叠伤也被修正，这是一轮体验与数值修复，不是新DLC。\n\n为什么值得关注：卡任务、追求全收集及使用相关构筑的玩家会直接受影响；性能改善来自开发者说明，仍需各硬件实测。重要性4：直接改变现有单机游玩与构筑。\n\n![《影之刃零》Steam官方商店主图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976)\n\n[图片出处](https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/)。游戏商店美术图；非补丁对比截图。\n\n[S-GAME官方补丁说明](https://pbz.s-game.com/zh-TW/news/patch-notes-1-0304629/)｜[官方微博11月26日全平台推送说明](https://sina.cn/news/detail/5369572995892762.html)｜[Steam官方商店](https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/)\n\n## 国外\n\n### 《想要成为影之实力者！Phantom Echoes》定档：亚洲、日本5月14日\n\n事件：11月28日Aiming公告及亚洲官网更新；PS5、Switch 2、PC（Steam／Epic）计划2027年5月14日在日本及云豹亚洲渠道发售，NIS America北美商店标注5月13日。日本Aiming／Team Caravan开发，NIS America及云豹分区发行；游戏为单人轻度肉鸽动作，四名角色采用不同战斗风格。现为定档与预购阶段，尚未正式发售；支持简繁中文，PS Store数字豪华版另列48小时提前游玩权益。\n\n为什么值得关注：这是明确日期与平台的主机／PC新作，地区日期相差一天，选购时应核对本地商店；提前游玩权益也不能当作全平台正式发售时间。重要性4：具体新作定档及地区差异。\n\n![Phantom Echoes日本官方主视觉](https://www.shadow-garden-pe.jp/wp-content/themes/officialsite/images/common/ogp.jpg)\n\n[图片出处](https://www.shadow-garden-pe.jp/)。官方主视觉；开发中素材。\n\n[Aiming：11月28日正式新闻稿](https://aiming-inc.com/wp-content/uploads/kagepe_261128.pdf)｜[日本游戏官网](https://www.shadow-garden-pe.jp/)｜[云豹简体中文亚洲官网](https://www.cloudedleopardent.com/game/shadow-garden-pe/zh-hans/)｜[NIS America北美商店](https://store.nisamerica.com/products/the-eminence-in-shadow-limited-edition)\n\n### 《尤卡莱莉与无妄巢穴》增强版12月15日推出\n\n近7日补收：英国Playtonic官网标注11月24日，Gematsu于11月25日报道。Yooka-Laylee and the Impossible Lair: Definitive Edition计划12月15日登陆PS5、Switch 2及PC Steam，是2019年横版平台游戏的增强再版，非全新续作。官方说明既有数字版可免费升级；媒体所引发行资料列Switch 2的120帧模式、改善光照和附带内容，均属发售前规格，尚非独立性能验证。\n\n为什么值得关注：平台跳跃爱好者和旧版持有者获得明确升级窗口；各平台权益、账号及实体版条件应查对应商店，不能把免费升级理解为跨平台通用授权。重要性3：旧作有实质增强与明确升级安排。\n\n![Yooka-Laylee and the Impossible Lair原版官方商店美术图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1777472370)\n\n[图片出处](https://store.steampowered.com/app/846870/YookaLaylee_and_the_Impossible_Lair/)。原版游戏美术图；增强版官网图片直链本次返回403，未用原版图证明增强版画质。\n\n[Playtonic官方公告](https://www.playtonicgames.com/news/yooka-laylee-and-the-impossible-lair-definitive-edition-arrives-december-15th/)｜[Gematsu：增强版平台与功能](https://www.gematsu.com/2026/11/yooka-laylee-and-the-impossible-lair-definitive-edition-announced-for-ps5-switch-2-and-pc)｜[原版Steam商店](https://store.steampowered.com/app/846870/YookaLaylee_and_the_Impossible_Lair/)\n\n### 心理恐怖独立游戏《Am I Nima》正式发售\n\n近7日补收：Steam标注11月27日正式发售（UTC上架时刻折合北京时间11月28日）；目前核实平台为PC Windows。加拿大HO! Games制作，并与Outersloth合作发行：玩家在地下室探索物件、组合词语与记忆，设法通过母亲的考验；核心是对话与心理悬疑，而非战斗。商店当前仅列英语；正式版与此前Demo须区分，早期用户好评也不等于成熟媒体共识。\n\n为什么值得关注：把文字组合做成认知与叙事解谜机制，适合关注独立叙事设计的玩家；题材含虐待、自伤等成人内容，英语阅读门槛较高。重要性3：有明确正式发售与独特玩法的独立新作。\n\n![Am I Nima官方商店主图](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195)\n\n[图片出处](https://store.steampowered.com/app/3224600/Am_I_Nima/)。Steam官方游戏美术图。\n\n[Steam官方商店](https://store.steampowered.com/app/3224600/Am_I_Nima/)｜[IGDB开发团队所在地及资料](https://www.igdb.com/games/am-i-nima/presskit)｜[SteamDB：正式版上架时间](https://steamdb.info/app/3224600/depots/)\n\n### 《我们身边的狼》重制版Switch版定于11月29日上线\n\n近7日补收：11月24日Telltale公布Switch版本日期为11月29日，经Nintendo eShop发行；该版此前从10月29日延期以继续改善质量。PS5、Xbox Series、Xbox One和PC版本已先行推出；本次是补齐Switch版本，不是《The Wolf Among Us 2》发售。截止检索，美国eShop页面主体动态内容未能读取，因此只确认公告安排，不宣称此刻在所有地区均已解锁。\n\n为什么值得关注：为掌机玩家提供新的进入时间，但Switch版性能与地区解锁仍待正式实测和本地商店确认；没有据此确认Switch 2原生版日期。重要性3：延期后的明确主机发售节点。\n\n![The Wolf Among Us Remastered官方商店主图](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3884860/80ddd096b6fdd5ab25162251bee4131c78cdf351/header.jpg?t=1793636108)\n\n[图片出处](https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/)。重制版游戏主图，非Switch版性能截图。\n\n[Gematsu：Telltale日期公告](https://www.gematsu.com/2026/11/the-wolf-among-us-remastered-for-switch-launches-november-29)｜[美国Nintendo官方商品页（动态正文读取受限）](https://www.nintendo.com/US/store/products/the-wolf-among-us-remastered-switch/)｜[Steam官方商店（PC已发售口径）](https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/)\n\n后续重点核对《Phantom Echoes》各区商店解锁时间、《影之刃零》补丁实测，以及Switch新增版本的实际表现。厂商性能目标、正式上线和玩家实测分开看；已归档的《丝之歌》扩展与Team Cherry发行消息不重复。\n",
+      "completeness": "full",
+      "sourceConversation": "游戏",
+      "provenance": "生成于2026-11-29T01:17:43Z；Asia/Shanghai 2026-11-29。读取GitHub归档协议、catalog、schema、索引及10—11月逐条去重。检索过去24小时并补查11月22—29日国内外单机、主机、PC与独立游戏；覆盖S-GAME官网、微博官方转载、Aiming PDF（实际下载全文）、日文与云豹中文官网、NIS America商店（直接获取HTML核对5月13日）、Playtonic官网、Steam、Nintendo、Gematsu与中文游戏媒体。云豹官网写明勿复用图片，未使用其图片；采用日方官网主视觉与Steam发布图。5张实际发现的HTTPS图片均下载HTTP200 image/jpeg并核对对应游戏；原补丁图与增强版图返回403，改用注明用途的同游戏官方商店美术图。Nintendo动态正文读取受限，Switch仅写公告计划，未宣称所有地区已可玩。",
+      "score": 4,
+      "items": [
+        {
+          "id": "games-2026-11-29-phantom-echoes-date",
+          "title": "《想要成为影之实力者！Phantom Echoes》定档：亚洲、日本5月14日",
+          "category": "国外",
+          "summary": "事件：11月28日Aiming公告及亚洲官网更新；PS5、Switch 2、PC（Steam／Epic）计划2027年5月14日在日本及云豹亚洲渠道发售，NIS America北美商店标注5月13日。日本Aiming／Team Caravan开发，NIS America及云豹分区发行；游戏为单人轻度肉鸽动作，四名角色采用不同战斗风格。现为定档与预购阶段，尚未正式发售；支持简繁中文，PS Store数字豪华版另列48小时提前游玩权益。",
+          "analysis": "为什么值得关注：这是明确日期与平台的主机／PC新作，地区日期相差一天，选购时应核对本地商店；提前游玩权益也不能当作全平台正式发售时间。重要性4：具体新作定档及地区差异。",
+          "importance": 4,
+          "tags": [
+            "PS5",
+            "Switch 2",
+            "PC",
+            "肉鸽动作",
+            "想要成为影之实力者！Phantom Echoes"
+          ],
+          "sources": [
+            {
+              "title": "Aiming：11月28日正式新闻稿",
+              "url": "https://aiming-inc.com/wp-content/uploads/kagepe_261128.pdf"
+            },
+            {
+              "title": "日本游戏官网",
+              "url": "https://www.shadow-garden-pe.jp/"
+            },
+            {
+              "title": "云豹简体中文亚洲官网",
+              "url": "https://www.cloudedleopardent.com/game/shadow-garden-pe/zh-hans/"
+            },
+            {
+              "title": "NIS America北美商店",
+              "url": "https://store.nisamerica.com/products/the-eminence-in-shadow-limited-edition"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.shadow-garden-pe.jp/wp-content/themes/officialsite/images/common/ogp.jpg",
+              "alt": "Phantom Echoes日本官方主视觉",
+              "sourceUrl": "https://www.shadow-garden-pe.jp/",
+              "caption": "官方主视觉；开发中素材。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-29-pbz-patch",
+          "title": "《影之刃零》1.0304629：修流程阻塞，调整异常伤害构筑",
+          "category": "国内",
+          "summary": "事件：官网11月26日刊登，明确11月28日发布约7GB补丁；对象为已发售的PC／PS5版。更新修复任务推进、物品与100%收集度等问题，并降低部分场景的显存及内存占用，新增镜头和鼠标锁定控制选项。“泥头车”“舞扇”等异常叠伤也被修正，这是一轮体验与数值修复，不是新DLC。",
+          "analysis": "为什么值得关注：卡任务、追求全收集及使用相关构筑的玩家会直接受影响；性能改善来自开发者说明，仍需各硬件实测。重要性4：直接改变现有单机游玩与构筑。",
+          "importance": 4,
+          "tags": [
+            "PC",
+            "PS5",
+            "武侠动作RPG",
+            "影之刃零",
+            "补丁"
+          ],
+          "sources": [
+            {
+              "title": "S-GAME官方补丁说明",
+              "url": "https://pbz.s-game.com/zh-TW/news/patch-notes-1-0304629/"
+            },
+            {
+              "title": "官方微博11月26日全平台推送说明",
+              "url": "https://sina.cn/news/detail/5369572995892762.html"
+            },
+            {
+              "title": "Steam官方商店",
+              "url": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+              "alt": "《影之刃零》Steam官方商店主图",
+              "sourceUrl": "https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/",
+              "caption": "游戏商店美术图；非补丁对比截图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-29-yooka-definitive",
+          "title": "《尤卡莱莉与无妄巢穴》增强版12月15日推出",
+          "category": "国外",
+          "summary": "近7日补收：英国Playtonic官网标注11月24日，Gematsu于11月25日报道。Yooka-Laylee and the Impossible Lair: Definitive Edition计划12月15日登陆PS5、Switch 2及PC Steam，是2019年横版平台游戏的增强再版，非全新续作。官方说明既有数字版可免费升级；媒体所引发行资料列Switch 2的120帧模式、改善光照和附带内容，均属发售前规格，尚非独立性能验证。",
+          "analysis": "为什么值得关注：平台跳跃爱好者和旧版持有者获得明确升级窗口；各平台权益、账号及实体版条件应查对应商店，不能把免费升级理解为跨平台通用授权。重要性3：旧作有实质增强与明确升级安排。",
+          "importance": 3,
+          "tags": [
+            "PS5",
+            "Switch 2",
+            "PC",
+            "平台跳跃",
+            "Yooka-Laylee and the Impossible Lair"
+          ],
+          "sources": [
+            {
+              "title": "Playtonic官方公告",
+              "url": "https://www.playtonicgames.com/news/yooka-laylee-and-the-impossible-lair-definitive-edition-arrives-december-15th/"
+            },
+            {
+              "title": "Gematsu：增强版平台与功能",
+              "url": "https://www.gematsu.com/2026/11/yooka-laylee-and-the-impossible-lair-definitive-edition-announced-for-ps5-switch-2-and-pc"
+            },
+            {
+              "title": "原版Steam商店",
+              "url": "https://store.steampowered.com/app/846870/YookaLaylee_and_the_Impossible_Lair/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1777472370",
+              "alt": "Yooka-Laylee and the Impossible Lair原版官方商店美术图",
+              "sourceUrl": "https://store.steampowered.com/app/846870/YookaLaylee_and_the_Impossible_Lair/",
+              "caption": "原版游戏美术图；增强版官网图片直链本次返回403，未用原版图证明增强版画质。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-29-am-i-nima",
+          "title": "心理恐怖独立游戏《Am I Nima》正式发售",
+          "category": "国外",
+          "summary": "近7日补收：Steam标注11月27日正式发售（UTC上架时刻折合北京时间11月28日）；目前核实平台为PC Windows。加拿大HO! Games制作，并与Outersloth合作发行：玩家在地下室探索物件、组合词语与记忆，设法通过母亲的考验；核心是对话与心理悬疑，而非战斗。商店当前仅列英语；正式版与此前Demo须区分，早期用户好评也不等于成熟媒体共识。",
+          "analysis": "为什么值得关注：把文字组合做成认知与叙事解谜机制，适合关注独立叙事设计的玩家；题材含虐待、自伤等成人内容，英语阅读门槛较高。重要性3：有明确正式发售与独特玩法的独立新作。",
+          "importance": 3,
+          "tags": [
+            "PC",
+            "Windows",
+            "心理恐怖",
+            "叙事解谜",
+            "Am I Nima"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方商店",
+              "url": "https://store.steampowered.com/app/3224600/Am_I_Nima/"
+            },
+            {
+              "title": "IGDB开发团队所在地及资料",
+              "url": "https://www.igdb.com/games/am-i-nima/presskit"
+            },
+            {
+              "title": "SteamDB：正式版上架时间",
+              "url": "https://steamdb.info/app/3224600/depots/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
+              "alt": "Am I Nima官方商店主图",
+              "sourceUrl": "https://store.steampowered.com/app/3224600/Am_I_Nima/",
+              "caption": "Steam官方游戏美术图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-29-wolf-switch",
+          "title": "《我们身边的狼》重制版Switch版定于11月29日上线",
+          "category": "国外",
+          "summary": "近7日补收：11月24日Telltale公布Switch版本日期为11月29日，经Nintendo eShop发行；该版此前从10月29日延期以继续改善质量。PS5、Xbox Series、Xbox One和PC版本已先行推出；本次是补齐Switch版本，不是《The Wolf Among Us 2》发售。截止检索，美国eShop页面主体动态内容未能读取，因此只确认公告安排，不宣称此刻在所有地区均已解锁。",
+          "analysis": "为什么值得关注：为掌机玩家提供新的进入时间，但Switch版性能与地区解锁仍待正式实测和本地商店确认；没有据此确认Switch 2原生版日期。重要性3：延期后的明确主机发售节点。",
+          "importance": 3,
+          "tags": [
+            "Switch",
+            "PS5",
+            "Xbox Series",
+            "Xbox One",
+            "PC",
+            "叙事冒险",
+            "The Wolf Among Us Remastered"
+          ],
+          "sources": [
+            {
+              "title": "Gematsu：Telltale日期公告",
+              "url": "https://www.gematsu.com/2026/11/the-wolf-among-us-remastered-for-switch-launches-november-29"
+            },
+            {
+              "title": "美国Nintendo官方商品页（动态正文读取受限）",
+              "url": "https://www.nintendo.com/US/store/products/the-wolf-among-us-remastered-switch/"
+            },
+            {
+              "title": "Steam官方商店（PC已发售口径）",
+              "url": "https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3884860/80ddd096b6fdd5ab25162251bee4131c78cdf351/header.jpg?t=1793636108",
+              "alt": "The Wolf Among Us Remastered官方商店主图",
+              "sourceUrl": "https://store.steampowered.com/app/3884860/The_Wolf_Among_Us_Remastered/",
+              "caption": "重制版游戏主图，非Switch版性能截图。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "games-2026-11-28",
       "collectionId": "games",
