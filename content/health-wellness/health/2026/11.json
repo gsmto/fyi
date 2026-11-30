@@ -2,8 +2,114 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-11",
-  "updatedAt": "2026-11-29T01:21:09.062050Z",
+  "updatedAt": "2026-11-30T01:24:33Z",
   "briefs": [
+    {
+      "id": "health-2026-11-30",
+      "collectionId": "health",
+      "date": "2026-11-30",
+      "title": "健康｜2026-11-30",
+      "summary": "精选 3 条：UNAIDS 服务可及性年度报告、肥胖分类与失智风险队列研究、乳腺摄影动脉钙化通知随机试验。",
+      "analysis": "24 小时内的重要可靠新增有限，补收 11 月 24 日和 25 日尚未归档的权威报告与研究；严格区分项目监测、观察性关联和会议初步随机试验。",
+      "rawText": "# 健康｜2026-11-30\n\n# 今日 Top 3\n\n检索截止北京时间 2026-11-30 09:24。以最近 24 小时新增为主，并核对最近 7 天未收录内容；今日符合标准的即时消息有限，以下明确标注两条补收。内容为新闻与一般健康科普。\n\n## 0. UNAIDS 年度报告：预防服务与资金缺口值得警惕\n\n**日期：2026-11-24｜类别：医学｜重要性：4/5**（全球权威年度报告揭示预防服务可及性和持续融资的重要变化。）\n\n![UNAIDS《2026 全球艾滋病进展报告》官方封面：Ending AIDS Starts With Access](https://www.unaids.org/sites/default/files/styles/large/public/2026-11/Screenshot%202026-11-24%20114126.png?itok=ldIC1DIq)\n\n*图片出处：[UNAIDS 官方报告封面；用于识别报告，不是研究数据图。](https://www.unaids.org/en/resources/documents/2026/2026-WAD-report)*\n\nUNAIDS 11 月 24 日发布《2026 全球艾滋病进展报告》，本条为近 7 天未收录信息补充。报告称，2025 年中低收入国家可用的 HIV 资源比此前一年减少逾 10 亿美元；在提供数据的国家中，口服暴露前预防（PrEP）覆盖人数较 2024 年减少约 44.6 万。证据来自年度监测、国家项目数据与估计，并非随机试验；国家覆盖不完整，资金变化的疾病后果存在时间滞后，不能据此计算个人感染风险。\n\n为什么值得关注：公共卫生进展取决于检测、预防和连续治疗能否真正到达人群，不能只看新技术问世。适用于理解全球服务可及性与卫生投入趋势，不意味着各国或中国均出现同样幅度变化。\n\n来源：[UNAIDS：2026 全球艾滋病进展报告（11 月 24 日）](https://www.unaids.org/en/resources/documents/2026/2026-WAD-report)；[UNAIDS：年度报告官方新闻稿与项目数据说明](https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/20261124_PR_GAU26_report)。\n\n## 1. 肥胖与失智风险研究：体重之外，还需看腰围与代谢状况\n\n**日期：2026-11-25｜类别：减重｜重要性：3/5**（较大规模中英人群研究与长期体重管理有关，但属于风险分层关联证据。）\n\n11 月 25 日在线发表于《Neurology》的中英老龄队列研究，比较只用 BMI 与加入腰高比、肥胖相关疾病的 EASO 分类，本条为近 7 天补收。研究共涉及 18,944 人，其中 17,617 人进入失智分析；中国与英国队列中位随访分别为 8.2 年、11.5 年。以“体重正常且无相关合并症”为参照，EASO 分类下的肥胖组失智风险较高，合并风险比为 1.93（95% 置信区间 1.50—2.48）；参照组改变时结论也会变化，不能把该数值当作肥胖本身的因果效应。证据为同行评审观察性队列分析，失智识别部分依赖自报或算法、体重状态主要取自基线，仍可能有混杂和反向因果。\n\n为什么值得关注：体重管理应关注长期代谢健康、体脂分布与功能，而非只追求秤上数字。该研究未检验减重是否预防失智，也不支持老年人为了“降低风险”而增重或快速节食；安全、可持续的管理仍需结合营养与肌肉保留。\n\n配图：未找到已确认可公开访问且与这项研究直接对应的合适图片直链；不以泛用脑部或减肥图片代替研究图。\n\n来源：[原始研究：Implications of EASO’s New Obesity Definition Across Aging Cohorts](https://www.neurology.org/doi/10.1212/WNL.0000000000218865)；[美国神经病学学会：BMI 可能遗漏的肥胖相关失智风险](https://www.aan.com/PressRoom/Home/PressRelease/5381)。\n\n## 2. 乳腺摄影中的动脉钙化通知，提高心血管随访比例\n\n**日期：2026-11-29｜类别：医学｜重要性：3/5**（随机试验提示低负担沟通可改善后续评估，但尚属会议初步证据。）\n\nMount Sinai 11 月 29 日在 RSNA 年会报告一项 277 名女性的人体随机试验；同日发布的机构新闻稿正文署 11 月 30 日。参与者乳腺摄影发现乳房动脉钙化（BAC），且无重大心脏不良事件史；强化通知包含风险解释、就医建议及转诊入口。6 个月内，强化通知组 48/136 人（35.3%）咨询医务人员，标准通知组为 19/141 人（13.5%）；此前未诊断的冠状动脉疾病检出分别为 11 例和 1 例。证据仍为会议初步结果、主要由机构新闻稿披露，样本小且通知与转诊捆绑，尚未证明能减少心梗或死亡。\n\n为什么值得关注：既有检查结果的清晰解释，可能帮助有相关发现的人进入适当的风险评估流程。适用范围是已检出 BAC 的女性；BAC 不等于确诊冠状动脉狭窄，本研究也不构成面向所有女性加做心脏检查的建议。\n\n配图：机构新闻稿未提供可确认与该试验对应的合适公开图片直链。\n\n来源：[Mount Sinai 原始机构新闻稿（Newswise 发布）：Mammogram Notification and Coronary Artery Disease](https://www.newswise.com/articles/mount-sinai-study-finds-mammogram-notification-can-help-detect-previously-undiagnosed-coronary-artery-disease)。",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "生成于 2026-11-30T01:24:33Z；日期时区 Asia/Shanghai。检索覆盖最近24小时，并回溯2026-11-24至2026-11-30未收录事件；已读取本栏目近期归档去重。覆盖 WHO、UNAIDS、国家卫健委、医学期刊原始研究与机构公告，原始论文摘要和学会说明交叉核对；图片在本次检索中实际打开并确认公开可访问。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-11-30-unaids-access",
+          "title": "UNAIDS 年度报告：预防服务与资金缺口值得警惕",
+          "category": "医学",
+          "eventDate": "2026-11-24",
+          "summary": "UNAIDS 11 月 24 日发布《2026 全球艾滋病进展报告》，本条为近 7 天未收录信息补充。报告称，2025 年中低收入国家可用的 HIV 资源比此前一年减少逾 10 亿美元；在提供数据的国家中，口服暴露前预防（PrEP）覆盖人数较 2024 年减少约 44.6 万。证据来自年度监测、国家项目数据与估计，并非随机试验；国家覆盖不完整，资金变化的疾病后果存在时间滞后，不能据此计算个人感染风险。",
+          "analysis": "为什么值得关注：公共卫生进展取决于检测、预防和连续治疗能否真正到达人群，不能只看新技术问世。适用于理解全球服务可及性与卫生投入趋势，不意味着各国或中国均出现同样幅度变化。",
+          "importance": 4,
+          "importanceReason": "全球权威年度报告揭示预防服务可及性和持续融资的重要变化。",
+          "tags": [
+            "UNAIDS",
+            "HIV",
+            "公共卫生",
+            "服务可及性",
+            "年度报告"
+          ],
+          "sources": [
+            {
+              "title": "UNAIDS：2026 全球艾滋病进展报告（11 月 24 日）",
+              "url": "https://www.unaids.org/en/resources/documents/2026/2026-WAD-report"
+            },
+            {
+              "title": "UNAIDS：年度报告官方新闻稿与项目数据说明",
+              "url": "https://www.unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/november/20261124_PR_GAU26_report"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.unaids.org/sites/default/files/styles/large/public/2026-11/Screenshot%202026-11-24%20114126.png?itok=ldIC1DIq",
+              "alt": "UNAIDS《2026 全球艾滋病进展报告》官方封面：Ending AIDS Starts With Access",
+              "sourceUrl": "https://www.unaids.org/en/resources/documents/2026/2026-WAD-report",
+              "caption": "UNAIDS 官方报告封面；用于识别报告，不是研究数据图。"
+            }
+          ]
+        },
+        {
+          "id": "health-2026-11-30-obesity-dementia",
+          "title": "肥胖与失智风险研究：体重之外，还需看腰围与代谢状况",
+          "category": "减重",
+          "eventDate": "2026-11-25",
+          "summary": "11 月 25 日在线发表于《Neurology》的中英老龄队列研究，比较只用 BMI 与加入腰高比、肥胖相关疾病的 EASO 分类，本条为近 7 天补收。研究共涉及 18,944 人，其中 17,617 人进入失智分析；中国与英国队列中位随访分别为 8.2 年、11.5 年。以“体重正常且无相关合并症”为参照，EASO 分类下的肥胖组失智风险较高，合并风险比为 1.93（95% 置信区间 1.50—2.48）；参照组改变时结论也会变化，不能把该数值当作肥胖本身的因果效应。证据为同行评审观察性队列分析，失智识别部分依赖自报或算法、体重状态主要取自基线，仍可能有混杂和反向因果。",
+          "analysis": "为什么值得关注：体重管理应关注长期代谢健康、体脂分布与功能，而非只追求秤上数字。该研究未检验减重是否预防失智，也不支持老年人为了“降低风险”而增重或快速节食；安全、可持续的管理仍需结合营养与肌肉保留。",
+          "importance": 3,
+          "importanceReason": "较大规模中英人群研究与长期体重管理有关，但属于风险分层关联证据。",
+          "tags": [
+            "肥胖",
+            "体重管理",
+            "BMI",
+            "EASO",
+            "失智",
+            "观察性研究"
+          ],
+          "sources": [
+            {
+              "title": "原始研究：Implications of EASO’s New Obesity Definition Across Aging Cohorts",
+              "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000218865"
+            },
+            {
+              "title": "美国神经病学学会：BMI 可能遗漏的肥胖相关失智风险",
+              "url": "https://www.aan.com/PressRoom/Home/PressRelease/5381"
+            }
+          ],
+          "images": [],
+          "imageNote": "未找到已确认可公开访问且与这项研究直接对应的合适图片直链；不以泛用脑部或减肥图片代替研究图。"
+        },
+        {
+          "id": "health-2026-11-30-bac-notification",
+          "title": "乳腺摄影中的动脉钙化通知，提高心血管随访比例",
+          "category": "医学",
+          "eventDate": "2026-11-29",
+          "summary": "Mount Sinai 11 月 29 日在 RSNA 年会报告一项 277 名女性的人体随机试验；同日发布的机构新闻稿正文署 11 月 30 日。参与者乳腺摄影发现乳房动脉钙化（BAC），且无重大心脏不良事件史；强化通知包含风险解释、就医建议及转诊入口。6 个月内，强化通知组 48/136 人（35.3%）咨询医务人员，标准通知组为 19/141 人（13.5%）；此前未诊断的冠状动脉疾病检出分别为 11 例和 1 例。证据仍为会议初步结果、主要由机构新闻稿披露，样本小且通知与转诊捆绑，尚未证明能减少心梗或死亡。",
+          "analysis": "为什么值得关注：既有检查结果的清晰解释，可能帮助有相关发现的人进入适当的风险评估流程。适用范围是已检出 BAC 的女性；BAC 不等于确诊冠状动脉狭窄，本研究也不构成面向所有女性加做心脏检查的建议。",
+          "importance": 3,
+          "importanceReason": "随机试验提示低负担沟通可改善后续评估，但尚属会议初步证据。",
+          "tags": [
+            "乳腺摄影",
+            "乳房动脉钙化",
+            "心血管健康",
+            "随机试验",
+            "RSNA",
+            "初步结果"
+          ],
+          "sources": [
+            {
+              "title": "Mount Sinai 原始机构新闻稿（Newswise 发布）：Mammogram Notification and Coronary Artery Disease",
+              "url": "https://www.newswise.com/articles/mount-sinai-study-finds-mammogram-notification-can-help-detect-previously-undiagnosed-coronary-artery-disease"
+            }
+          ],
+          "images": [],
+          "imageNote": "机构新闻稿未提供可确认与该试验对应的合适公开图片直链。"
+        }
+      ]
+    },
     {
       "id": "health-2026-11-29",
       "collectionId": "health",
