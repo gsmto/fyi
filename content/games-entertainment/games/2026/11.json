@@ -2,8 +2,171 @@
   "schemaVersion": 1,
   "collectionId": "games",
   "month": "2026-11",
-  "updatedAt": "2026-11-29T01:18:06.528089Z",
+  "updatedAt": "2026-11-30T01:16:11Z",
   "briefs": [
+    {
+      "id": "games-2026-11-30",
+      "collectionId": "games",
+      "date": "2026-11-30",
+      "title": "游戏｜2026-11-30",
+      "summary": "国内无重要新增；国外4条：马车世界1.9.0、巫师3 5.02、SCS模组提醒与DOA免费周年内容。",
+      "analysis": "近期重点转向既有游戏内容与兼容性，日期回溯至官方原始公告；不以转载时间、促销或预告代替新发布。",
+      "rawText": "# 游戏｜2026-11-30\n\n## 今日重点\n\n本期精选4条：马力欧赛车实质内容更新、《巫师3》存档与模组修复，以及卡车模拟模组生态的新提醒。近24小时重要新增有限，另补收11月24—26日尚未归档的官方更新；不凑满5条，也不重复《影之刃零》《丝之歌》等已收录事件。\n\n## 国内\n\n今日无重要新增。已检索国内单机、主机与PC新作和更新线索，并与近期归档去重；可靠新增不足，不以手游运营、促销、传闻或旧消息填充。\n\n## 国外\n\n### 1．《马力欧赛车世界》1.9.0加入8条重编赛道和2条生存路线\n\n**事件／发布：**2026-11-25（任天堂台湾公告）；11月26日澳洲详解，近7天补收。**平台：**Nintendo Switch 2。\n\n日本任天堂已推出《马力欧赛车世界》1.9.0免费更新：8条既有赛道经过重编，包括改变行驶路线或反向行驶，不应写成8张全新原创地图。生存赛另加Feather Rally、Lucky Cat Rally两条路线，至少完成一条既有生存赛路线后可用。菜单新增近期比赛与对战回放，超过保存上限会先删最旧记录。\n\n**为什么值得关注：**这是能直接改变比赛路线和复盘体验的内容更新，适合已拥有本体的玩家回访。官方提到以后还会增加生存路线，但未给出下一次更新日期。\n\n![任天堂官方马力欧赛车世界1.9.0更新宣传图](https://assets.nintendo.com.au/image/private/f_auto/q_auto/c_scale,w_680/v1795577063/esgd532zvclbc4psku3k)\n\n[图片出处](https://www.nintendo.com/au/news-and-articles/mario-kart-world-update-adds-eight-courses-and-more/)。官方更新图；8条赛道为既有赛道重编。\n\n[任天堂台湾：11月25日免费更新公告](https://www.nintendo.com/tw/topics/article/7BBucwQbGUjKjwGKcSOi)｜[任天堂澳洲：1.9.0赛道、解锁和回放说明](https://www.nintendo.com/au/news-and-articles/mario-kart-world-update-adds-eight-courses-and-more/)\n\n### 2．《巫师3》Remastered 5.02修复模组清空物品与新周目问题\n\n**事件／发布：**2026-11-26，近7天补收。**平台：**PC、PS5、Xbox Series X|S、Nintendo Switch 2。\n\n波兰CD PROJEKT RED已向PC、PS5、Xbox Series X|S与Switch 2推送5.02，修复安装／卸载模组可能清空商人、背包与仓库物品，以及Remastered新周目载入改变物品等级等问题。更新支持32:9画幅，并在PC优化路径追踪／光线重建，在PS5调整V-Sync与VRR；Switch 2另有模组菜单、下载和启动性能修复。部分技能与突变也被削弱，这是现有Remastered版本补丁，不是新DLC。\n\n**为什么值得关注：**使用模组、跨平台存档或新周目的玩家更值得留意；升级前保留存档，旧构筑与模组兼容性需重新核对。官方修复清单不等于本期独立测试，不能把PC渲染功能扩大到所有主机。\n\n![CD PROJEKT RED官方巫师3 Remastered 5.02补丁公告图](https://public.cdn.cdpr.app/common/news/4605cf1503e88b5e28310a300d054bbe_q90_1920x1080_1.png)\n\n[图片出处](https://www.thewitcher.com/au/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live)。原始补丁配图，列明本次适用平台。\n\n[CD PROJEKT RED：11月26日全平台5.02原始补丁说明](https://www.thewitcher.com/au/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live)\n\n### 3．SCS提醒卡车模拟玩家区分传统模组、外部程序与SDK插件\n\n**事件／发布：**2026-11-29 17:00 CET（北京时间11月30日00:00）。**平台：**PC。\n\n捷克SCS Software为《欧洲卡车模拟2》《美国卡车模拟》发布“Think Before You MOD”：通过内置系统加载传统模组，与额外运行启动器、多人工具或修改可执行文件的程序，风险边界不同。Telemetry／Input SDK插件也会在游戏进程内执行第三方代码，安全软件可能将其行为视为来自游戏本身。公告没有点名某个项目，也没有宣布禁用模组或认定AI辅助制作的项目必然不安全。\n\n**为什么值得关注：**持续使用大型模组和外部工具的玩家，应关注作者维护、兼容性与存档备份，而不只看新增功能。这是官方新发布的生态使用提醒，不是已经证实某款模组感染或游戏服务器失陷。\n\n![SCS官方Think Before You MOD公告横幅](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQN-10bkaa_PvbfV4BwOnE5EjEpg37s0f05EgTyr1RSdleWkvoFMjiBY8uH5-PKUj3KgtfEb_l_0f_RcwjQytxEphqlwqcSeFIYjzVV6rUPtA5g7VpZ6K9EntN29kSilO6olEgKQ0LQzrkThC6EDnZCtAMd9OX84JOHmeOHBAjqHHcsf3nW_P06woWC5k/w640-h208/Steam_header_1920x622_Think_Before_You_MOD.jpg)\n\n[图片出处](https://blog.scssoft.com/2026/11/think-before-you-mod.html)。官方原文配图，非某个模组被查实有害的证据。\n\n[SCS Software 11月29日官方原文：Think Before You MOD](https://blog.scssoft.com/2026/11/think-before-you-mod.html)\n\n### 4．《Dead or Alive 6 Last Round》追加免费周年舞台和角色服装\n\n**事件／发布：**2026-11-24，近7天补收。**平台：**PS5、Xbox Series X|S、PC Steam。\n\n日本光荣特库摩／Team NINJA已为PS5、Xbox Series X|S及Steam版推出30周年免费内容更新。包括新舞台“30TH ANNIVERSARY”、霞等10名角色的周年服装、全角色周年眼镜，以及纪念音乐和称号。这里收录的是新增可玩舞台与常规内容，不把同期限时角色试玩和促销当作新游戏发售。\n\n**为什么值得关注：**已在玩本作的用户可以直接体验新增舞台与内容；它也不是下一款《Dead or Alive》正传的发售公告。尚无本期独立性能或平衡评测结论。\n\n![Team NINJA官方DOA30周年免费内容更新图](https://teamninja-studio.com/doa6/lastround/assets/img/news/news_20261124_3.jpg)\n\n[图片出处](https://teamninja-studio.com/doa6/lastround/uk/news/20261124-03.html)。免费内容更新配图，非新正传发售图。\n\n[Team NINJA官方：11月24日免费内容清单与平台](https://teamninja-studio.com/doa6/lastround/uk/news/20261124-03.html)\n\n继续跟进免费内容能否改善长期体验，以及模组、跨平台存档在补丁后的兼容性。试玩、再版、免费更新与正式新作应分别判断；本期未将《怪物猎人 荒野》10月已推出的Switch 2试玩包装为本周首发。\n\n重要性：4分为较大范围的实质内容扩充；3分为影响存档、兼容性或生态使用的重要变化；2分为已确认但受众较窄的内容更新。\n",
+      "completeness": "full",
+      "sourceConversation": "游戏",
+      "provenance": "生成时间：2026-11-30T01:16:11Z；日期时区Asia/Shanghai。主检2026-11-29—11-30国内外单机、主机及PC游戏，补查2026-11-24—11-30；读取本栏目近期11月报告去重。检索中英文游戏媒体、Steam及GitHub线索，核任天堂台湾／澳洲、CD PROJEKT RED、SCS、Team NINJA原始公告。Monster Hunter Wilds试玩核得10月已有官方发布，不收作本周新增；Dawnwalker 1.2核得11月17日，不收；影之刃零、丝之歌等去重。非官方SH3项目主创所在地未可靠核定，未据英文报道推定地区收录。最终4条全部国外，按主要开发／发行主体所在地归类。四张配图均实际HTTPS获取HTTP200、核图像类型及内容。",
+      "score": 3,
+      "items": [
+        {
+          "id": "games-2026-11-30-mario-kart-190",
+          "category": "国外",
+          "title": "《马力欧赛车世界》1.9.0加入8条重编赛道和2条生存路线",
+          "importance": 4,
+          "importanceReason": "免费更新实质扩充广泛玩家可玩的赛道与模式内容。",
+          "eventDate": "2026-11-25（任天堂台湾公告）；11月26日澳洲详解，近7天补收",
+          "platforms": [
+            "Nintendo Switch 2"
+          ],
+          "tags": [
+            "Switch 2",
+            "赛车",
+            "马力欧赛车世界",
+            "免费更新"
+          ],
+          "summary": "日本任天堂已推出《马力欧赛车世界》1.9.0免费更新：8条既有赛道经过重编，包括改变行驶路线或反向行驶，不应写成8张全新原创地图。生存赛另加Feather Rally、Lucky Cat Rally两条路线，至少完成一条既有生存赛路线后可用。菜单新增近期比赛与对战回放，超过保存上限会先删最旧记录。",
+          "analysis": "这是能直接改变比赛路线和复盘体验的内容更新，适合已拥有本体的玩家回访。官方提到以后还会增加生存路线，但未给出下一次更新日期。",
+          "sources": [
+            {
+              "title": "任天堂台湾：11月25日免费更新公告",
+              "url": "https://www.nintendo.com/tw/topics/article/7BBucwQbGUjKjwGKcSOi"
+            },
+            {
+              "title": "任天堂澳洲：1.9.0赛道、解锁和回放说明",
+              "url": "https://www.nintendo.com/au/news-and-articles/mario-kart-world-update-adds-eight-courses-and-more/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.nintendo.com.au/image/private/f_auto/q_auto/c_scale,w_680/v1795577063/esgd532zvclbc4psku3k",
+              "alt": "任天堂官方马力欧赛车世界1.9.0更新宣传图",
+              "sourceUrl": "https://www.nintendo.com/au/news-and-articles/mario-kart-world-update-adds-eight-courses-and-more/",
+              "caption": "官方更新图；8条赛道为既有赛道重编。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-30-witcher-502",
+          "category": "国外",
+          "title": "《巫师3》Remastered 5.02修复模组清空物品与新周目问题",
+          "importance": 3,
+          "importanceReason": "涉及存档、物品及多平台稳定性的实质修复。",
+          "eventDate": "2026-11-26，近7天补收",
+          "platforms": [
+            "PC",
+            "PS5",
+            "Xbox Series X|S",
+            "Nintendo Switch 2"
+          ],
+          "tags": [
+            "PC",
+            "PS5",
+            "Xbox Series",
+            "Switch 2",
+            "ARPG",
+            "巫师3",
+            "补丁"
+          ],
+          "summary": "波兰CD PROJEKT RED已向PC、PS5、Xbox Series X|S与Switch 2推送5.02，修复安装／卸载模组可能清空商人、背包与仓库物品，以及Remastered新周目载入改变物品等级等问题。更新支持32:9画幅，并在PC优化路径追踪／光线重建，在PS5调整V-Sync与VRR；Switch 2另有模组菜单、下载和启动性能修复。部分技能与突变也被削弱，这是现有Remastered版本补丁，不是新DLC。",
+          "analysis": "使用模组、跨平台存档或新周目的玩家更值得留意；升级前保留存档，旧构筑与模组兼容性需重新核对。官方修复清单不等于本期独立测试，不能把PC渲染功能扩大到所有主机。",
+          "sources": [
+            {
+              "title": "CD PROJEKT RED：11月26日全平台5.02原始补丁说明",
+              "url": "https://www.thewitcher.com/au/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://public.cdn.cdpr.app/common/news/4605cf1503e88b5e28310a300d054bbe_q90_1920x1080_1.png",
+              "alt": "CD PROJEKT RED官方巫师3 Remastered 5.02补丁公告图",
+              "sourceUrl": "https://www.thewitcher.com/au/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live",
+              "caption": "原始补丁配图，列明本次适用平台。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-30-scs-mod-safety",
+          "category": "国外",
+          "title": "SCS提醒卡车模拟玩家区分传统模组、外部程序与SDK插件",
+          "importance": 3,
+          "importanceReason": "新公告直接涉及长期模组生态、账号和存档的使用边界。",
+          "eventDate": "2026-11-29 17:00 CET（北京时间11月30日00:00）",
+          "platforms": [
+            "PC"
+          ],
+          "tags": [
+            "PC",
+            "模拟驾驶",
+            "欧洲卡车模拟2",
+            "美国卡车模拟",
+            "Mod",
+            "SCS"
+          ],
+          "summary": "捷克SCS Software为《欧洲卡车模拟2》《美国卡车模拟》发布“Think Before You MOD”：通过内置系统加载传统模组，与额外运行启动器、多人工具或修改可执行文件的程序，风险边界不同。Telemetry／Input SDK插件也会在游戏进程内执行第三方代码，安全软件可能将其行为视为来自游戏本身。公告没有点名某个项目，也没有宣布禁用模组或认定AI辅助制作的项目必然不安全。",
+          "analysis": "持续使用大型模组和外部工具的玩家，应关注作者维护、兼容性与存档备份，而不只看新增功能。这是官方新发布的生态使用提醒，不是已经证实某款模组感染或游戏服务器失陷。",
+          "sources": [
+            {
+              "title": "SCS Software 11月29日官方原文：Think Before You MOD",
+              "url": "https://blog.scssoft.com/2026/11/think-before-you-mod.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQN-10bkaa_PvbfV4BwOnE5EjEpg37s0f05EgTyr1RSdleWkvoFMjiBY8uH5-PKUj3KgtfEb_l_0f_RcwjQytxEphqlwqcSeFIYjzVV6rUPtA5g7VpZ6K9EntN29kSilO6olEgKQ0LQzrkThC6EDnZCtAMd9OX84JOHmeOHBAjqHHcsf3nW_P06woWC5k/w640-h208/Steam_header_1920x622_Think_Before_You_MOD.jpg",
+              "alt": "SCS官方Think Before You MOD公告横幅",
+              "sourceUrl": "https://blog.scssoft.com/2026/11/think-before-you-mod.html",
+              "caption": "官方原文配图，非某个模组被查实有害的证据。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-11-30-doa30-update",
+          "category": "国外",
+          "title": "《Dead or Alive 6 Last Round》追加免费周年舞台和角色服装",
+          "importance": 2,
+          "importanceReason": "已上线、内容明确的免费扩充，适合系列玩家但影响范围较窄。",
+          "eventDate": "2026-11-24，近7天补收",
+          "platforms": [
+            "PS5",
+            "Xbox Series X|S",
+            "PC Steam"
+          ],
+          "tags": [
+            "PS5",
+            "Xbox Series",
+            "PC",
+            "格斗",
+            "Dead or Alive 6 Last Round",
+            "免费更新"
+          ],
+          "summary": "日本光荣特库摩／Team NINJA已为PS5、Xbox Series X|S及Steam版推出30周年免费内容更新。包括新舞台“30TH ANNIVERSARY”、霞等10名角色的周年服装、全角色周年眼镜，以及纪念音乐和称号。这里收录的是新增可玩舞台与常规内容，不把同期限时角色试玩和促销当作新游戏发售。",
+          "analysis": "已在玩本作的用户可以直接体验新增舞台与内容；它也不是下一款《Dead or Alive》正传的发售公告。尚无本期独立性能或平衡评测结论。",
+          "sources": [
+            {
+              "title": "Team NINJA官方：11月24日免费内容清单与平台",
+              "url": "https://teamninja-studio.com/doa6/lastround/uk/news/20261124-03.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://teamninja-studio.com/doa6/lastround/assets/img/news/news_20261124_3.jpg",
+              "alt": "Team NINJA官方DOA30周年免费内容更新图",
+              "sourceUrl": "https://teamninja-studio.com/doa6/lastround/uk/news/20261124-03.html",
+              "caption": "免费内容更新配图，非新正传发售图。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "games-2026-11-29",
       "collectionId": "games",
