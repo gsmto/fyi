@@ -2,8 +2,204 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-11",
-  "updatedAt": "2026-11-29T01:05:24Z",
+  "updatedAt": "2026-11-30T01:09:56Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-11-30",
+      "collectionId": "daily-brief",
+      "date": "2026-11-30",
+      "title": "最新资讯｜2026-11-30",
+      "summary": "OpenAI旧工具迁移期限到期、Rocket计划关闭、Linux明确AI漏洞报告要求；补收Ming设计模型与Neptune会话图。",
+      "analysis": "今日重点是让AI工具和工作流能够验证、迁移与持续运行；开源与按需计费的价值仍须结合硬件、恢复延迟和具体负载评估。",
+      "rawText": "# 最新资讯｜2026-11-30\n\n今日关注：平台迁移与退出、AI审计证据质量，以及设计模型和智能体数据层的工程落地。已对照近期归档去重；11月25—27日未收录的重要更新明确补收，既有公告到期提醒单独标注。本日游戏开发与市场方向未发现足以替代下列内容的可靠重要新增，不以普通促销、传闻或股价波动凑数。\n\n## 1．OpenAI多项旧工具迁移期限到今天，先检查生产依赖\n\n**事件／发布日期：**2026-11-30（预定变更日；原通知2026-06-03，今晨复核）。\n\nOpenAI官方弃用表将Agent Builder、/v1/prompts与可复用提示对象的关停日期列为11月30日，Evals仪表板、API及评测用graders同日转为只读；这是既有通知的到期提醒，不是今日突然官宣。Agent Builder建议迁往Agents SDK或ChatGPT Workspace Agents，ChatKit继续提供。今晨页面仍显示Deprecated／Read-only，未实测所有账号的最终切换时刻，不能断言全球服务已全部停用。\n\n**为什么值得关注：**依赖存量工作流、提示对象和评测写入的团队，应核对实际接口行为并完成导出、替代与回归验证。官方明确迁移不保证控制流等行为自动等价；Workspace Agents路径还要求有相应权限的Business、Enterprise或Edu工作区。\n\n![OpenAI官方文档中的Agent Builder既有工作流画布示例](https://cdn.openai.com/API/docs/images/homework-helper2.png)\n\n[图片出处](https://developers.openai.com/api/docs/guides/agent-builder)。存量产品界面示意，非今日新增功能或关停状态截图。\n\n[OpenAI官方弃用时间表：日期、状态和替代路径](https://developers.openai.com/api/docs/deprecations)｜[官方Agent Builder迁移指南：导出步骤、套餐与行为差异](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder)｜[Agent Builder官方文档及原有流程示意](https://developers.openai.com/api/docs/guides/agent-builder)\n\n## 2．AI应用生成平台Rocket将年底关闭，产品可迁移性进入现实检验\n\n**事件／发布日期：**2026-11-29（媒体披露企业用户邮件）。\n\n《经济时报》11月29日报道，其看到的企业邮件显示，印度AI应用生成平台Rocket计划12月31日关闭运营，已停止接受新注册、订阅和续费。该平台由开发自动化工具转向自然语言生成应用，属于Lovable、Replit所在的竞争赛道；这里是已宣布的未来关闭安排，尚非当日全部停止服务。报道涉及投资人与管理层的争议，本期不把未裁定的归责写成事实。\n\n**为什么值得关注：**使用此类平台时，独立代码仓库、可复现构建和数据迁移能力，应与生成效果一起评估；现有Rocket用户宜尽早导出并验证项目能否独立运行。这是一家公司的经营事件，不能据此推断整个AI编程市场衰退。\n\n![经济时报Rocket关停报道中的团队资料照片](https://img.etimg.com/thumb/width-1200,height-900,imgsize-79014,resizemode-75,msid-136264006/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down.jpg)\n\n[图片出处](https://economictimes.indiatimes.com/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down/articleshow/136264006.cms)。报道配图／资料照片，非关停邮件截图。\n\n[The Economic Times：已核到企业邮件、关停日期和停止新订阅的信息（部分正文可读）](https://economictimes.indiatimes.com/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down/articleshow/136264006.cms)\n\n## 3．Linux重写安全漏洞报告流程：AI发现问题也须有可验证证据\n\n**事件／发布日期：**2026-11-29（进入主线的报道；所核补丁提交时间11月27日）。\n\n11月29日Phoronix报道，Willy Tarreau改写的security-bugs.rst已合入Linux主线；本期核对官方仓库与11月27日补丁。文档要求AI辅助发现的问题先验证影响与复现、尽可能提出并测试修复，并用简洁纯文本说明受影响版本和触发条件；首次报告者先提交一份，得到反馈后再继续。对于AI可重复发现、应公开处理的问题，公开的是修复，复现程序及利用细节仍私发维护者；不是允许公开投放漏洞利用。\n\n**为什么值得关注：**AI代码审计的价值需要用有效复现和补丁质量衡量，不能用报告数量代替。这是上游协作流程更新，不是某个内核漏洞已修复或所有发行版已更新的公告。\n\n缺图：未检得与本次文档改写直接对应的合适图片；现有安全分类插图会混入无关旧漏洞意象，故不采用。\n\n[Linux官方安全漏洞报告文档（固定提交版本）](https://github.com/torvalds/linux/blob/7223b970e1c7e9cdabb1e3156fe35c6f89a89a8a/Documentation/process/security-bugs.rst)｜[官方补丁：解释AI发现的问题为何公开处理](https://github.com/torvalds/linux/commit/7223b970e1c7e9cdabb1e3156fe35c6f89a89a8a)｜[Phoronix 11月29日主线合并报道（用于核事件时间）](https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc)\n\n## 4．蚂蚁百灵开放Ming-Image 0.2设计模型，UI草图到可编辑资产仍要分步\n\n**事件／发布日期：**2026-11-25（官方模型库创建；11月29日中文报道，近7天补收）。\n\n蚂蚁百灵Ming-Image-0.2-Design已发布权重与推理代码，MIT许可，官方列示DiT部分参数60亿，并称改善复杂构图、光照和文字渲染。模型可生成UI视觉稿、海报和透明背景设计；分层编辑仍使用独立的0.1-Design-Layer，不能把新版生图模型等同于可直接产出完整可交互页面。官方验证的BF16部署配置为一张80GiB显存CUDA GPU，默认2048×2048、12步采样，未证明普通消费级设备能原样运行。\n\n**为什么值得关注：**可评估其作为视觉参考、页面风格探索和可编辑内容流水线的一环，但前端结构、交互和文字准确性仍须核验。配图是官方公布的模型生成样例，不是本期独立测试；不以厂商展示或榜单名次代替实际任务评估。\n\n![Ming-Image-0.2-Design官方仓库公布的网页视觉设计生成样例](https://raw.githubusercontent.com/inclusionAI/Ming-Image/main/assets/model_cards/ming-image-0.2-design-web-design.webp)\n\n[图片出处](https://github.com/inclusionAI/Ming-Image)。官方模型生成示例／动画WebP，非本期生成或独立评测；图像不等于可运行网页。\n\n[官方模型卡：许可、参数口径、部署与限制](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)｜[官方推理代码、分层模型分工与示例](https://github.com/inclusionAI/Ming-Image)｜[IT之家11月29日中文报道（发现线索）](https://www.ithome.com/1/034/198.htm)\n\n## 5．AWS图数据库支持按会话启停，为间歇式智能体降低常驻计算负担\n\n**事件／发布日期：**2026-11-27（官方发布，近7天补收）。\n\nAWS为Neptune Analytics推出Neptune Graph Sessions，支持为智能体、对话或租户分别维护小图，空闲15分钟后自动停止计算并保留数据。文档称后续请求可在20秒内恢复，起始规模可选4或8 s-NCU，使用openCypher和既有API；这是Analytics图类型，与Neptune Database的Serverless配置不同。停止期间仍收存储费，持续繁忙时也可能比预置图更贵，不能把“缩至零”理解为整套服务免费。\n\n**为什么值得关注：**对低频GraphRAG、分用户记忆和临时分析值得测算，选型时须把恢复等待、客户端超时、数据规模与总成本一起验证。区域及账号配额须按当前服务文档确认，本期不将其扩大解释为AWS中国区普遍可用。\n\n![Amazon Neptune Analytics官方产品标识图](https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/partners/approved/images/Neptune%20Analytics%20graphic.669316fa5111b34cf4bdd961ed19ed2a4fed2329.jpg)\n\n[图片出处](https://aws.amazon.com/neptune/)。官方产品图，非Graph Sessions性能或成本测试结果。\n\n[AWS 11月27日正式发布公告](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available/)｜[Neptune官方文档：生命周期、规模和计费边界](https://docs.aws.amazon.com/neptune-analytics/latest/userguide/graph-sessions.html)｜[官方区域与限额页面](https://docs.aws.amazon.com/neptune-analytics/latest/userguide/analytics-limits.html)\n\n重要性口径：4分为具有直接迁移期限或项目连续性影响，3分为可影响工程选型和实践、但需结合具体场景验证。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间：2026-11-30T01:09:56Z；日期时区Asia/Shanghai。主要检索2026-11-29—11-30新增及报道，并补查2026-11-24—11-30未归档的重要更新。读取本栏目11月近期归档去重；综合英文科技商业媒体、IT之家、GitHub官方仓库、Hugging Face模型卡、OpenAI和AWS官方文档。OpenAI为6月既有通知的11月30日到期复核，不声称新公告或全球实测关停。Rocket核到经济时报部分公开正文与其引述邮件；未独立取得企业私人邮件，未写未证实的归责。Linux核官方固定提交及主线现行文档、媒体合并日期；Ming官方API创建时间11月25日，中文跟进11月29日。四张配图均实际公开HTTPS获取为HTTP200并核图像类型；Linux无合适对应图，images为空并说明。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-11-30-openai-migration",
+          "title": "OpenAI多项旧工具迁移期限到今天，先检查生产依赖",
+          "category": "AI与开发工具",
+          "importance": 4,
+          "importanceReason": "影响既有工作流和评测链路的连续性，且期限已到。",
+          "tags": [
+            "OpenAI",
+            "Agent Builder",
+            "Agents SDK",
+            "Evals",
+            "API迁移"
+          ],
+          "eventDate": "2026-11-30（预定变更日；原通知2026-06-03，今晨复核）",
+          "summary": "OpenAI官方弃用表将Agent Builder、/v1/prompts与可复用提示对象的关停日期列为11月30日，Evals仪表板、API及评测用graders同日转为只读；这是既有通知的到期提醒，不是今日突然官宣。Agent Builder建议迁往Agents SDK或ChatGPT Workspace Agents，ChatKit继续提供。今晨页面仍显示Deprecated／Read-only，未实测所有账号的最终切换时刻，不能断言全球服务已全部停用。",
+          "analysis": "依赖存量工作流、提示对象和评测写入的团队，应核对实际接口行为并完成导出、替代与回归验证。官方明确迁移不保证控制流等行为自动等价；Workspace Agents路径还要求有相应权限的Business、Enterprise或Edu工作区。",
+          "sources": [
+            {
+              "title": "OpenAI官方弃用时间表：日期、状态和替代路径",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+              "title": "官方Agent Builder迁移指南：导出步骤、套餐与行为差异",
+              "url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder"
+            },
+            {
+              "title": "Agent Builder官方文档及原有流程示意",
+              "url": "https://developers.openai.com/api/docs/guides/agent-builder"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cdn.openai.com/API/docs/images/homework-helper2.png",
+              "alt": "OpenAI官方文档中的Agent Builder既有工作流画布示例",
+              "sourceUrl": "https://developers.openai.com/api/docs/guides/agent-builder",
+              "caption": "存量产品界面示意，非今日新增功能或关停状态截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-11-30-rocket-shutdown",
+          "title": "AI应用生成平台Rocket将年底关闭，产品可迁移性进入现实检验",
+          "category": "科技与商业",
+          "importance": 4,
+          "importanceReason": "直接影响用户项目连续性，也揭示AI应用平台的经营风险。",
+          "tags": [
+            "Rocket",
+            "AI编程",
+            "创业公司",
+            "代码导出",
+            "平台风险"
+          ],
+          "eventDate": "2026-11-29（媒体披露企业用户邮件）",
+          "summary": "《经济时报》11月29日报道，其看到的企业邮件显示，印度AI应用生成平台Rocket计划12月31日关闭运营，已停止接受新注册、订阅和续费。该平台由开发自动化工具转向自然语言生成应用，属于Lovable、Replit所在的竞争赛道；这里是已宣布的未来关闭安排，尚非当日全部停止服务。报道涉及投资人与管理层的争议，本期不把未裁定的归责写成事实。",
+          "analysis": "使用此类平台时，独立代码仓库、可复现构建和数据迁移能力，应与生成效果一起评估；现有Rocket用户宜尽早导出并验证项目能否独立运行。这是一家公司的经营事件，不能据此推断整个AI编程市场衰退。",
+          "sources": [
+            {
+              "title": "The Economic Times：已核到企业邮件、关停日期和停止新订阅的信息（部分正文可读）",
+              "url": "https://economictimes.indiatimes.com/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down/articleshow/136264006.cms"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-79014,resizemode-75,msid-136264006/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down.jpg",
+              "alt": "经济时报Rocket关停报道中的团队资料照片",
+              "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/accel-backed-ai-vibe-coding-startup-rocket-to-shut-down/articleshow/136264006.cms",
+              "caption": "报道配图／资料照片，非关停邮件截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-11-30-linux-security-reports",
+          "title": "Linux重写安全漏洞报告流程：AI发现问题也须有可验证证据",
+          "category": "软件工程",
+          "importance": 3,
+          "importanceReason": "直接改变AI辅助安全研究与向上游提交问题的工程流程。",
+          "tags": [
+            "Linux",
+            "开源",
+            "AI辅助开发",
+            "漏洞报告",
+            "安全"
+          ],
+          "eventDate": "2026-11-29（进入主线的报道；所核补丁提交时间11月27日）",
+          "summary": "11月29日Phoronix报道，Willy Tarreau改写的security-bugs.rst已合入Linux主线；本期核对官方仓库与11月27日补丁。文档要求AI辅助发现的问题先验证影响与复现、尽可能提出并测试修复，并用简洁纯文本说明受影响版本和触发条件；首次报告者先提交一份，得到反馈后再继续。对于AI可重复发现、应公开处理的问题，公开的是修复，复现程序及利用细节仍私发维护者；不是允许公开投放漏洞利用。",
+          "analysis": "AI代码审计的价值需要用有效复现和补丁质量衡量，不能用报告数量代替。这是上游协作流程更新，不是某个内核漏洞已修复或所有发行版已更新的公告。",
+          "sources": [
+            {
+              "title": "Linux官方安全漏洞报告文档（固定提交版本）",
+              "url": "https://github.com/torvalds/linux/blob/7223b970e1c7e9cdabb1e3156fe35c6f89a89a8a/Documentation/process/security-bugs.rst"
+            },
+            {
+              "title": "官方补丁：解释AI发现的问题为何公开处理",
+              "url": "https://github.com/torvalds/linux/commit/7223b970e1c7e9cdabb1e3156fe35c6f89a89a8a"
+            },
+            {
+              "title": "Phoronix 11月29日主线合并报道（用于核事件时间）",
+              "url": "https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：未检得与本次文档改写直接对应的合适图片；现有安全分类插图会混入无关旧漏洞意象，故不采用。"
+        },
+        {
+          "id": "daily-brief-2026-11-30-ming-design",
+          "title": "蚂蚁百灵开放Ming-Image 0.2设计模型，UI草图到可编辑资产仍要分步",
+          "category": "AI与开源",
+          "importance": 3,
+          "importanceReason": "新增可部署的设计生成工具，直接关联界面与内容制作。",
+          "tags": [
+            "蚂蚁百灵",
+            "inclusionAI",
+            "Ming-Image-0.2-Design",
+            "Web设计",
+            "开源模型"
+          ],
+          "eventDate": "2026-11-25（官方模型库创建；11月29日中文报道，近7天补收）",
+          "summary": "蚂蚁百灵Ming-Image-0.2-Design已发布权重与推理代码，MIT许可，官方列示DiT部分参数60亿，并称改善复杂构图、光照和文字渲染。模型可生成UI视觉稿、海报和透明背景设计；分层编辑仍使用独立的0.1-Design-Layer，不能把新版生图模型等同于可直接产出完整可交互页面。官方验证的BF16部署配置为一张80GiB显存CUDA GPU，默认2048×2048、12步采样，未证明普通消费级设备能原样运行。",
+          "analysis": "可评估其作为视觉参考、页面风格探索和可编辑内容流水线的一环，但前端结构、交互和文字准确性仍须核验。配图是官方公布的模型生成样例，不是本期独立测试；不以厂商展示或榜单名次代替实际任务评估。",
+          "sources": [
+            {
+              "title": "官方模型卡：许可、参数口径、部署与限制",
+              "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+            },
+            {
+              "title": "官方推理代码、分层模型分工与示例",
+              "url": "https://github.com/inclusionAI/Ming-Image"
+            },
+            {
+              "title": "IT之家11月29日中文报道（发现线索）",
+              "url": "https://www.ithome.com/1/034/198.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/inclusionAI/Ming-Image/main/assets/model_cards/ming-image-0.2-design-web-design.webp",
+              "alt": "Ming-Image-0.2-Design官方仓库公布的网页视觉设计生成样例",
+              "sourceUrl": "https://github.com/inclusionAI/Ming-Image",
+              "caption": "官方模型生成示例／动画WebP，非本期生成或独立评测；图像不等于可运行网页。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-11-30-neptune-sessions",
+          "title": "AWS图数据库支持按会话启停，为间歇式智能体降低常驻计算负担",
+          "category": "云与开发工具",
+          "importance": 3,
+          "importanceReason": "改变每用户或任务图谱的部署与成本选择，但收益取决于工作负载。",
+          "tags": [
+            "AWS",
+            "Amazon Neptune",
+            "GraphRAG",
+            "智能体记忆",
+            "云成本"
+          ],
+          "eventDate": "2026-11-27（官方发布，近7天补收）",
+          "summary": "AWS为Neptune Analytics推出Neptune Graph Sessions，支持为智能体、对话或租户分别维护小图，空闲15分钟后自动停止计算并保留数据。文档称后续请求可在20秒内恢复，起始规模可选4或8 s-NCU，使用openCypher和既有API；这是Analytics图类型，与Neptune Database的Serverless配置不同。停止期间仍收存储费，持续繁忙时也可能比预置图更贵，不能把“缩至零”理解为整套服务免费。",
+          "analysis": "对低频GraphRAG、分用户记忆和临时分析值得测算，选型时须把恢复等待、客户端超时、数据规模与总成本一起验证。区域及账号配额须按当前服务文档确认，本期不将其扩大解释为AWS中国区普遍可用。",
+          "sources": [
+            {
+              "title": "AWS 11月27日正式发布公告",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available/"
+            },
+            {
+              "title": "Neptune官方文档：生命周期、规模和计费边界",
+              "url": "https://docs.aws.amazon.com/neptune-analytics/latest/userguide/graph-sessions.html"
+            },
+            {
+              "title": "官方区域与限额页面",
+              "url": "https://docs.aws.amazon.com/neptune-analytics/latest/userguide/analytics-limits.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/partners/approved/images/Neptune%20Analytics%20graphic.669316fa5111b34cf4bdd961ed19ed2a4fed2329.jpg",
+              "alt": "Amazon Neptune Analytics官方产品标识图",
+              "sourceUrl": "https://aws.amazon.com/neptune/",
+              "caption": "官方产品图，非Graph Sessions性能或成本测试结果。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-11-29",
       "collectionId": "daily-brief",
