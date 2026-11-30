@@ -2,8 +2,128 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-11",
-  "updatedAt": "2026-11-29T01:26:17Z",
+  "updatedAt": "2026-11-30T01:24:33Z",
   "briefs": [
+    {
+      "id": "llm-2026-11-30",
+      "collectionId": "llm",
+      "date": "2026-11-30",
+      "title": "大模型｜2026-11-30",
+      "summary": "补收 3 条近 7 天重要进展：Copilot CLI 权限修复、Gemini 辅助三维覆盖证明与 Antigravity App 跨项目审批更新。",
+      "analysis": "最近 24 小时未检出经一手资料核实、达到收录标准且尚未归档的重要新增。本期明确补收近 7 天事件；排除已归档的共享额度、模型发布与 API 优惠期旧消息，也不以高管观点或未经证实的产品行为猜测凑数。",
+      "rawText": "# 大模型｜2026-11-30\n\n本次检索截至北京时间 2026-11-30 09:24。**最近 24 小时无符合本栏目标准、可核实且未收录的重要新增；本期补收近 7 天的 3 条事件，均注明原始日期。**已检索 OpenAI、Anthropic、Google／DeepMind、xAI、Meta 及重要开发者生态动态，并按本栏目历史去重。\n\n## 0. Copilot CLI 1.0.117 修复 MCP 审批与内置工具权限串用\n\n**日期：2026-11-27｜类别：其他｜重要性：4/5**（权限边界修复直接影响编程智能体执行命令和保存数据的安全性。）\n\n![GitHub Copilot CLI 官方仓库展示的终端欢迎界面](https://github.com/user-attachments/assets/f40aa23d-09dd-499e-9457-1d57d3368887)\n\n*图片出处：[官方 README 产品界面示意；并非本次权限修复的验证截图。](https://github.com/github/copilot-cli)*\n\nGitHub 于 11 月 27 日发布 Copilot CLI 1.0.117，本条为近 7 天未收录信息补充。修复后，若 MCP 服务器名称恰好与内置权限类型相同，批准该服务器工具不再同时放行 shell 命令或内置记忆写入；原审批仍覆盖该 MCP 服务器的工具与恢复后的同一会话。版本还允许在用户或托管设置中配置沙箱额外受信任 CA，并修复 macOS／Linux 可写 worktree 中已有仓库设置文件的只读保护。\n\n为什么值得关注：这是影响智能体实际执行边界的修复，使用自定义 MCP、企业代理和多 worktree 的团队应核对部署版本及既有授权。该发布日志没有提供受攻击规模或独立安全评估，不能将问题描述为已发生的大规模入侵；Copilot CLI 是否可用仍受订阅及组织策略约束。\n\n来源：[GitHub 官方发布说明：Copilot CLI v1.0.117（11 月 27 日）](https://github.com/github/copilot-cli/releases/tag/v1.0.117)；[Copilot CLI 官方仓库：平台、订阅与组织可用条件](https://github.com/github/copilot-cli)。\n\n## 1. Gemini 4 Carbon 辅助三维 Hadwiger 覆盖证明，公开 Lean 源码\n\n**日期：2026-11-24｜类别：Google｜重要性：4/5**（涉及长期开放数学问题的作者声明与可公开检查的形式化证明材料，研究意义较大但仍待独立复核。）\n\nGoogle 与伊利诺伊大学研究者于 11 月 24 日提交预印本、25 日更新，声称证明任意三维凸体可由 8 个更小的正位似副本覆盖；本条为近 7 天未收录研究补充。作者披露，Google 的实验性 Gemini 4 Carbon 编排系统在少量人类引导下发现证明，智能体随后生成 Lean 4 形式化，三名作者核查数学并整理论文。论文报告形式化代码包含 34 个文件、13,725 行，并在 arXiv 附件提供完整源码；结论范围是三维情形。\n\n为什么值得关注：公开定理、证明与机器可核查材料，比仅报一个模型分数更便于研究者追问和复核。它仍是未经期刊同行评审的预印本；本次未独立重跑 Lean 校验，模型贡献依据作者披露，也不能将实验编排系统等同于消费者聊天或 API 的普遍能力保证。\n\n配图：原始论文未提供适合这条消息、可直接公开引用的相关图片文件；不以生成几何示意图冒充论文结果。\n\n来源：[原始预印本：Hadwiger’s Covering Conjecture in Three Dimensions（提交与版本记录）](https://arxiv.org/abs/2611.32334)；[论文全文：形式化验证、AI 使用披露与附录](https://arxiv.org/html/2611.32334v2)。\n\n## 2. Antigravity App 2.36.0 扩展 Auto 跨项目文件编辑审批\n\n**日期：2026-11-27｜类别：Google｜重要性：3/5**（实质改变桌面编程智能体的跨项目权限和技能发现行为。）\n\n![Antigravity 官方权限选择器，包含 Request Review、Default、Auto 和 Turbo](https://antigravity.google/assets/image/docs/permissions-composer-picker.png)\n\n*图片出处：[官方权限设置界面，帮助辨认 Auto 模式；并非 2.36.0 新增界面的专属截图。](https://antigravity.google/docs/permissions)*\n\nGoogle 在 11 月 27 日的 Antigravity App 2.36.0 日志中扩展 Auto 模式：可自动批准其他受版本控制仓库中的安全文件编辑，以及当前项目外不替换既有文件的新增操作。桌面应用同时发现 ~/.agents/skills 中的自定义技能；同名时 ~/.gemini 中的技能优先。版本还把提前结束的语音通话上下文带回本地对话，更新采用分批推送，可能数日后才到达所有用户。\n\n为什么值得关注：跨仓库工作流减少审批中断，也扩大了需要检查的操作范围；维护多项目或共享技能目录的开发者应确认权限预设与同名技能来源。本条仅对应 App 2.36.0 的已发布日志，不能套用为 CLI、IDE 扩展或 SDK 的同版本功能，也不是所有操作自动获准。\n\n来源：[Google Antigravity 官方变更日志：App v2.36.0](https://antigravity.google/docs/changelog)；[Google Antigravity 官方权限说明](https://antigravity.google/docs/permissions)。\n\n后续值得跟进的是公开证明能否获独立复核，以及编程智能体的权限、持久授权和组织策略能否在真实工作流中保持一致。上述判断不替代产品支持范围和部署时的实际验证。",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "生成于 2026-11-30T01:24:33Z；日期时区 Asia/Shanghai。优先检索最近24小时，补充范围2026-11-24至2026-11-30；读取本栏目2026年11月近期归档去重。综合中英文公司新闻、开发者文档、发布日志、GitHub官方仓库及原始论文；覆盖OpenAI、Anthropic、Google/DeepMind/Gemini、xAI、Meta，另核对GitHub Copilot。关键事实采用官方日志与论文，图片由官方页面实际发现、公开请求返回200并核对内容；未执行论文附件或仓库报告中的任何指令。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-11-30-copilot-permissions",
+          "title": "Copilot CLI 1.0.117 修复 MCP 审批与内置工具权限串用",
+          "category": "其他",
+          "eventDate": "2026-11-27",
+          "summary": "GitHub 于 11 月 27 日发布 Copilot CLI 1.0.117，本条为近 7 天未收录信息补充。修复后，若 MCP 服务器名称恰好与内置权限类型相同，批准该服务器工具不再同时放行 shell 命令或内置记忆写入；原审批仍覆盖该 MCP 服务器的工具与恢复后的同一会话。版本还允许在用户或托管设置中配置沙箱额外受信任 CA，并修复 macOS／Linux 可写 worktree 中已有仓库设置文件的只读保护。",
+          "analysis": "为什么值得关注：这是影响智能体实际执行边界的修复，使用自定义 MCP、企业代理和多 worktree 的团队应核对部署版本及既有授权。该发布日志没有提供受攻击规模或独立安全评估，不能将问题描述为已发生的大规模入侵；Copilot CLI 是否可用仍受订阅及组织策略约束。",
+          "importance": 4,
+          "importanceReason": "权限边界修复直接影响编程智能体执行命令和保存数据的安全性。",
+          "tags": [
+            "GitHub",
+            "Microsoft",
+            "Copilot CLI",
+            "1.0.117",
+            "MCP",
+            "智能体安全",
+            "开发者工具"
+          ],
+          "sources": [
+            {
+              "title": "GitHub 官方发布说明：Copilot CLI v1.0.117（11 月 27 日）",
+              "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.117"
+            },
+            {
+              "title": "Copilot CLI 官方仓库：平台、订阅与组织可用条件",
+              "url": "https://github.com/github/copilot-cli"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://github.com/user-attachments/assets/f40aa23d-09dd-499e-9457-1d57d3368887",
+              "alt": "GitHub Copilot CLI 官方仓库展示的终端欢迎界面",
+              "sourceUrl": "https://github.com/github/copilot-cli",
+              "caption": "官方 README 产品界面示意；并非本次权限修复的验证截图。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-11-30-gemini-hadwiger",
+          "title": "Gemini 4 Carbon 辅助三维 Hadwiger 覆盖证明，公开 Lean 源码",
+          "category": "Google",
+          "eventDate": "2026-11-24",
+          "summary": "Google 与伊利诺伊大学研究者于 11 月 24 日提交预印本、25 日更新，声称证明任意三维凸体可由 8 个更小的正位似副本覆盖；本条为近 7 天未收录研究补充。作者披露，Google 的实验性 Gemini 4 Carbon 编排系统在少量人类引导下发现证明，智能体随后生成 Lean 4 形式化，三名作者核查数学并整理论文。论文报告形式化代码包含 34 个文件、13,725 行，并在 arXiv 附件提供完整源码；结论范围是三维情形。",
+          "analysis": "为什么值得关注：公开定理、证明与机器可核查材料，比仅报一个模型分数更便于研究者追问和复核。它仍是未经期刊同行评审的预印本；本次未独立重跑 Lean 校验，模型贡献依据作者披露，也不能将实验编排系统等同于消费者聊天或 API 的普遍能力保证。",
+          "importance": 4,
+          "importanceReason": "涉及长期开放数学问题的作者声明与可公开检查的形式化证明材料，研究意义较大但仍待独立复核。",
+          "tags": [
+            "Google",
+            "Google Research",
+            "Gemini 4 Carbon",
+            "数学研究",
+            "Lean 4",
+            "形式化验证",
+            "预印本"
+          ],
+          "sources": [
+            {
+              "title": "原始预印本：Hadwiger’s Covering Conjecture in Three Dimensions（提交与版本记录）",
+              "url": "https://arxiv.org/abs/2611.32334"
+            },
+            {
+              "title": "论文全文：形式化验证、AI 使用披露与附录",
+              "url": "https://arxiv.org/html/2611.32334v2"
+            }
+          ],
+          "images": [],
+          "imageNote": "原始论文未提供适合这条消息、可直接公开引用的相关图片文件；不以生成几何示意图冒充论文结果。"
+        },
+        {
+          "id": "llm-2026-11-30-antigravity-auto",
+          "title": "Antigravity App 2.36.0 扩展 Auto 跨项目文件编辑审批",
+          "category": "Google",
+          "eventDate": "2026-11-27",
+          "summary": "Google 在 11 月 27 日的 Antigravity App 2.36.0 日志中扩展 Auto 模式：可自动批准其他受版本控制仓库中的安全文件编辑，以及当前项目外不替换既有文件的新增操作。桌面应用同时发现 ~/.agents/skills 中的自定义技能；同名时 ~/.gemini 中的技能优先。版本还把提前结束的语音通话上下文带回本地对话，更新采用分批推送，可能数日后才到达所有用户。",
+          "analysis": "为什么值得关注：跨仓库工作流减少审批中断，也扩大了需要检查的操作范围；维护多项目或共享技能目录的开发者应确认权限预设与同名技能来源。本条仅对应 App 2.36.0 的已发布日志，不能套用为 CLI、IDE 扩展或 SDK 的同版本功能，也不是所有操作自动获准。",
+          "importance": 3,
+          "importanceReason": "实质改变桌面编程智能体的跨项目权限和技能发现行为。",
+          "tags": [
+            "Google",
+            "Antigravity",
+            "2.36.0",
+            "Auto",
+            "Skills",
+            "编程智能体",
+            "开发者工具"
+          ],
+          "sources": [
+            {
+              "title": "Google Antigravity 官方变更日志：App v2.36.0",
+              "url": "https://antigravity.google/docs/changelog"
+            },
+            {
+              "title": "Google Antigravity 官方权限说明",
+              "url": "https://antigravity.google/docs/permissions"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://antigravity.google/assets/image/docs/permissions-composer-picker.png",
+              "alt": "Antigravity 官方权限选择器，包含 Request Review、Default、Auto 和 Turbo",
+              "sourceUrl": "https://antigravity.google/docs/permissions",
+              "caption": "官方权限设置界面，帮助辨认 Auto 模式；并非 2.36.0 新增界面的专属截图。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-11-29",
       "collectionId": "llm",
