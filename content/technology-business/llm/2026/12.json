@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "llm",
+  "month": "2026-12",
+  "updatedAt": "2026-12-01T01:26:40Z",
+  "briefs": [
+    {
+      "id": "llm-2026-12-01",
+      "collectionId": "llm",
+      "date": "2026-12-01",
+      "title": "大模型｜2026-12-01",
+      "summary": "精选4条：Claude API退役与fast模式迁移、Anthropic训练延期、OpenAI共同安全标准提案、Google搜索历史训练控制。",
+      "analysis": "优先处理已经生效的API变更；对训练节奏、行业提案及分批推出功能，分别说明状态与适用范围。",
+      "rawText": "# 大模型｜2026-12-01\n\n## 今日重点\n\n精选4条：Claude API退役与fast模式迁移、Anthropic训练延期、OpenAI共同安全标准提案、Google搜索历史训练控制。\n\n截至北京时间2026年12月1日晨间；四条均为11月30日新披露或生效信息，按重要程度排序。4分表示直接影响调用可用性或前沿供给节奏，3分表示重要产品控制或行业提案；不使用厂商基准成绩做跨模型排名。\n\n### 1. Claude API退役Sonnet 4.5，Opus 4.8 fast模式同步移除\n\n公司：Anthropic；事件/发布日期：2026-11-30；状态：已生效。\n\nAnthropic发布日志确认，11月30日起Claude API中的`claude-sonnet-4-5-20250929`及无日期别名已退役，继续调用会报错，官方建议迁移到Sonnet 5.5。同日，`claude-opus-4-8`携带`speed: \"fast\"`的请求也会失败，但Opus 4.8本体仍可用：可移除speed继续使用，或迁至支持fast模式的Opus 5.5。GitHub Copilot同步移除了Opus 4.8 (fast)选项；合作方运营的Bedrock等渠道有各自退役日，不能将Claude API日期一概套用。\n\n对开发者的影响：优先检查固定模型ID、fast参数、回退配置与已发布Agent版本，避免后台任务突然失败。更换模型后需重新验证工具调用、输出处理、成本和延迟，不能只替换名称就视为迁移完成。\n\n重要性：4/5（已经生效的调用破坏性变化，直接影响生产可用性）。\n\n![GitHub官方公告图：Claude Opus 4.8 fast于2026年11月30日退役](https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg)\n\n对应本条的Copilot渠道变更；不表示Opus 4.8普通模式退役。 [图片出处](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)\n\n来源：[Anthropic：11月30日发布日志](https://platform.claude.com/docs/en/release-notes/overview) · [Anthropic：模型退役与平台边界](https://platform.claude.com/docs/en/about-claude/model-deprecations) · [Anthropic：Opus 5.5迁移指南](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) · [GitHub：Copilot移除Opus 4.8 (fast)](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)\n\n### 2. Anthropic披露下一代预训练推迟至少六周，试行14天研发等待期\n\n公司：Anthropic；事件/发布日期：2026-11-30；状态：公司披露的实际措施及试验；立法建议尚未生效。\n\nDario Amodei于11月30日公开说明，下一代前沿模型预训练由11月推至2027年1月，至少延后六周，以加强权重安全和对齐；若目标仍未达到，可能继续延期。公司同时试行：每个推动能力前沿的新模型训练后最初14天，不用于提升未来模型能力的研究，但安全、对齐等用途另有边界。文中面向立法提出的60—90天等待期是建议，不能与公司14天试验混为一谈；这也没有确认下一款Claude的商用发布日期。\n\n为什么值得关注：它披露了影响训练与发布节奏的实际资源取舍，使用者做模型路线规划时应保留供应商与版本替换空间。其安全改进程度仍属公司自述，不能据此认定风险已经消除。\n\n重要性：4/5（头部实验室披露实际训练延期与研发约束，影响前沿模型供给节奏）。\n\n配图说明：原文分享封面直链请求返回403，媒体页面图片链接返回透明占位图；没有确认到合适的公开真实图片，故不配图。\n\n来源：[Dario Amodei原文：We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) · [IT之家：11月30日披露与政策建议](https://www.ithome.com/1/034/727.htm)\n\n### 3. OpenAI提出超智能能力阈值与安全门槛，披露9月曾暂停训练评估\n\n公司：OpenAI；事件/发布日期：2026-11-30；状态：官方原则提案与历史措施披露；非新法规或模型发布。\n\nOpenAI于11月30日提出两项共同标准原则：对超智能相对人类的能力设可演进限制，跨越下一能力阈值前须证明已有足够保障。公司主张把困惑度与其他评估结合，作为共享能力标准的候选依据，并把首个阈值的关注点放在可监测性。文中还披露9月曾为安全工作暂停最强模型的训练与评估；这是对过去措施的披露，不能写成今天全面停训。\n\n为什么值得关注：头部实验室的讨论正从泛化承诺转向能力门槛与可验证条件，可能影响未来发布审查与部署要求。当前仍是厂商提案，尚无统一生效规则；困惑度也不能代替真实使用场景中的完整能力与安全评测。\n\n重要性：3/5（重要的行业治理提案，但尚未形成约束所有公司的实施标准）。\n\n配图说明：官方文章正文可读取，但公开封面资源的直连尚未确认，直接网页请求返回403；不以无关模型宣传图替代。\n\n来源：[OpenAI原文：People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)\n\n### 4. Google将搜索历史与AI训练选择拆开，未来数月全球分批推出\n\n公司：Google；事件/发布日期：2026-11-30；状态：已宣布、逐步开放；非全账号即时可用。\n\nGoogle于11月30日宣布为Search Services History新增独立模型训练控制，允许保留历史，同时选择不让未来搜索服务活动用于训练生成式AI。官方明确举例包括Google Search、Maps与Shopping，并说明将在未来数月全球逐步推出。本次涉及搜索服务历史，不能当成已覆盖所有Google产品的统一开关，也未承诺追溯撤回已进入训练的数据。\n\n对使用者的影响：可在搜索历史设置中检查账号是否已出现新选项，在保留查询记录便利性的同时管理后续训练用途。它与此前Gemini应用聊天历史设置是不同范围的控制，配置时应分别核查。\n\n重要性：3/5（改变大范围消费服务数据控制方式，但尚在分批推出）。\n\n![Google官方配图：搜索、独立控制开关与设置图标](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png)\n\n官方示意图，不代表所有账号已获得设置。 [图片出处](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)\n\n来源：[Google官方公告：Search Services History训练控制](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) · [IT之家：12月1日中文报道](https://www.ithome.com/1/034/771.htm)\n\n观察：开发侧先排查已退役模型、参数与回退路径；前沿安全声明则继续看独立评估、正式实施细则与后续发布时间，不能把政策倡议当作当前统一限制。\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "真实生成时间2026-12-01T01:26:40Z；Asia/Shanghai报告日期2026-12-01。检索覆盖近24小时（11月30日至12月1日晨间），并核对本栏目11月最近7天与完整月文件去重；覆盖OpenAI、Anthropic、Google/DeepMind、xAI及Meta官方新闻/发布日志与中英文媒体线索。最终四条均为11月30日新增披露或生效变更，不强行加入传闻与旧版本发布。关键API状态、参数与渠道边界依据Anthropic官方文档及GitHub公告；图片由来源页实际提取并确认HTTPS 200和视觉对应。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-12-01-claude-retirement",
+          "title": "Claude API退役Sonnet 4.5，Opus 4.8 fast模式同步移除",
+          "category": "Anthropic",
+          "eventDate": "2026-11-30",
+          "status": "已生效",
+          "summary": "Anthropic发布日志确认，11月30日起Claude API中的`claude-sonnet-4-5-20250929`及无日期别名已退役，继续调用会报错，官方建议迁移到Sonnet 5.5。同日，`claude-opus-4-8`携带`speed: \"fast\"`的请求也会失败，但Opus 4.8本体仍可用：可移除speed继续使用，或迁至支持fast模式的Opus 5.5。GitHub Copilot同步移除了Opus 4.8 (fast)选项；合作方运营的Bedrock等渠道有各自退役日，不能将Claude API日期一概套用。",
+          "analysis": "对开发者的影响：优先检查固定模型ID、fast参数、回退配置与已发布Agent版本，避免后台任务突然失败。更换模型后需重新验证工具调用、输出处理、成本和延迟，不能只替换名称就视为迁移完成。",
+          "importance": 4,
+          "importanceReason": "已经生效的调用破坏性变化，直接影响生产可用性",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "Sonnet 4.5",
+            "Opus 4.8",
+            "API",
+            "模型退役",
+            "GitHub Copilot"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic：11月30日发布日志",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview"
+            },
+            {
+              "title": "Anthropic：模型退役与平台边界",
+              "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+            },
+            {
+              "title": "Anthropic：Opus 5.5迁移指南",
+              "url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide"
+            },
+            {
+              "title": "GitHub：Copilot移除Opus 4.8 (fast)",
+              "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg",
+              "alt": "GitHub官方公告图：Claude Opus 4.8 fast于2026年11月30日退役",
+              "sourceUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+              "caption": "对应本条的Copilot渠道变更；不表示Opus 4.8普通模式退役。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-01-anthropic-pacing",
+          "title": "Anthropic披露下一代预训练推迟至少六周，试行14天研发等待期",
+          "category": "Anthropic",
+          "eventDate": "2026-11-30",
+          "status": "公司披露的实际措施及试验；立法建议尚未生效",
+          "summary": "Dario Amodei于11月30日公开说明，下一代前沿模型预训练由11月推至2027年1月，至少延后六周，以加强权重安全和对齐；若目标仍未达到，可能继续延期。公司同时试行：每个推动能力前沿的新模型训练后最初14天，不用于提升未来模型能力的研究，但安全、对齐等用途另有边界。文中面向立法提出的60—90天等待期是建议，不能与公司14天试验混为一谈；这也没有确认下一款Claude的商用发布日期。",
+          "analysis": "为什么值得关注：它披露了影响训练与发布节奏的实际资源取舍，使用者做模型路线规划时应保留供应商与版本替换空间。其安全改进程度仍属公司自述，不能据此认定风险已经消除。",
+          "importance": 4,
+          "importanceReason": "头部实验室披露实际训练延期与研发约束，影响前沿模型供给节奏",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "预训练",
+            "AI安全",
+            "递归自我改进",
+            "Dario Amodei"
+          ],
+          "sources": [
+            {
+              "title": "Dario Amodei原文：We Must Pace the Frontier, Part 2",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "title": "IT之家：11月30日披露与政策建议",
+              "url": "https://www.ithome.com/1/034/727.htm"
+            }
+          ],
+          "images": [],
+          "imageNote": "原文分享封面直链请求返回403，媒体页面图片链接返回透明占位图；没有确认到合适的公开真实图片，故不配图。"
+        },
+        {
+          "id": "llm-2026-12-01-openai-control",
+          "title": "OpenAI提出超智能能力阈值与安全门槛，披露9月曾暂停训练评估",
+          "category": "OpenAI",
+          "eventDate": "2026-11-30",
+          "status": "官方原则提案与历史措施披露；非新法规或模型发布",
+          "summary": "OpenAI于11月30日提出两项共同标准原则：对超智能相对人类的能力设可演进限制，跨越下一能力阈值前须证明已有足够保障。公司主张把困惑度与其他评估结合，作为共享能力标准的候选依据，并把首个阈值的关注点放在可监测性。文中还披露9月曾为安全工作暂停最强模型的训练与评估；这是对过去措施的披露，不能写成今天全面停训。",
+          "analysis": "为什么值得关注：头部实验室的讨论正从泛化承诺转向能力门槛与可验证条件，可能影响未来发布审查与部署要求。当前仍是厂商提案，尚无统一生效规则；困惑度也不能代替真实使用场景中的完整能力与安全评测。",
+          "importance": 3,
+          "importanceReason": "重要的行业治理提案，但尚未形成约束所有公司的实施标准",
+          "tags": [
+            "OpenAI",
+            "超智能",
+            "AI安全",
+            "评估",
+            "困惑度",
+            "治理"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI原文：People must remain in control of the future",
+              "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方文章正文可读取，但公开封面资源的直连尚未确认，直接网页请求返回403；不以无关模型宣传图替代。"
+        },
+        {
+          "id": "llm-2026-12-01-google-history",
+          "title": "Google将搜索历史与AI训练选择拆开，未来数月全球分批推出",
+          "category": "Google",
+          "eventDate": "2026-11-30",
+          "status": "已宣布、逐步开放；非全账号即时可用",
+          "summary": "Google于11月30日宣布为Search Services History新增独立模型训练控制，允许保留历史，同时选择不让未来搜索服务活动用于训练生成式AI。官方明确举例包括Google Search、Maps与Shopping，并说明将在未来数月全球逐步推出。本次涉及搜索服务历史，不能当成已覆盖所有Google产品的统一开关，也未承诺追溯撤回已进入训练的数据。",
+          "analysis": "对使用者的影响：可在搜索历史设置中检查账号是否已出现新选项，在保留查询记录便利性的同时管理后续训练用途。它与此前Gemini应用聊天历史设置是不同范围的控制，配置时应分别核查。",
+          "importance": 3,
+          "importanceReason": "改变大范围消费服务数据控制方式，但尚在分批推出",
+          "tags": [
+            "Google",
+            "生成式AI",
+            "搜索",
+            "Search Services History",
+            "隐私",
+            "训练数据"
+          ],
+          "sources": [
+            {
+              "title": "Google官方公告：Search Services History训练控制",
+              "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+            },
+            {
+              "title": "IT之家：12月1日中文报道",
+              "url": "https://www.ithome.com/1/034/771.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+              "alt": "Google官方配图：搜索、独立控制开关与设置图标",
+              "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+              "caption": "官方示意图，不代表所有账号已获得设置。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
