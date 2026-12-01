@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "daily-brief",
+  "month": "2026-12",
+  "updatedAt": "2026-12-01T01:10:40Z",
+  "briefs": [
+    {
+      "id": "daily-brief-2026-12-01",
+      "collectionId": "daily-brief",
+      "date": "2026-12-01",
+      "title": "最新资讯｜2026-12-01",
+      "summary": "Anthropic延后预训练；中国11月PMI；Quick Docs预览申请；Copilot旧模型移除；星辰开放权重部署生态补收。",
+      "analysis": "重点区分研发承诺与商业发售、调查指数与经济增速、申请预览与普遍可用、厂商测试与独立评测。",
+      "rawText": "# 最新资讯｜2026-12-01\n\n精选5条，按重要程度排序。以11月30日新增为主，Quick Docs采用11月29日原始公告日期，星辰权重为明确标注的近期补收；已按本栏目历史去重。游戏开发候选缺乏足够重要且可核实的新进展，本期由技术与市场信息补足。\n\n## 1. Anthropic 把下一模型预训练至少延后六周，安全承诺开始影响研发节奏\n\n**日期：2026-11-30｜重要性：4/5**\n\nDario Amodei 在 11 月 30 日公开的文章中称，Anthropic 将下一代模型预训练从 11 月推迟至 1 月，至少延后六周，以提升权重安全和对齐；若 1 月仍不满意会继续推迟，小规模内部研发并未暂停。他还宣布试行 14 天等待期：刚训练完成、推进能力前沿的模型暂不用于研发下一代更强模型，但安全研究有例外。文中提出的更长等待期与五项立法原则是政策主张，尚非已生效法律，也没有公布具体模型商业发售日。\n\n为什么值得关注：前沿模型的可用时间与投入方向，越来越受安全评估和组织治理约束。对产品规划应保留多供应商与版本回归方案；上述执行与效果主要依据公司领导人的公开披露，并非独立审计结论。\n\n配图：原文分享图及报道配图本次请求返回403，未确认可公开访问，不采用。\n\n来源：[Amodei 原文：We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)；[IT之家：11月30日报道及日期交叉核对](https://m.ithome.com/html/1034727.htm)。\n\n## 2. 中国 11 月制造业 PMI 回升至49.4%，需求仍弱于生产\n\n**日期：2026-11-30｜重要性：4/5**\n\n![国家统计局公布的2025年11月至2026年11月制造业PMI走势，经季节调整](https://www.stats.gov.cn/sj/zxfb/202611/W020261130312594304018_ORIGIN.png)\n\n*图片出处：[国家统计局原图，50%为与上月比较无变化的临界点。](https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html)*\n\n国家统计局 11 月 30 日发布的经季节调整数据显示，11 月制造业 PMI 为49.4%，比10月升0.1个百分点，仍低于50%临界点。生产指数回升至50.5%，新订单指数49.4%、与上月持平；非制造业商务活动指数49.7%，综合 PMI 产出指数50.0%。制造业调查覆盖31个行业大类、3200家样本企业，PMI是扩散指数，不能将0.1个百分点变化当作工业产出增长率。\n\n为什么值得关注：生产改善尚未伴随订单全面扩张，企业收入与利润的改善仍须结合价格、回款和后续订单核对。投资观察可跟踪供需能否持续靠拢，单个月份的调查不支持单向市场判断。\n\n来源：[国家统计局：2026年11月中国采购经理指数运行情况](https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html)。\n\n## 3. AWS Quick Docs 开放预览申请，协作从聊天进入文档本身\n\n**日期：2026-11-29｜重要性：4/5**\n\nAWS 在11月29日官方公告中介绍 Quick Docs：团队与智能体可在同一文档中起草、实时协作、通过评论请求审阅及修改，并保留修改者与信息出处。它是需管理员申请、获接受后从12月起提供访问的预览，不等于所有账号已可直接使用。公告列出的地区是美国北弗吉尼亚、俄勒冈、欧洲爱尔兰、伦敦及亚太悉尼，覆盖网页与桌面端，未单列本功能价格。\n\n为什么值得关注：办公智能体开始从生成一份文件转向持续共享上下文、审阅和版本协作。评估时应看实际权限、追溯、导出和迁移能力；厂商演示与功能描述不等于已经证实的企业生产率提升。\n\n配图：官方公告与申请页面本次访问受限，未取得经确认可用的本功能图片直链，不使用通用品牌图替代。\n\n来源：[AWS 官方：Quick Docs Preview（11月29日）](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/)；[DevelopersIO：11月30日对公告及预览条件的核对](https://dev.classmethod.jp/en/articles/20261130-aws-quick-docs-preview/)。\n\n## 4. Copilot 已移除 Claude Opus 4.8（fast），固定模型工作流需迁移\n\n**日期：2026-11-30｜重要性：3/5**\n\n![GitHub官方公告配图：Claude Opus 4.8 fast于2026年11月30日停用](https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg)\n\n*图片出处：[GitHub官方停用公告图。](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)*\n\nGitHub 11月30日宣布，Claude Opus 4.8（fast）已从所有 GitHub Copilot 体验移除，包括聊天、内联编辑、ask／agent 模式及补全。官方建议改用受支持的最新 Claude Opus 模型，旧模型不再出现在选择器中。Business／Enterprise 在默认模型启用策略下会自动启用建议替代项，但管理员关闭全局默认或显式禁用时，仍需通过组织模型策略调整。\n\n为什么值得关注：这是已经执行的渠道可用性变化，会影响固定模型的团队流程与测试基线。迁移后应重新检查代码质量、响应耗时和组织权限；不能据这份 Copilot 通知推断所有第三方 API 渠道状态。\n\n来源：[GitHub 官方变更日志：Claude Opus 4.8（fast）停用](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/)。\n\n## 5. 星辰 Xing4.1-Preview 开放权重：国产训练栈与部署生态值得看\n\n**日期：2026-11-25｜重要性：3/5**\n\n近期未收录补充：官方仓库记录 Xing4.1-Preview 于11月23日开源，Hugging Face Transformers格式权重仓库于11月25日建立，并非今天首次发布。中国电信人工智能团队提供的模型为2850亿总参数、每词元激活约170亿参数的MoE，原生上下文宣称为100万词元，采用8192张昇腾910C与MindSpore训练，并以Apache-2.0开放。模型卡提供转换后的safetensors权重及框架部署说明；评测表混合厂商自测和其他来源，不同编排框架与参数条件下的成绩不能直接排成统一名次。\n\n为什么值得关注：这是国产算力训练与开放推理生态衔接的具体案例，便于研究代码、长上下文和智能体部署。激活170亿参数不意味着只需装载170亿参数权重；完整部署仍需评估显存、KV缓存、框架适配和实际任务效果，不能当作轻量桌面模型。\n\n配图：官方README及模型卡未提供相关实景或架构图片文件，不用参数徽章或无关芯片图凑图。\n\n来源：[官方 GitHub：发布记录、架构与部署说明](https://github.com/XingChen-AGI/Xing4.1-Preview)；[官方 Hugging Face 模型卡与权重](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)；[Hugging Face 仓库元数据：建立时间核对](https://huggingface.co/api/models/XingChen-AGI/Xing4.1-Preview)。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-01T01:10:40Z，日期Asia/Shanghai。优先检索过去24小时，补充11月29日官方产品公告及11月25日开放权重仓库资料，注明模型11月23日开源背景；读取本栏目近期月文件去重。覆盖英文官方公告、中文科技媒体、GitHub/Hugging Face及宏观统计；实际核查Amodei原文、GitHub变更、模型卡与官方统计表。配图实际请求200并检查内容；受限图片未保存，未含私人信息。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-01-anthropic-pacing",
+          "title": "Anthropic 把下一模型预训练至少延后六周，安全承诺开始影响研发节奏",
+          "category": "AI / 智能体",
+          "eventDate": "2026-11-30",
+          "summary": "Dario Amodei 在 11 月 30 日公开的文章中称，Anthropic 将下一代模型预训练从 11 月推迟至 1 月，至少延后六周，以提升权重安全和对齐；若 1 月仍不满意会继续推迟，小规模内部研发并未暂停。他还宣布试行 14 天等待期：刚训练完成、推进能力前沿的模型暂不用于研发下一代更强模型，但安全研究有例外。文中提出的更长等待期与五项立法原则是政策主张，尚非已生效法律，也没有公布具体模型商业发售日。",
+          "analysis": "为什么值得关注：前沿模型的可用时间与投入方向，越来越受安全评估和组织治理约束。对产品规划应保留多供应商与版本回归方案；上述执行与效果主要依据公司领导人的公开披露，并非独立审计结论。",
+          "importance": 4,
+          "importanceReason": "重要研发节奏、宏观数据或产品工作流变化。",
+          "tags": [
+            "AI / 智能体",
+            "anthropic-pacing"
+          ],
+          "sources": [
+            {
+              "title": "Amodei 原文：We Must Pace the Frontier, Part 2",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "title": "IT之家：11月30日报道及日期交叉核对",
+              "url": "https://m.ithome.com/html/1034727.htm"
+            }
+          ],
+          "images": [],
+          "imageNote": "原文分享图及报道配图本次请求返回403，未确认可公开访问，不采用。"
+        },
+        {
+          "id": "daily-brief-2026-12-01-china-pmi",
+          "title": "中国 11 月制造业 PMI 回升至49.4%，需求仍弱于生产",
+          "category": "财经 / 市场",
+          "eventDate": "2026-11-30",
+          "summary": "国家统计局 11 月 30 日发布的经季节调整数据显示，11 月制造业 PMI 为49.4%，比10月升0.1个百分点，仍低于50%临界点。生产指数回升至50.5%，新订单指数49.4%、与上月持平；非制造业商务活动指数49.7%，综合 PMI 产出指数50.0%。制造业调查覆盖31个行业大类、3200家样本企业，PMI是扩散指数，不能将0.1个百分点变化当作工业产出增长率。",
+          "analysis": "为什么值得关注：生产改善尚未伴随订单全面扩张，企业收入与利润的改善仍须结合价格、回款和后续订单核对。投资观察可跟踪供需能否持续靠拢，单个月份的调查不支持单向市场判断。",
+          "importance": 4,
+          "importanceReason": "重要研发节奏、宏观数据或产品工作流变化。",
+          "tags": [
+            "财经 / 市场",
+            "china-pmi"
+          ],
+          "sources": [
+            {
+              "title": "国家统计局：2026年11月中国采购经理指数运行情况",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/W020261130312594304018_ORIGIN.png",
+              "alt": "国家统计局公布的2025年11月至2026年11月制造业PMI走势，经季节调整",
+              "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+              "caption": "国家统计局原图，50%为与上月比较无变化的临界点。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-01-quick-docs",
+          "title": "AWS Quick Docs 开放预览申请，协作从聊天进入文档本身",
+          "category": "科技 / 产品",
+          "eventDate": "2026-11-29",
+          "summary": "AWS 在11月29日官方公告中介绍 Quick Docs：团队与智能体可在同一文档中起草、实时协作、通过评论请求审阅及修改，并保留修改者与信息出处。它是需管理员申请、获接受后从12月起提供访问的预览，不等于所有账号已可直接使用。公告列出的地区是美国北弗吉尼亚、俄勒冈、欧洲爱尔兰、伦敦及亚太悉尼，覆盖网页与桌面端，未单列本功能价格。",
+          "analysis": "为什么值得关注：办公智能体开始从生成一份文件转向持续共享上下文、审阅和版本协作。评估时应看实际权限、追溯、导出和迁移能力；厂商演示与功能描述不等于已经证实的企业生产率提升。",
+          "importance": 4,
+          "importanceReason": "重要研发节奏、宏观数据或产品工作流变化。",
+          "tags": [
+            "科技 / 产品",
+            "quick-docs"
+          ],
+          "sources": [
+            {
+              "title": "AWS 官方：Quick Docs Preview（11月29日）",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+            },
+            {
+              "title": "DevelopersIO：11月30日对公告及预览条件的核对",
+              "url": "https://dev.classmethod.jp/en/articles/20261130-aws-quick-docs-preview/"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方公告与申请页面本次访问受限，未取得经确认可用的本功能图片直链，不使用通用品牌图替代。"
+        },
+        {
+          "id": "daily-brief-2026-12-01-copilot-retirement",
+          "title": "Copilot 已移除 Claude Opus 4.8（fast），固定模型工作流需迁移",
+          "category": "软件工程 / 开发工具",
+          "eventDate": "2026-11-30",
+          "summary": "GitHub 11月30日宣布，Claude Opus 4.8（fast）已从所有 GitHub Copilot 体验移除，包括聊天、内联编辑、ask／agent 模式及补全。官方建议改用受支持的最新 Claude Opus 模型，旧模型不再出现在选择器中。Business／Enterprise 在默认模型启用策略下会自动启用建议替代项，但管理员关闭全局默认或显式禁用时，仍需通过组织模型策略调整。",
+          "analysis": "为什么值得关注：这是已经执行的渠道可用性变化，会影响固定模型的团队流程与测试基线。迁移后应重新检查代码质量、响应耗时和组织权限；不能据这份 Copilot 通知推断所有第三方 API 渠道状态。",
+          "importance": 3,
+          "importanceReason": "影响开发者渠道选择或开放部署实践。",
+          "tags": [
+            "软件工程 / 开发工具",
+            "copilot-retirement"
+          ],
+          "sources": [
+            {
+              "title": "GitHub 官方变更日志：Claude Opus 4.8（fast）停用",
+              "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg",
+              "alt": "GitHub官方公告配图：Claude Opus 4.8 fast于2026年11月30日停用",
+              "sourceUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+              "caption": "GitHub官方停用公告图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-01-xing-preview",
+          "title": "星辰 Xing4.1-Preview 开放权重：国产训练栈与部署生态值得看",
+          "category": "AI / 开源",
+          "eventDate": "2026-11-25",
+          "summary": "近期未收录补充：官方仓库记录 Xing4.1-Preview 于11月23日开源，Hugging Face Transformers格式权重仓库于11月25日建立，并非今天首次发布。中国电信人工智能团队提供的模型为2850亿总参数、每词元激活约170亿参数的MoE，原生上下文宣称为100万词元，采用8192张昇腾910C与MindSpore训练，并以Apache-2.0开放。模型卡提供转换后的safetensors权重及框架部署说明；评测表混合厂商自测和其他来源，不同编排框架与参数条件下的成绩不能直接排成统一名次。",
+          "analysis": "为什么值得关注：这是国产算力训练与开放推理生态衔接的具体案例，便于研究代码、长上下文和智能体部署。激活170亿参数不意味着只需装载170亿参数权重；完整部署仍需评估显存、KV缓存、框架适配和实际任务效果，不能当作轻量桌面模型。",
+          "importance": 3,
+          "importanceReason": "影响开发者渠道选择或开放部署实践。",
+          "tags": [
+            "AI / 开源",
+            "xing-preview"
+          ],
+          "sources": [
+            {
+              "title": "官方 GitHub：发布记录、架构与部署说明",
+              "url": "https://github.com/XingChen-AGI/Xing4.1-Preview"
+            },
+            {
+              "title": "官方 Hugging Face 模型卡与权重",
+              "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+            },
+            {
+              "title": "Hugging Face 仓库元数据：建立时间核对",
+              "url": "https://huggingface.co/api/models/XingChen-AGI/Xing4.1-Preview"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方README及模型卡未提供相关实景或架构图片文件，不用参数徽章或无关芯片图凑图。"
+        }
+      ]
+    }
+  ]
+}
