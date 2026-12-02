@@ -2,8 +2,98 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-12",
-  "updatedAt": "2026-12-01T01:22:16Z",
+  "updatedAt": "2026-12-02T01:22:01.127Z",
   "briefs": [
+    {
+      "id": "health-2026-12-02",
+      "collectionId": "health",
+      "date": "2026-12-02",
+      "title": "健康｜2026-12-02",
+      "summary": "本期2条：圭亚那获WHO消除HIV与梅毒母婴传播公共卫生威胁认证；新专题梳理减重用药的女性健康与长期安全，核对现行药监边界。",
+      "analysis": "区分公共卫生认证、政策证据解读与新临床试验；把长期功能、安全及服务连续性置于体重数字或宣传结论之前。",
+      "rawText": "# 健康｜2026-12-02\n\n## 今日 Top 3\n\n本期保留2条：近24小时新增及近7天回溯经核验、去重后，不为凑满3条收录低价值内容。12月1日转载的抗阻运动试验原始发布于11月10日，另有加拿大药物批准日期为11月13日，均不作为本期新消息。以下为新闻与一般健康科普。\n\n### 1．WHO认证圭亚那消除HIV与梅毒母婴传播公共卫生威胁\n\n发布时间：2026-12-01。重要性：4/5（经权威机构确认的重大公共卫生进展，并有国内当日权威防治科普可供参考）。\n\nWHO于12月1日宣布，圭亚那已获消除HIV和梅毒母婴传播作为公共卫生问题的认证，成为美洲新增达标国家。官方将成果归于产前检测、及时治疗、妇幼服务整合，以及向偏远社区延伸的远程医疗和待产服务。证据类型是公共卫生项目认证，并非新药试验；“消除公共卫生问题”不等于零感染、根除病原体，仍须持续监测和维持服务。\n\n为什么值得关注：它显示预防、检测与治疗连续衔接能够改善母婴健康，主要适用于理解公共卫生服务体系。中国疾控中心艾防中心12月1日科普另提醒，暴露后应及时到专业机构评估，72小时是预防评估的关键时限，自检阳性仍需确认；这是现行知识的再说明，不是新疗法或个人用药建议。\n\n证据类型：WHO公共卫生项目认证；中国疾控中心既有防治知识科普。\n\n主要局限：公告未公布完整验证数据集，不能据此计算个体风险或将认证解释为零传播；防治流程需专业机构评估。\n\n![圭亚那代表领取消除HIV及梅毒母婴传播认证](https://www.paho.org/sites/default/files/styles/max_650x650/public/2026/12/261201-news-guy-m2c-hiv-main-1000x600.jpg?itok=-rsc3bO9)\n\n[图片出处](https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis)；PAHO于2026年12月1日发布的认证现场图。\n\n[WHO新闻稿：2026年12月1日认证](https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis)｜[北京市政府转载中国疾控中心艾防中心：12月1日防治问答](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261201_4961601.html)｜[PAHO正式公告及认证现场图（12月1日）](https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis)\n\n### 2．新证据梳理提醒：减重用药还需关注生育计划、相互作用与肌肉健康\n\n发布时间：2026-12-01。重要性：3/5（当日发布的综合分析补充减重治疗长期安全视角，证据等级低于新随机试验，明确适用地区与局限）。\n\n苏格兰议会信息中心（SPICe）12月1日发布女性与GLP-1类药物专题，梳理避孕、妊娠、绝经期和瘦体重变化等问题；这是政策与证据解读，不是新随机试验或新批准。关键安全信息另核对英国MHRA现行资料：部分药物可能影响口服避孕药效果，孕期、备孕及哺乳要求须按具体药物区分，不能将全类药物一概而论。其引用的观察性发现不能证明药物改善生育或其他长期结局，本期不采用缺乏必要口径的性别减重效果比较。\n\n为什么值得关注：适用于了解这类治疗长期安全与生活安排的人；体重管理需兼顾可持续饮食活动、肌肉功能和专业随访，而非只看体重数字。以英国资料中的替尔泊肽Mounjaro为例，获批用途涵盖特定人群的糖尿病与体重管理并需配合饮食运动；英国要求不替代中国批准信息与个体评估，不据此自行调整药物或避孕方案。\n\n证据类型：议会研究部门综合解读；关键安全边界核对英国药监机构现行公众资料。\n\n主要局限：非新增临床试验或诊疗指南；引用研究类型不同，长期结局和因果关系仍有限；原专题部分笼统提醒不能代替药监对具体药物的最新区分。\n\n缺图：原专题封面在原站及图片CDN均访问超时；不以肥胖率背景图代替药物安全事件图。\n\n[SPICe专题：GLP-1 medicines and women’s health（12月1日）](https://spice-spotlight.scot/2026/12/01/glp-1-medicines-and-womens-health/)｜[英国MHRA现行资料：适应证、妊娠、哺乳及相互作用](https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know)\n\n",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "生成时间：2026-12-02T01:22:01.127Z；主要检索2026-12-01至12-02（Asia/Shanghai），不足补查近7天；读取12月1日与11月近期健康归档去重。综合WHO／PAHO、中国疾控及政府转载、期刊与大学新闻、苏格兰议会SPICe与英国MHRA。实际打开WHO、政府转载、SPICe及MHRA，PAHO正文与图片经公开HTTP读取；认证现场图片200 image/jpeg并目视确认。核实抗阻训练报道原始日期11月10日、加拿大Foundayo批准11月13日后排除；未把转载日期当研究新日期。无本期可收录的重要新随机试验，不凑条目；本期2条，重要性4为权威公共卫生里程碑、3为有实践价值的安全证据梳理。未读取或写入个人健康数据。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-12-02-guyana-emtct",
+          "title": "WHO认证圭亚那消除HIV与梅毒母婴传播公共卫生威胁",
+          "category": "医学",
+          "eventDate": "2026-12-01",
+          "summary": "WHO于12月1日宣布，圭亚那已获消除HIV和梅毒母婴传播作为公共卫生问题的认证，成为美洲新增达标国家。官方将成果归于产前检测、及时治疗、妇幼服务整合，以及向偏远社区延伸的远程医疗和待产服务。证据类型是公共卫生项目认证，并非新药试验；“消除公共卫生问题”不等于零感染、根除病原体，仍须持续监测和维持服务。",
+          "analysis": "为什么值得关注：它显示预防、检测与治疗连续衔接能够改善母婴健康，主要适用于理解公共卫生服务体系。中国疾控中心艾防中心12月1日科普另提醒，暴露后应及时到专业机构评估，72小时是预防评估的关键时限，自检阳性仍需确认；这是现行知识的再说明，不是新疗法或个人用药建议。",
+          "evidenceType": "WHO公共卫生项目认证；中国疾控中心既有防治知识科普",
+          "limitations": "公告未公布完整验证数据集，不能据此计算个体风险或将认证解释为零传播；防治流程需专业机构评估。",
+          "importance": 4,
+          "importanceReason": "经权威机构确认的重大公共卫生进展，并有国内当日权威防治科普可供参考",
+          "tags": [
+            "HIV",
+            "梅毒",
+            "母婴传播",
+            "WHO",
+            "检测",
+            "公共卫生"
+          ],
+          "sources": [
+            {
+              "title": "WHO新闻稿：2026年12月1日认证",
+              "url": "https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis"
+            },
+            {
+              "title": "北京市政府转载中国疾控中心艾防中心：12月1日防治问答",
+              "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261201_4961601.html"
+            },
+            {
+              "title": "PAHO正式公告及认证现场图（12月1日）",
+              "url": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.paho.org/sites/default/files/styles/max_650x650/public/2026/12/261201-news-guy-m2c-hiv-main-1000x600.jpg?itok=-rsc3bO9",
+              "alt": "圭亚那代表领取消除HIV及梅毒母婴传播认证",
+              "sourceUrl": "https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis",
+              "caption": "PAHO于2026年12月1日发布的认证现场图。"
+            }
+          ]
+        },
+        {
+          "id": "health-2026-12-02-glp1-womens-health",
+          "title": "新证据梳理提醒：减重用药还需关注生育计划、相互作用与肌肉健康",
+          "category": "减重",
+          "eventDate": "2026-12-01",
+          "summary": "苏格兰议会信息中心（SPICe）12月1日发布女性与GLP-1类药物专题，梳理避孕、妊娠、绝经期和瘦体重变化等问题；这是政策与证据解读，不是新随机试验或新批准。关键安全信息另核对英国MHRA现行资料：部分药物可能影响口服避孕药效果，孕期、备孕及哺乳要求须按具体药物区分，不能将全类药物一概而论。其引用的观察性发现不能证明药物改善生育或其他长期结局，本期不采用缺乏必要口径的性别减重效果比较。",
+          "analysis": "为什么值得关注：适用于了解这类治疗长期安全与生活安排的人；体重管理需兼顾可持续饮食活动、肌肉功能和专业随访，而非只看体重数字。以英国资料中的替尔泊肽Mounjaro为例，获批用途涵盖特定人群的糖尿病与体重管理并需配合饮食运动；英国要求不替代中国批准信息与个体评估，不据此自行调整药物或避孕方案。",
+          "evidenceType": "议会研究部门综合解读；关键安全边界核对英国药监机构现行公众资料",
+          "limitations": "非新增临床试验或诊疗指南；引用研究类型不同，长期结局和因果关系仍有限；原专题部分笼统提醒不能代替药监对具体药物的最新区分。",
+          "importance": 3,
+          "importanceReason": "当日发布的综合分析补充减重治疗长期安全视角，证据等级低于新随机试验，明确适用地区与局限",
+          "tags": [
+            "GLP-1",
+            "体重管理",
+            "女性健康",
+            "妊娠",
+            "药物相互作用",
+            "肌肉健康",
+            "英国"
+          ],
+          "sources": [
+            {
+              "title": "SPICe专题：GLP-1 medicines and women’s health（12月1日）",
+              "url": "https://spice-spotlight.scot/2026/12/01/glp-1-medicines-and-womens-health/"
+            },
+            {
+              "title": "英国MHRA现行资料：适应证、妊娠、哺乳及相互作用",
+              "url": "https://www.gov.uk/government/publications/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know/glp-1-medicines-for-weight-loss-and-diabetes-what-you-need-to-know"
+            }
+          ],
+          "images": [],
+          "imageNote": "原专题封面在原站及图片CDN均访问超时；不以肥胖率背景图代替药物安全事件图。"
+        }
+      ]
+    },
     {
       "id": "health-2026-12-01",
       "collectionId": "health",
