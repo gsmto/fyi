@@ -2,8 +2,225 @@
   "schemaVersion": 1,
   "collectionId": "games",
   "month": "2026-12",
-  "updatedAt": "2026-12-01T01:17:38Z",
+  "updatedAt": "2026-12-02T01:18:05.696Z",
   "briefs": [
+    {
+      "id": "games-2026-12-02",
+      "collectionId": "games",
+      "date": "2026-12-02",
+      "title": "游戏｜2026-12-02",
+      "summary": "卡比新作3月4日定档；Steam取消2027年2月新品节；《风云五千年》展示实机，《Hela》正式发售，Lufia合集与Second Stone更新日期或平台。",
+      "analysis": "聚焦明确发售、实质演示和影响独立发行的渠道变化；区分预告、试玩和正式版，保留地区商店同步与语言差异。",
+      "rawText": "# 游戏｜2026-12-02\n\n## 今日重点\n\n精选6条：卡比新作定档、Steam新品节取消对发行节奏的影响，以及国产大战略实机与合作冒险正式发售。以12月1日新增为主；Steam条目为11月30日重要补录。按主要研发／发行主体所在地划分，跨国发行合作另注明；综合重要性排序为下列编号。\n\n## 国内\n\n### 3．《风云五千年：春秋战国》首次展示约四分钟实机\n\n事件／发布：2026-12-01。重要性：4/5。\n\n12月1日，国产即时大战略游戏《风云五千年：春秋战国》公开约四分钟实机，展示中国历史题材的领地经营、人才培养、外交与征战。Steam官方商店列开发及发行均为Tachyon Games、平台Windows PC，发售日仍为待公布；媒体另称将上WeGame，本次未核到该渠道正式发售日期。\n\n为什么值得关注：国产单机在历史大战略方向出现可观察的实际玩法，适合继续看系统交互、AI及后续试玩反馈。目前是演示而非试玩开放或正式发售，不预判成品质量。\n\n![《风云五千年：春秋战国》官方商店封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3731360/8921414e02f7419a71faf8a70a3738708460b366/header.jpg?t=1796107228)\n\n[图片出处](https://store.steampowered.com/app/3731360/)；Steam官方商店图；非本次实机截图。\n\n[Steam官方商店](https://store.steampowered.com/app/3731360/)｜[游民星空：12月1日实机报道](https://www.gamersky.com/news/202612/2256904.shtml)\n\n## 国外\n\n### 1．《Kirby and the World Beyond》定于2027年3月4日登陆Switch 2\n\n事件／发布：2026-12-01。重要性：5/5。\n\n任天堂12月1日公布新预告并确定发售日，北美官方商店现列2027年3月4日、平台Switch 2。HAL Laboratory开发的3D冒险将复制能力用于自由探索，例如借炸弹弹跳、剑攀爬与高速移动；这是已定档的未发售作品，不是今天上线。\n\n为什么值得关注：这是任天堂重要系列向更自由3D探索推进的新作，明确日期让2027年春季主机阵容更清晰。预告不能代替独立评测；具体地区解锁时刻仍应以各区商店为准。\n\n缺图：已检索任天堂官方截图直链，但访问超时，无法确认可公开访问；不使用无关图片。\n\n[任天堂北美官方商店](https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/)｜[Gematsu：12月1日定档及新预告](https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027)\n\n### 2．Valve取消2027年2月新品节，开发者需重新安排Demo推广\n\n事件／发布：2026-11-30。重要性：4/5。\n\nValve于11月30日宣布取消原定2027年2月22日至3月1日的Steam新品节，官方文档已标明取消；本条为近7天重要补录。公告提及审核积压、参展规模和新伙伴入驻延误，并计划为6月场改进。原定12月8日问答也暂停，已报名项目自动退出2月场。\n\n为什么值得关注：这会直接影响独立游戏上线前的Demo曝光和愿望单积累；若游戏在下一届前发售，仍不能以已发售游戏身份参展。不能将本次取消解释为全年活动停办，也没有证据将原因全部归结为AI。平台：PC／Steam；取消的是活动，非Steam服务。\n\n缺图：官方新闻页仅返回通用Steam News分享图，未核得与此次取消直接对应的可用配图，不拿通用图凑数。\n\n[Valve官方公告](https://store.steampowered.com/news/group/4145017/view/696530069632320391)｜[Steamworks：February 2027 CANCELLED](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027)\n\n### 4．《Hela: of Mice & Magic》正式发售，支持单人及跨平台合作\n\n事件／发布：2026-12-01。重要性：4/5。\n\nWindup Games的老鼠视角3D冒险于12月1日正式推出，发行公告确认PS5、Xbox Series X|S、Switch 2和PC；Steam接口也已标记正式发售。游戏可单人、双人本地分屏或最多四人线上跨平台游玩，以物理交互和环境解谜展开探索。主体为瑞典研发、Knights Peak发行，Steam另列中国发行方Boltray Games及Shochiku，属跨国发行合作。\n\n为什么值得关注：它提供单人与合作兼容的独立冒险选择，值得观察跨平台联机、分屏表现与正式版口碑。这里核实的是发售与功能，尚不以厂商奖项或愿望单数字当作评测共识；各区上架及实体版供货以当地商店为准。\n\n![《Hela: of Mice & Magic》老鼠主角官方封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796126887)\n\n[图片出处](https://store.steampowered.com/app/3161310/)\n\n[Microids官方发行新闻：12月1日现已发售](https://www.microids.com/hela-of-mice-magic-is-available-now/)｜[Steam官方商店](https://store.steampowered.com/app/3161310/)\n\n### 5．《Lufia I & II: The Sinistrals Saga》定档2027年4月22日\n\n事件／发布：2026-12-01。重要性：3/5。\n\nTAITO与Clear River Games于12月1日公布，合集将于2027年4月22日登陆PS5、Switch 2、Switch及PC／Steam，带来两部16位时代JRPG及便利性改进。日本研发与欧洲发行方合作，保留原作像素和主要玩法，并加入经验值辅助、存读档等功能。检索时Steam与TAITO专题页日期字段仍只写2027年，精确日期依据发行公告报道。\n\n为什么值得关注：它把有代表性的回合制战斗、机关谜题与99层Ancient Cave设计带回现代平台，兼具游玩和设计参考价值。TAITO说明主机日／亚洲版与欧美版语言组合不同，Steam覆盖全部所列语言；购买前需核对地区版本。\n\n![《Lufia I & II: The Sinistrals Saga》官方商店封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4027620/297c9d8bbe749f00dafc92b9e741fa5d5f0d42fd/header.jpg?t=1796133323)\n\n[图片出处](https://store.steampowered.com/app/4027620/)\n\n[Gematsu：12月1日发行公告](https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027)｜[TAITO官方专题：平台及地区语言说明](https://www.taito.co.jp/en/lufia)｜[Steam官方商店](https://store.steampowered.com/app/4027620/)\n\n### 6．《Second Stone》追加PS5、Xbox Series及Switch 2版本\n\n事件／发布：2026-12-01。重要性：3/5。\n\nHeadup与Skyward Entertainment于12月1日宣布，动作RPG《Second Stone》将同时登陆PS5、Xbox Series X|S、Switch 2与此前确认的PC渠道（Steam、Epic及GOG），并公开主机宣传片。玩法结合高速移动、元素石组合、镜像世界探索及程序化迷宫；本次尚未公布正式发售日。\n\n为什么值得关注：独立动作RPG的潜在受众从PC扩展到多主机，元素组合与高机动探索可作为设计观察点。新增平台公告不等于各主机已开放试玩，旧PC Demo也不代表最终版本品质。\n\n![《Second Stone》官方商店封面：明暗两个世界](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557360/926a126d96cc9d06185873320eb27098c0519bbd/header.jpg?t=1794989265)\n\n[图片出处](https://store.steampowered.com/app/3557360/)\n\n[Gematsu：12月1日主机平台公告及官方预告](https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions)｜[Steam官方商店](https://store.steampowered.com/app/3557360/)\n\n继续跟进：新品节调整后，独立团队的送审与Demo窗口是否顺利重排；新公布平台的实际表现仍需正式试玩或评测。国产大战略先看后续系统演示与可试玩版本，不以首曝热度替代成品判断。\n",
+      "completeness": "full",
+      "sourceConversation": "游戏",
+      "provenance": "生成时间：2026-12-02T01:18:05.696Z；以2026-12-01至12-02（Asia/Shanghai）新增为主，补查2026-11-26以来未归档事件，纳入11月30日Steam取消公告。已读12月1日及11月近期归档去重。国内检索游民、3DM及Steam，国外检索Nintendo、Steamworks、Microids、TAITO、开发商／发行方公告与Gematsu等；Steam元数据核实发售状态和4张封面，图片HTTPS实际200并目视核对；卡比官方图超时、Steam通用图不采用。重要性5为头部重大新作明确日期，4为重大渠道变化／实质国产演示／值得关注正式发售，3为合集定档及独立作品扩平台。",
+      "score": 5,
+      "items": [
+        {
+          "id": "games-2026-12-02-kirby",
+          "title": "《Kirby and the World Beyond》定于2027年3月4日登陆Switch 2",
+          "category": "国外",
+          "eventDate": "2026-12-01",
+          "summary": "任天堂12月1日公布新预告并确定发售日，北美官方商店现列2027年3月4日、平台Switch 2。HAL Laboratory开发的3D冒险将复制能力用于自由探索，例如借炸弹弹跳、剑攀爬与高速移动；这是已定档的未发售作品，不是今天上线。",
+          "analysis": "为什么值得关注：这是任天堂重要系列向更自由3D探索推进的新作，明确日期让2027年春季主机阵容更清晰。预告不能代替独立评测；具体地区解锁时刻仍应以各区商店为准。",
+          "importance": 5,
+          "tags": [
+            "Switch 2",
+            "动作冒险",
+            "Kirby and the World Beyond",
+            "Nintendo",
+            "HAL Laboratory"
+          ],
+          "sources": [
+            {
+              "title": "任天堂北美官方商店",
+              "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+            },
+            {
+              "title": "Gematsu：12月1日定档及新预告",
+              "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
+            }
+          ],
+          "images": [],
+          "imageNote": "已检索任天堂官方截图直链，但访问超时，无法确认可公开访问；不使用无关图片。"
+        },
+        {
+          "id": "games-2026-12-02-steam-next-fest",
+          "title": "Valve取消2027年2月新品节，开发者需重新安排Demo推广",
+          "category": "国外",
+          "eventDate": "2026-11-30",
+          "summary": "Valve于11月30日宣布取消原定2027年2月22日至3月1日的Steam新品节，官方文档已标明取消；本条为近7天重要补录。公告提及审核积压、参展规模和新伙伴入驻延误，并计划为6月场改进。原定12月8日问答也暂停，已报名项目自动退出2月场。",
+          "analysis": "为什么值得关注：这会直接影响独立游戏上线前的Demo曝光和愿望单积累；若游戏在下一届前发售，仍不能以已发售游戏身份参展。不能将本次取消解释为全年活动停办，也没有证据将原因全部归结为AI。平台：PC／Steam；取消的是活动，非Steam服务。",
+          "importance": 4,
+          "tags": [
+            "PC",
+            "Steam",
+            "独立游戏",
+            "Next Fest",
+            "发行"
+          ],
+          "sources": [
+            {
+              "title": "Valve官方公告",
+              "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391"
+            },
+            {
+              "title": "Steamworks：February 2027 CANCELLED",
+              "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方新闻页仅返回通用Steam News分享图，未核得与此次取消直接对应的可用配图，不拿通用图凑数。"
+        },
+        {
+          "id": "games-2026-12-02-history",
+          "title": "《风云五千年：春秋战国》首次展示约四分钟实机",
+          "category": "国内",
+          "eventDate": "2026-12-01",
+          "summary": "12月1日，国产即时大战略游戏《风云五千年：春秋战国》公开约四分钟实机，展示中国历史题材的领地经营、人才培养、外交与征战。Steam官方商店列开发及发行均为Tachyon Games、平台Windows PC，发售日仍为待公布；媒体另称将上WeGame，本次未核到该渠道正式发售日期。",
+          "analysis": "为什么值得关注：国产单机在历史大战略方向出现可观察的实际玩法，适合继续看系统交互、AI及后续试玩反馈。目前是演示而非试玩开放或正式发售，不预判成品质量。",
+          "importance": 4,
+          "tags": [
+            "PC",
+            "Steam",
+            "WeGame",
+            "即时大战略",
+            "风云五千年：春秋战国",
+            "Tachyon Games"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方商店",
+              "url": "https://store.steampowered.com/app/3731360/"
+            },
+            {
+              "title": "游民星空：12月1日实机报道",
+              "url": "https://www.gamersky.com/news/202612/2256904.shtml"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3731360/8921414e02f7419a71faf8a70a3738708460b366/header.jpg?t=1796107228",
+              "alt": "《风云五千年：春秋战国》官方商店封面",
+              "sourceUrl": "https://store.steampowered.com/app/3731360/",
+              "caption": "Steam官方商店图；非本次实机截图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-02-hela",
+          "title": "《Hela: of Mice & Magic》正式发售，支持单人及跨平台合作",
+          "category": "国外",
+          "eventDate": "2026-12-01",
+          "summary": "Windup Games的老鼠视角3D冒险于12月1日正式推出，发行公告确认PS5、Xbox Series X|S、Switch 2和PC；Steam接口也已标记正式发售。游戏可单人、双人本地分屏或最多四人线上跨平台游玩，以物理交互和环境解谜展开探索。主体为瑞典研发、Knights Peak发行，Steam另列中国发行方Boltray Games及Shochiku，属跨国发行合作。",
+          "analysis": "为什么值得关注：它提供单人与合作兼容的独立冒险选择，值得观察跨平台联机、分屏表现与正式版口碑。这里核实的是发售与功能，尚不以厂商奖项或愿望单数字当作评测共识；各区上架及实体版供货以当地商店为准。",
+          "importance": 4,
+          "tags": [
+            "PC",
+            "PS5",
+            "Xbox Series X|S",
+            "Switch 2",
+            "合作冒险",
+            "Hela: of Mice & Magic",
+            "Windup Games"
+          ],
+          "sources": [
+            {
+              "title": "Microids官方发行新闻：12月1日现已发售",
+              "url": "https://www.microids.com/hela-of-mice-magic-is-available-now/"
+            },
+            {
+              "title": "Steam官方商店",
+              "url": "https://store.steampowered.com/app/3161310/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796126887",
+              "alt": "《Hela: of Mice & Magic》老鼠主角官方封面",
+              "sourceUrl": "https://store.steampowered.com/app/3161310/"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-02-lufia",
+          "title": "《Lufia I & II: The Sinistrals Saga》定档2027年4月22日",
+          "category": "国外",
+          "eventDate": "2026-12-01",
+          "summary": "TAITO与Clear River Games于12月1日公布，合集将于2027年4月22日登陆PS5、Switch 2、Switch及PC／Steam，带来两部16位时代JRPG及便利性改进。日本研发与欧洲发行方合作，保留原作像素和主要玩法，并加入经验值辅助、存读档等功能。检索时Steam与TAITO专题页日期字段仍只写2027年，精确日期依据发行公告报道。",
+          "analysis": "为什么值得关注：它把有代表性的回合制战斗、机关谜题与99层Ancient Cave设计带回现代平台，兼具游玩和设计参考价值。TAITO说明主机日／亚洲版与欧美版语言组合不同，Steam覆盖全部所列语言；购买前需核对地区版本。",
+          "importance": 3,
+          "tags": [
+            "PC",
+            "PS5",
+            "Switch",
+            "Switch 2",
+            "JRPG",
+            "Lufia I & II",
+            "TAITO",
+            "Clear River Games"
+          ],
+          "sources": [
+            {
+              "title": "Gematsu：12月1日发行公告",
+              "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027"
+            },
+            {
+              "title": "TAITO官方专题：平台及地区语言说明",
+              "url": "https://www.taito.co.jp/en/lufia"
+            },
+            {
+              "title": "Steam官方商店",
+              "url": "https://store.steampowered.com/app/4027620/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4027620/297c9d8bbe749f00dafc92b9e741fa5d5f0d42fd/header.jpg?t=1796133323",
+              "alt": "《Lufia I & II: The Sinistrals Saga》官方商店封面",
+              "sourceUrl": "https://store.steampowered.com/app/4027620/"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-02-second-stone",
+          "title": "《Second Stone》追加PS5、Xbox Series及Switch 2版本",
+          "category": "国外",
+          "eventDate": "2026-12-01",
+          "summary": "Headup与Skyward Entertainment于12月1日宣布，动作RPG《Second Stone》将同时登陆PS5、Xbox Series X|S、Switch 2与此前确认的PC渠道（Steam、Epic及GOG），并公开主机宣传片。玩法结合高速移动、元素石组合、镜像世界探索及程序化迷宫；本次尚未公布正式发售日。",
+          "analysis": "为什么值得关注：独立动作RPG的潜在受众从PC扩展到多主机，元素组合与高机动探索可作为设计观察点。新增平台公告不等于各主机已开放试玩，旧PC Demo也不代表最终版本品质。",
+          "importance": 3,
+          "tags": [
+            "PC",
+            "PS5",
+            "Xbox Series X|S",
+            "Switch 2",
+            "动作RPG",
+            "Second Stone",
+            "Headup",
+            "Skyward Entertainment"
+          ],
+          "sources": [
+            {
+              "title": "Gematsu：12月1日主机平台公告及官方预告",
+              "url": "https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions"
+            },
+            {
+              "title": "Steam官方商店",
+              "url": "https://store.steampowered.com/app/3557360/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557360/926a126d96cc9d06185873320eb27098c0519bbd/header.jpg?t=1794989265",
+              "alt": "《Second Stone》官方商店封面：明暗两个世界",
+              "sourceUrl": "https://store.steampowered.com/app/3557360/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "games-2026-12-01",
       "collectionId": "games",
