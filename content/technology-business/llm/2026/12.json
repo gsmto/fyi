@@ -2,8 +2,146 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-12",
-  "updatedAt": "2026-12-01T01:26:40Z",
+  "updatedAt": "2026-12-02T01:27:14.410Z",
   "briefs": [
+    {
+      "id": "llm-2026-12-02",
+      "collectionId": "llm",
+      "date": "2026-12-02",
+      "title": "大模型｜2026-12-02",
+      "summary": "Amazon发布Ergo开放权重编程模型；OpenAI扩大AWS安全模型与企业部署合作；Google开源细胞响应预测模型CellGemma。",
+      "analysis": "明确开放权重许可、跨区域价格与访问审批，区分已可用、预览和计划；厂商基准及实验室概念验证不当作独立评测或临床结论。",
+      "rawText": "# 大模型｜2026-12-02\n\n## 今日重点\n\n精选3条，均为官方12月1日发布、部分于北京时间12月2日凌晨可见的新增。已与本栏目12月1日及近期11月内容去重；其他头部公司未筛得同等重要且核实充分的新事项，不补旧闻或传闻。\n\n## 1．Amazon发布Ergo：开放权重编程模型，Bedrock每百万输入／输出为1／3美元起\n\n事件／发布日期：2026-12-01（官方标注日期）。重要性：5/5；头部云厂商发布面向编程和智能体的新开放权重模型，并明确价格及路由边界。\n\nAmazon于12月1日发布Ergo-1.0，面向编程和长任务智能体，提供文本输入输出、100万token上下文；模型为1.1万亿总参数、每token激活550亿参数的MoE，并开放权重供自托管。Bedrock文档列Global跨区域推理标准价为每百万输入1美元、输出3美元；US跨区域为1.10／3.30美元，目前不支持单一区域推理。开放权重采用Amazon专用许可，不能等同于Apache 2.0；Turbo另属有限预览，不把其速度与可用性套到标准版。\n\n为什么值得关注：开发者多了可自托管或通过兼容接口接入的编程模型选择，但总模型规模意味着部署成本不能按激活参数估算。官方性能榜单属于厂商测试，仍需用自己的仓库、工具调用和长任务失败率评估，跨区域路由也要与数据驻留要求匹配。\n\n![Amazon Ergo发布公告官方封面](https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg)\n\n[图片出处](https://www.aboutamazon.com/amazon-ergo)；官方发布图；性能和可用性以文档说明为准。\n\n[Amazon：12月1日发布公告](https://www.aboutamazon.com/amazon-ergo)｜[AWS模型卡：参数、渠道、价格及区域限制](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)｜[Amazon Ergo Open-Weights License](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html)\n\n## 2．OpenAI扩大AWS合作：Cyber模型接入与企业部署支持同步推进\n\n事件／发布日期：2026-12-01（官方标注日期）。重要性：4/5；影响企业模型访问渠道、网络安全工作流和实际部署条件。\n\nOpenAI与AWS于12月1日宣布扩大合作：符合条件的AWS客户可通过Bedrock上的Daybreak Red使用GPT-6 Cyber，通过Daybreak Blue使用GPT-6 Sol／Luna；GPT-6.2 Cyber仍是即将推出。两家公司另推出联合工程支持，并面向合资格关键服务行业客户提供总额最高2500万美元的AWS额度，每客户可获5万美元，额度于2027年3月31日到期。申请不保证获得模型访问或额度，二者分别审核；此前已有的Codex渠道与Managed Agents公开预览不当作今日首次发布。\n\n为什么值得关注：安全模型、漏洞上下文与修复工作流开始更紧密地接入企业现有云环境，但这不是所有账号自动开通的新通用API。对开发团队，更值得评估的是内部代码与权限集成、修复验证及采购条件，而非把合作公告解读为普遍降价。\n\n![AWS与OpenAI此次合作扩展公告的官方发布图](https://assets.aboutamazon.com/bf/15/1cc9781149ffa04185f9943c9aee/aws-open-ai-amazon-news-1.jpeg)\n\n[图片出处](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)；12月1日合作公告配图，不是产品界面。\n\n[OpenAI：12月1日合作公告](https://openai.com/index/openai-aws-reinvent-2026/)｜[OpenAI：AWS合作与额度申请条件](https://openai.com/business/partners/aws/)｜[AWS侧正式公告](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)\n\n## 3．Google开源CellGemma：把细胞反应预测转为可本地运行的专用模型\n\n事件／发布日期：2026-12-01（官方标注日期）。重要性：4/5；头部实验室发布可获取权重的科学领域模型，并提供实验室概念验证。\n\nGoogle DeepMind于12月1日发布基于Gemma 4 E4B的CellGemma，预测细胞对药物、基因和免疫干预的转录反应，官方Hugging Face模型卡标明Apache 2.0许可。模型以基因为专用词元，并预测相对群体平均值的变化；官方称可在单张现代GPU工作站上进行虚拟筛选。团队用预测筛出候选药物，并在甲状腺癌细胞与人CAR T细胞共培养中做概念验证；报告是预印本，实验室结果不是人体疗效或治疗获批。\n\n为什么值得关注：这展示了通用模型架构、领域词表与专用输出目标结合的研究路线，适合关注科学AI和本地部署的开发者。厂商基准不能当成独立评测，研究者仍需验证数据分布外表现、硬件需求和真实实验可重复性。\n\n![Google CellGemma官方发布封面](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png)\n\n[图片出处](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)；官方研究发布图，为示意封面，不是实验结果图。\n\n[Google DeepMind：12月1日官方介绍](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)｜[Google官方Hugging Face模型卡与许可](https://huggingface.co/google/cellgemma-e4b)｜[官方预印本报告](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)\n\n观察：编程与企业智能体的竞争正同时围绕权重控制、接入渠道和工作流整合展开；科学模型则需要把基准与实际实验验证连起来。上述为基于本期事件的趋势判断，不代表独立性能排名。\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "生成时间：2026-12-02T01:27:14.410Z；检索覆盖2026-12-01至12-02（Asia/Shanghai）新增，必要回溯近7天并读取本栏目12月1日及11月近期月文件去重。综合检索OpenAI、Anthropic、Google／DeepMind、xAI、Meta及其他头部企业的官方公告、文档和中英文线索；本期仅纳入核实充分的OpenAI、Amazon、Google三项新增。实际打开官方公告、AWS模型卡、许可及Google官方Hugging Face卡；CellGemma预印本核对官方索引摘要，全文抓取超出工具大小限制，不据此推断未读细节。3张官方HTTPS发布图均HTTP 200、图片类型有效并目视核对。评分5为重大发布，4为重要渠道变化或科学模型开放；普通日报仅更新本栏目月文件及索引。",
+      "score": 5,
+      "items": [
+        {
+          "id": "llm-2026-12-02-amazon-ergo",
+          "title": "Amazon发布Ergo：开放权重编程模型，Bedrock每百万输入／输出为1／3美元起",
+          "category": "Amazon",
+          "eventDate": "2026-12-01",
+          "summary": "Amazon于12月1日发布Ergo-1.0，面向编程和长任务智能体，提供文本输入输出、100万token上下文；模型为1.1万亿总参数、每token激活550亿参数的MoE，并开放权重供自托管。Bedrock文档列Global跨区域推理标准价为每百万输入1美元、输出3美元；US跨区域为1.10／3.30美元，目前不支持单一区域推理。开放权重采用Amazon专用许可，不能等同于Apache 2.0；Turbo另属有限预览，不把其速度与可用性套到标准版。",
+          "analysis": "为什么值得关注：开发者多了可自托管或通过兼容接口接入的编程模型选择，但总模型规模意味着部署成本不能按激活参数估算。官方性能榜单属于厂商测试，仍需用自己的仓库、工具调用和长任务失败率评估，跨区域路由也要与数据驻留要求匹配。",
+          "importance": 5,
+          "importanceReason": "头部云厂商发布面向编程和智能体的新开放权重模型，并明确价格及路由边界",
+          "tags": [
+            "Amazon",
+            "Ergo-1.0",
+            "开放权重",
+            "编程",
+            "智能体",
+            "Amazon Bedrock",
+            "API价格"
+          ],
+          "sources": [
+            {
+              "title": "Amazon：12月1日发布公告",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            },
+            {
+              "title": "AWS模型卡：参数、渠道、价格及区域限制",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+            },
+            {
+              "title": "Amazon Ergo Open-Weights License",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+              "alt": "Amazon Ergo发布公告官方封面",
+              "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+              "caption": "官方发布图；性能和可用性以文档说明为准。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-02-openai-aws",
+          "title": "OpenAI扩大AWS合作：Cyber模型接入与企业部署支持同步推进",
+          "category": "OpenAI",
+          "eventDate": "2026-12-01",
+          "summary": "OpenAI与AWS于12月1日宣布扩大合作：符合条件的AWS客户可通过Bedrock上的Daybreak Red使用GPT-6 Cyber，通过Daybreak Blue使用GPT-6 Sol／Luna；GPT-6.2 Cyber仍是即将推出。两家公司另推出联合工程支持，并面向合资格关键服务行业客户提供总额最高2500万美元的AWS额度，每客户可获5万美元，额度于2027年3月31日到期。申请不保证获得模型访问或额度，二者分别审核；此前已有的Codex渠道与Managed Agents公开预览不当作今日首次发布。",
+          "analysis": "为什么值得关注：安全模型、漏洞上下文与修复工作流开始更紧密地接入企业现有云环境，但这不是所有账号自动开通的新通用API。对开发团队，更值得评估的是内部代码与权限集成、修复验证及采购条件，而非把合作公告解读为普遍降价。",
+          "importance": 4,
+          "importanceReason": "影响企业模型访问渠道、网络安全工作流和实际部署条件",
+          "tags": [
+            "OpenAI",
+            "AWS",
+            "Daybreak",
+            "GPT-6 Cyber",
+            "GPT-6.2 Cyber",
+            "Codex",
+            "企业智能体"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI：12月1日合作公告",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+            },
+            {
+              "title": "OpenAI：AWS合作与额度申请条件",
+              "url": "https://openai.com/business/partners/aws/"
+            },
+            {
+              "title": "AWS侧正式公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.aboutamazon.com/bf/15/1cc9781149ffa04185f9943c9aee/aws-open-ai-amazon-news-1.jpeg",
+              "alt": "AWS与OpenAI此次合作扩展公告的官方发布图",
+              "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+              "caption": "12月1日合作公告配图，不是产品界面。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-02-cellgemma",
+          "title": "Google开源CellGemma：把细胞反应预测转为可本地运行的专用模型",
+          "category": "Google",
+          "eventDate": "2026-12-01",
+          "summary": "Google DeepMind于12月1日发布基于Gemma 4 E4B的CellGemma，预测细胞对药物、基因和免疫干预的转录反应，官方Hugging Face模型卡标明Apache 2.0许可。模型以基因为专用词元，并预测相对群体平均值的变化；官方称可在单张现代GPU工作站上进行虚拟筛选。团队用预测筛出候选药物，并在甲状腺癌细胞与人CAR T细胞共培养中做概念验证；报告是预印本，实验室结果不是人体疗效或治疗获批。",
+          "analysis": "为什么值得关注：这展示了通用模型架构、领域词表与专用输出目标结合的研究路线，适合关注科学AI和本地部署的开发者。厂商基准不能当成独立评测，研究者仍需验证数据分布外表现、硬件需求和真实实验可重复性。",
+          "importance": 4,
+          "importanceReason": "头部实验室发布可获取权重的科学领域模型，并提供实验室概念验证",
+          "tags": [
+            "Google",
+            "Google DeepMind",
+            "CellGemma",
+            "Gemma 4 E4B",
+            "科学AI",
+            "开源",
+            "细胞预测"
+          ],
+          "sources": [
+            {
+              "title": "Google DeepMind：12月1日官方介绍",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+            },
+            {
+              "title": "Google官方Hugging Face模型卡与许可",
+              "url": "https://huggingface.co/google/cellgemma-e4b"
+            },
+            {
+              "title": "官方预印本报告",
+              "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+              "alt": "Google CellGemma官方发布封面",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+              "caption": "官方研究发布图，为示意封面，不是实验结果图。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-12-01",
       "collectionId": "llm",
