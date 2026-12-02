@@ -2,8 +2,181 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-01T01:10:40Z",
+  "updatedAt": "2026-12-02T01:07:29Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-02",
+      "collectionId": "daily-brief",
+      "date": "2026-12-02",
+      "title": "最新资讯｜2026-12-02",
+      "summary": "Ergo开放权重与价格、Athena的DuckDB预览、Steam新品节取消、DR Tulu 2研究开放，以及GPU算力合规变化。",
+      "analysis": "优先关注可部署性、可复现性与发行渠道的实际变化；性能承诺、预览功能及后续计划分开评估。",
+      "rawText": "# 最新资讯｜2026-12-02\n\n## 今日重点\n\nErgo开放权重与价格、Athena的DuckDB预览、Steam新品节取消、DR Tulu 2研究开放，以及GPU算力合规变化。\n\n截至北京时间2026年12月2日晨间。以过去24小时为主，两条11月30日事件明确标注为重要补录。重要性4分表示影响重要平台或基础设施选择，3分表示可复用研究与重要产业变化；不据此给出投资买卖建议。\n\n### 1. Amazon Ergo开放权重，标准推理与Turbo预览须分开看\n\n事件日期：2026-12-01；类别：AI / 大模型；重要性：4/5（影响重要平台供给、发布渠道或基础设施选择）。\n\nAmazon发布面向软件工程和智能体的Ergo：总参数1.1万亿、每token激活550亿，支持文本输入输出与100万token上下文。Bedrock文档列出Global跨区域标准按需价格为每百万输入1美元、输出3美元，US跨区域分别1.10与3.30美元；不支持单区域推理。配合Trainium3SR的Turbo仍为有限预览、价格待公布，2200 token/秒是厂商展示，不当普遍实测结论。\n\n为什么值得关注：开放权重增加了企业部署与替换选择，但550亿激活参数不代表只需装载550亿权重。其专用许可证有用途及大规模模型服务条款，不能直接等同Apache许可；接入前应在自身工具链测成本、正确率与尾延迟。\n\n![Amazon Ergo开放权重模型官方发布封面](https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg)\n\n[图片出处](https://www.aboutamazon.com/amazon-ergo)（官方发布配图）\n\n来源：[Amazon发布公告](https://www.aboutamazon.com/amazon-ergo) · [Bedrock模型卡、渠道及价格](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html) · [Ergo开放权重许可证](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html)\n\n### 2. Athena引入DuckDB预览，分布式Scales计划随正式版开源\n\n事件日期：2026-12-01；类别：软件工程 / 数据工具；重要性：4/5（影响重要平台供给、发布渠道或基础设施选择）。\n\nAWS宣布基于DuckDB的Athena进入预览，允许查询S3数据，并通过DuckDB Scales把单次查询扩展至多个服务器。官方称相对Athena引擎v3最高快两倍、100GB及以上查询成本最高降50%，属于指定比较口径，实际收益取决于负载。Scales计划在2027年Athena正式发布时开源；EMR和Redshift整合也属后续安排。\n\n为什么值得关注：同一种SQL从单机分析延伸到托管大数据查询，可能减少数据智能体在不同引擎间改写查询的成本。当前应按预览验证SQL兼容、执行计划和费用，不能把路线图当作全部服务已切换。\n\n![AWS DuckDB与Athena预览官方封面](https://assets.aboutamazon.com/dims4/default/3318e47/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fcf%2F38%2Fb9756d114c93a4a408fa7876083b%2Faws-duckdb-amazon-news-hero-1.jpeg)\n\n[图片出处](https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries)（官方发布配图）\n\n来源：[AWS公告：DuckDB、Scales与开放状态](https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries)\n\n### 3. Steam取消2027年2月新品节，独立游戏发布计划需重排\n\n事件日期：2026-11-30；类别：游戏开发 / 行业；重要性：4/5（影响重要平台供给、发布渠道或基础设施选择）。\n\nValve取消原定2027年2月22日至3月1日的Steam新品节，并暂停原定12月8日的开发者问答，目标是为6月场完成改进。官方原因包括游戏与Demo审核积压、参展数量增加以及新合作伙伴入驻延迟；未把AI内容认定为唯一成因。已报名游戏将自动退出2月场，但若在下届前正式发售，仍不符合“未发售游戏”参展条件。\n\n为什么值得关注：Demo推广窗口与上线前愿望单积累受到直接影响，开发团队需要重排送审和发行节奏。此为11月30日公告、12月1日持续报道的重要补录；不能理解为Steam取消全年新品节。\n\n配图说明：官方新闻页仅返回通用Steam News分享图，无法对应此次取消事件，不用通用图凑数。\n\n来源：[Valve官方公告](https://store.steampowered.com/news/group/4145017/view/696530069632320391) · [Steamworks文档：2月场已取消](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027)\n\n### 4. Ai2开放DR Tulu 2，把深度研究智能体训练搜索搬到本地模拟环境\n\n事件日期：2026-12-01；类别：AI研究 / 开源；重要性：3/5（可复用的研究进展或有实际影响的产业变化）。\n\nAi2发布40亿参数DR Tulu 2与DR-Anything，用本地文档集合、检索器及自动生成任务开展强化学习，减少训练对商业搜索API的依赖。项目开放权重、训练设施、模拟环境和评测客户端，官方仓库包含本地BM25检索与vLLM接入说明。跨通用网页、金融及科学任务的优势来自研究团队评测，不能外推为所有真实网页任务都已解决。\n\n为什么值得关注：它把检索环境本身变成可复现、可设计的训练对象，适合研究垂直资料库中的多步检索。训练时离线不代表部署后无需联网，网页时效、证据质量与工具费用仍要独立验证。\n\n配图说明：Ai2文章图片返回403，官方仓库相关图下载超时，未确认可公开访问的图片直链。\n\n来源：[Ai2原始研究公告](https://allenai.org/blog/dr-tulu2) · [技术报告](https://allenai.org/papers/dr-tulu2) · [官方代码仓库](https://github.com/allenai/dr-tulu2)\n\n### 5. NVIDIA要求海外Neocloud核验GPU身份与位置，算力供应须看运营约束\n\n事件日期：2026-11-30；类别：全球科技 / 商业；重要性：3/5（可复用的研究进展或有实际影响的产业变化）。\n\nNVIDIA于11月30日宣布扩大出口合规计划，要求非美国Neocloud服务商采用Fleet Intelligence，为BIS审计核验产品身份与位置，并继续发货后现场核验。公司称工具已覆盖超过10万颗数据中心GPU，同时新设首席合规官等岗位；本条为近7天重要补录，不写成12月2日新规。公告未提供所有客户的统一强制部署起始日，也不能据“位置核验”推断具备远程关停芯片功能。\n\n为什么值得关注：采购和租赁算力的可用性除芯片性能外，还受部署地点、客户审查和合规成本影响。对产业与投资观察，应跟踪实际交付和服务边界，不能仅凭声明推断营收或股价方向。\n\n配图说明：官方新闻稿图片未可获取；相关技术截图直链仍待核验，暂不配图。\n\n来源：[NVIDIA官方11月30日公告](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx) · [电子工程专辑：12月1日中文核查与技术边界](https://www.eet-china.com/news/202612017077.html)\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间2026-12-02T01:07:29Z；Asia/Shanghai日期2026-12-02。检索12月1日至12月2日晨间新增，并回溯近7天、核对11月近期及12月1日归档去重。综合Amazon/AWS文档、Steamworks公告、Ai2论文与GitHub、NVIDIA官方及中文技术媒体。Steam与NVIDIA为11月30日重要补录，正文明确日期。配图来自实际读取的官方页面，HTTPS请求200且视觉核验；未确认的图片保留空数组及原因。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-02-ergo",
+          "title": "Amazon Ergo开放权重，标准推理与Turbo预览须分开看",
+          "category": "AI / 大模型",
+          "eventDate": "2026-12-01",
+          "summary": "Amazon发布面向软件工程和智能体的Ergo：总参数1.1万亿、每token激活550亿，支持文本输入输出与100万token上下文。Bedrock文档列出Global跨区域标准按需价格为每百万输入1美元、输出3美元，US跨区域分别1.10与3.30美元；不支持单区域推理。配合Trainium3SR的Turbo仍为有限预览、价格待公布，2200 token/秒是厂商展示，不当普遍实测结论。",
+          "analysis": "为什么值得关注：开放权重增加了企业部署与替换选择，但550亿激活参数不代表只需装载550亿权重。其专用许可证有用途及大规模模型服务条款，不能直接等同Apache许可；接入前应在自身工具链测成本、正确率与尾延迟。",
+          "importance": 4,
+          "importanceReason": "影响重要平台供给、发布渠道或基础设施选择",
+          "tags": [
+            "Amazon",
+            "Ergo",
+            "开放权重",
+            "智能体",
+            "Bedrock"
+          ],
+          "sources": [
+            {
+              "title": "Amazon发布公告",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            },
+            {
+              "title": "Bedrock模型卡、渠道及价格",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+            },
+            {
+              "title": "Ergo开放权重许可证",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+              "sourceUrl": "https://www.aboutamazon.com/amazon-ergo",
+              "alt": "Amazon Ergo开放权重模型官方发布封面"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-02-duckdb",
+          "title": "Athena引入DuckDB预览，分布式Scales计划随正式版开源",
+          "category": "软件工程 / 数据工具",
+          "eventDate": "2026-12-01",
+          "summary": "AWS宣布基于DuckDB的Athena进入预览，允许查询S3数据，并通过DuckDB Scales把单次查询扩展至多个服务器。官方称相对Athena引擎v3最高快两倍、100GB及以上查询成本最高降50%，属于指定比较口径，实际收益取决于负载。Scales计划在2027年Athena正式发布时开源；EMR和Redshift整合也属后续安排。",
+          "analysis": "为什么值得关注：同一种SQL从单机分析延伸到托管大数据查询，可能减少数据智能体在不同引擎间改写查询的成本。当前应按预览验证SQL兼容、执行计划和费用，不能把路线图当作全部服务已切换。",
+          "importance": 4,
+          "importanceReason": "影响重要平台供给、发布渠道或基础设施选择",
+          "tags": [
+            "AWS",
+            "DuckDB",
+            "Athena",
+            "SQL",
+            "数据分析"
+          ],
+          "sources": [
+            {
+              "title": "AWS公告：DuckDB、Scales与开放状态",
+              "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.aboutamazon.com/dims4/default/3318e47/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fcf%2F38%2Fb9756d114c93a4a408fa7876083b%2Faws-duckdb-amazon-news-hero-1.jpeg",
+              "sourceUrl": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+              "alt": "AWS DuckDB与Athena预览官方封面"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-02-steam-fest",
+          "title": "Steam取消2027年2月新品节，独立游戏发布计划需重排",
+          "category": "游戏开发 / 行业",
+          "eventDate": "2026-11-30",
+          "summary": "Valve取消原定2027年2月22日至3月1日的Steam新品节，并暂停原定12月8日的开发者问答，目标是为6月场完成改进。官方原因包括游戏与Demo审核积压、参展数量增加以及新合作伙伴入驻延迟；未把AI内容认定为唯一成因。已报名游戏将自动退出2月场，但若在下届前正式发售，仍不符合“未发售游戏”参展条件。",
+          "analysis": "为什么值得关注：Demo推广窗口与上线前愿望单积累受到直接影响，开发团队需要重排送审和发行节奏。此为11月30日公告、12月1日持续报道的重要补录；不能理解为Steam取消全年新品节。",
+          "importance": 4,
+          "importanceReason": "影响重要平台供给、发布渠道或基础设施选择",
+          "tags": [
+            "Steam",
+            "独立游戏",
+            "Next Fest",
+            "发行"
+          ],
+          "sources": [
+            {
+              "title": "Valve官方公告",
+              "url": "https://store.steampowered.com/news/group/4145017/view/696530069632320391"
+            },
+            {
+              "title": "Steamworks文档：2月场已取消",
+              "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方新闻页仅返回通用Steam News分享图，无法对应此次取消事件，不用通用图凑数。"
+        },
+        {
+          "id": "daily-brief-2026-12-02-tulu",
+          "title": "Ai2开放DR Tulu 2，把深度研究智能体训练搜索搬到本地模拟环境",
+          "category": "AI研究 / 开源",
+          "eventDate": "2026-12-01",
+          "summary": "Ai2发布40亿参数DR Tulu 2与DR-Anything，用本地文档集合、检索器及自动生成任务开展强化学习，减少训练对商业搜索API的依赖。项目开放权重、训练设施、模拟环境和评测客户端，官方仓库包含本地BM25检索与vLLM接入说明。跨通用网页、金融及科学任务的优势来自研究团队评测，不能外推为所有真实网页任务都已解决。",
+          "analysis": "为什么值得关注：它把检索环境本身变成可复现、可设计的训练对象，适合研究垂直资料库中的多步检索。训练时离线不代表部署后无需联网，网页时效、证据质量与工具费用仍要独立验证。",
+          "importance": 3,
+          "importanceReason": "可复用的研究进展或有实际影响的产业变化",
+          "tags": [
+            "Ai2",
+            "DR Tulu 2",
+            "DR-Anything",
+            "强化学习",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "Ai2原始研究公告",
+              "url": "https://allenai.org/blog/dr-tulu2"
+            },
+            {
+              "title": "技术报告",
+              "url": "https://allenai.org/papers/dr-tulu2"
+            },
+            {
+              "title": "官方代码仓库",
+              "url": "https://github.com/allenai/dr-tulu2"
+            }
+          ],
+          "images": [],
+          "imageNote": "Ai2文章图片返回403，官方仓库相关图下载超时，未确认可公开访问的图片直链。"
+        },
+        {
+          "id": "daily-brief-2026-12-02-gpu-compliance",
+          "title": "NVIDIA要求海外Neocloud核验GPU身份与位置，算力供应须看运营约束",
+          "category": "全球科技 / 商业",
+          "eventDate": "2026-11-30",
+          "summary": "NVIDIA于11月30日宣布扩大出口合规计划，要求非美国Neocloud服务商采用Fleet Intelligence，为BIS审计核验产品身份与位置，并继续发货后现场核验。公司称工具已覆盖超过10万颗数据中心GPU，同时新设首席合规官等岗位；本条为近7天重要补录，不写成12月2日新规。公告未提供所有客户的统一强制部署起始日，也不能据“位置核验”推断具备远程关停芯片功能。",
+          "analysis": "为什么值得关注：采购和租赁算力的可用性除芯片性能外，还受部署地点、客户审查和合规成本影响。对产业与投资观察，应跟踪实际交付和服务边界，不能仅凭声明推断营收或股价方向。",
+          "importance": 3,
+          "importanceReason": "可复用的研究进展或有实际影响的产业变化",
+          "tags": [
+            "NVIDIA",
+            "GPU",
+            "Neocloud",
+            "算力",
+            "供应链"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA官方11月30日公告",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+            },
+            {
+              "title": "电子工程专辑：12月1日中文核查与技术边界",
+              "url": "https://www.eet-china.com/news/202612017077.html"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方新闻稿图片未可获取；相关技术截图直链仍待核验，暂不配图。"
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-01",
       "collectionId": "daily-brief",
