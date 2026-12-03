@@ -2,8 +2,123 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-12",
-  "updatedAt": "2026-12-02T01:22:01.127Z",
+  "updatedAt": "2026-12-03T01:23:35.083154Z",
   "briefs": [
+    {
+      "id": "health-2026-12-03",
+      "collectionId": "health",
+      "date": "2026-12-03",
+      "title": "健康｜2026-12-03",
+      "summary": "今日精选3条：全球膳食质量监测新指南、纳米比亚沙眼公共卫生认证，以及家庭体重管理的长期饮食随访分析。均为12月2日新发布，未把旧试验的开展时间写成新近完成。",
+      "analysis": "优先关注饮食质量、可持续行为支持和公共卫生服务，而非只看短期体重数字。研究中的组内改善或指标关联不能自动证明某个食物类别的独立减重因果效果。",
+      "rawText": "# 健康｜2026-12-03\n\n## 今日 Top 3\n\n今日精选3条：全球膳食质量监测新指南、纳米比亚沙眼公共卫生认证，以及家庭体重管理的长期饮食随访分析。均为12月2日新发布，未把旧试验的开展时间写成新近完成。\n\n检索截至北京时间2026-12-03 09:23，主要覆盖最近24小时，回查最近7天并与近期归档去重。综合检索国内外权威来源，按证据质量和影响排序，不设地区配额。重要性4=影响较广的权威指南／认证，3=有实践价值但仍有限制的研究。\n\n### 1. WHO等发布膳食监测新指南：评价饮食不能只看热量\n\n![WHO、FAO、UNICEF膳食健康评估新指南官方封面](https://iris.who.int/server/api/core/bitstreams/d765098a-da52-4d55-b389-d32b25095c61/content)\n\n官方指南封面；图片来源WHO/IRIS。 [图片出处](https://www.who.int/publications/i/item/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets)\n\n**发布：2026-12-02；类别：健康；重要性：4/5。**\n\nWHO、FAO与UNICEF于12月2日发布新指南，取代2024年全球健康膳食监测文件，适用于2岁及以上人群的国家与全球监测。文件以营养充足、多样性和适度为重点，推荐使用膳食质量问卷和29类标准食物分组，同时观察甜食、含糖饮料及油炸高盐食物。证据类型是公共卫生规范性指导，目的是统一监测口径，并非证明某种个人食谱能减重的随机试验。\n\n**为什么值得关注及适用范围：**对公众的启发是同时关注饮食质量与可持续性，不能把少吃热量直接等同于吃得健康。文件主要面向政策制定与人群监测，问卷指标不能替代个人营养评估，也不适用于据此给婴幼儿制定饮食方案。\n\n来源：[WHO原始发布页：Guidance for national and global assessment of the healthiness of diets](https://www.who.int/publications/i/item/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets)。\n\n### 2. WHO认证纳米比亚消除沙眼公共卫生威胁，仍需监测复燃\n\n![WHO人员在纳米比亚北部为社区居民开展沙眼倒睫检查](https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/trachoma/trachoma-elimination-in-namibia.tmb-1200v.jpg?sfvrsn=1cc4d634_1)\n\nWHO / Anthony Solomon；原新闻配图，非本次认证当天的现场证明。 [图片出处](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem)\n\n**发布：2026-12-02；类别：医学；重要性：4/5。**\n\nWHO于12月2日宣布纳米比亚达到消除沙眼公共卫生问题的认证要求，成为全球第35个、WHO非洲区域第12个获此认证的国家。该国自2019年起开展资料评估与重点地区人群调查，并把病例发现、转诊及治疗融入常规眼健康服务。证据类型是经审查的国家公共卫生认证；“消除公共卫生问题”表示达到规定阈值及服务要求，不能理解为病原体已根除或今后不会出现病例。\n\n**为什么值得关注及适用范围：**这说明被忽视疾病防治既需要服务可及，也需要先调查真实风险、持续发现和处理病例。意义主要在公共卫生体系与流行地区防盲，不能据此推断中国或个人的感染风险改变，更不构成自行使用抗生素的依据。\n\n来源：[WHO原始公告：Namibia eliminates trachoma as a public health problem](https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem)；[WHO非洲区域办事处：认证审查及后续监测](https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem)。\n\n### 3. 家庭体重管理新分析：超加工食物摄入改善可维持，但不能单独推断减重因果\n\n![原论文图1：两种家庭行为治疗组中儿童和家长超加工食物供能比例随时间变化](https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41366-026-02280-3/MediaObjects/41366_2026_2280_Fig1_HTML.png)\n\nRivera-Iñiguez等，International Journal of Obesity，2026，图1；保留原图，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。图中横轴0、6、24个月对应基线、6个月治疗结束及治疗后18个月。 [图片出处](https://www.nature.com/articles/s41366-026-02280-3)\n\n**发布：2026-12-02；类别：减重；重要性：3/5。**\n\n《International Journal of Obesity》12月2日发表一项随机非劣效试验的二次分析，纳入141对美国亲子，其中儿童8—12岁且超重或肥胖，原试验于2011—2015年开展。亲子共同参与或仅家长参与6个月行为干预后，两组超加工食物供能比例均下降：儿童总体从59.4%降至治疗后33.4%，治疗后18个月随访为33.9%，两种干预形式间未见显著差异。主要局限是二次分析、膳食回忆误差、样本女性比例较高，且没有未干预对照；摄入比例与儿童BMI年龄标准化指标的关联，不证明减少此类食物本身导致减重。\n\n**为什么值得关注及适用范围：**对儿童体重管理服务的启发是支持家长和家庭环境，饮食质量改善需要持续行为支持；这不是一份要求儿童自行限食的食谱。安全、营养充足、正常生长与长期维持比短期体重降幅更重要，结果也不能直接推广到所有成年人或中国家庭。\n\n来源：[原始研究：Individual and family factors as predictors of changes in ultra-processed food consumption…](https://www.nature.com/articles/s41366-026-02280-3)。\n\n本简报为新闻与一般健康科普，不作个人诊断、处方或个性化治疗建议。\n",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "生成于2026-12-03T01:23:35.083154Z，日期按Asia/Shanghai。检索覆盖2026-12-02至2026-12-03晨间最近24小时，回查最近7天；读取本栏目10—12月档案并对最近报告去重。综合检索WHO、政府卫生信息、同行评审期刊及PubMed；优先采用WHO原始发布和期刊原文，核对研究对象、时间、证据类型与局限。三张原始相关图片均HTTP 200且Content-Type为image，已目视核对；无个人健康信息。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-12-03-who-healthy-diet-monitoring",
+          "title": "WHO等发布膳食监测新指南：评价饮食不能只看热量",
+          "category": "健康",
+          "eventDate": "2026-12-02",
+          "summary": "WHO、FAO与UNICEF于12月2日发布新指南，取代2024年全球健康膳食监测文件，适用于2岁及以上人群的国家与全球监测。文件以营养充足、多样性和适度为重点，推荐使用膳食质量问卷和29类标准食物分组，同时观察甜食、含糖饮料及油炸高盐食物。证据类型是公共卫生规范性指导，目的是统一监测口径，并非证明某种个人食谱能减重的随机试验。",
+          "analysis": "对公众的启发是同时关注饮食质量与可持续性，不能把少吃热量直接等同于吃得健康。文件主要面向政策制定与人群监测，问卷指标不能替代个人营养评估，也不适用于据此给婴幼儿制定饮食方案。",
+          "importance": 4,
+          "importanceReason": "三家联合国机构更新全球膳食监测标准，对营养政策与跨国比较影响广。",
+          "tags": [
+            "营养",
+            "膳食质量",
+            "公共卫生指南",
+            "WHO",
+            "FAO",
+            "UNICEF"
+          ],
+          "sources": [
+            {
+              "title": "WHO原始发布页：Guidance for national and global assessment of the healthiness of diets",
+              "url": "https://www.who.int/publications/i/item/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://iris.who.int/server/api/core/bitstreams/d765098a-da52-4d55-b389-d32b25095c61/content",
+              "alt": "WHO、FAO、UNICEF膳食健康评估新指南官方封面",
+              "sourceUrl": "https://www.who.int/publications/i/item/guidance-for-national-and-global-assessment-of-the-healthiness-of-diets",
+              "caption": "官方指南封面；图片来源WHO/IRIS。"
+            }
+          ]
+        },
+        {
+          "id": "health-2026-12-03-namibia-trachoma-validation",
+          "title": "WHO认证纳米比亚消除沙眼公共卫生威胁，仍需监测复燃",
+          "category": "医学",
+          "eventDate": "2026-12-02",
+          "summary": "WHO于12月2日宣布纳米比亚达到消除沙眼公共卫生问题的认证要求，成为全球第35个、WHO非洲区域第12个获此认证的国家。该国自2019年起开展资料评估与重点地区人群调查，并把病例发现、转诊及治疗融入常规眼健康服务。证据类型是经审查的国家公共卫生认证；“消除公共卫生问题”表示达到规定阈值及服务要求，不能理解为病原体已根除或今后不会出现病例。",
+          "analysis": "这说明被忽视疾病防治既需要服务可及，也需要先调查真实风险、持续发现和处理病例。意义主要在公共卫生体系与流行地区防盲，不能据此推断中国或个人的感染风险改变，更不构成自行使用抗生素的依据。",
+          "importance": 4,
+          "importanceReason": "国际权威认证的传染性致盲疾病防控里程碑。",
+          "tags": [
+            "沙眼",
+            "防盲",
+            "传染病",
+            "WHO",
+            "纳米比亚",
+            "疾病监测"
+          ],
+          "sources": [
+            {
+              "title": "WHO原始公告：Namibia eliminates trachoma as a public health problem",
+              "url": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem"
+            },
+            {
+              "title": "WHO非洲区域办事处：认证审查及后续监测",
+              "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/trachoma/trachoma-elimination-in-namibia.tmb-1200v.jpg?sfvrsn=1cc4d634_1",
+              "alt": "WHO人员在纳米比亚北部为社区居民开展沙眼倒睫检查",
+              "sourceUrl": "https://www.who.int/news/item/02-12-2026-namibia-eliminates-trachoma-as-a-public-health-problem",
+              "caption": "WHO / Anthony Solomon；原新闻配图，非本次认证当天的现场证明。"
+            }
+          ]
+        },
+        {
+          "id": "health-2026-12-03-family-treatment-ultraprocessed-food",
+          "title": "家庭体重管理新分析：超加工食物摄入改善可维持，但不能单独推断减重因果",
+          "category": "减重",
+          "eventDate": "2026-12-02",
+          "summary": "《International Journal of Obesity》12月2日发表一项随机非劣效试验的二次分析，纳入141对美国亲子，其中儿童8—12岁且超重或肥胖，原试验于2011—2015年开展。亲子共同参与或仅家长参与6个月行为干预后，两组超加工食物供能比例均下降：儿童总体从59.4%降至治疗后33.4%，治疗后18个月随访为33.9%，两种干预形式间未见显著差异。主要局限是二次分析、膳食回忆误差、样本女性比例较高，且没有未干预对照；摄入比例与儿童BMI年龄标准化指标的关联，不证明减少此类食物本身导致减重。",
+          "analysis": "对儿童体重管理服务的启发是支持家长和家庭环境，饮食质量改善需要持续行为支持；这不是一份要求儿童自行限食的食谱。安全、营养充足、正常生长与长期维持比短期体重降幅更重要，结果也不能直接推广到所有成年人或中国家庭。",
+          "importance": 3,
+          "importanceReason": "较长期随访为家庭行为干预提供新分析，具有实践意义，但非独立验证减重疗效的新试验。",
+          "tags": [
+            "儿童肥胖",
+            "家庭行为干预",
+            "超加工食物",
+            "饮食质量",
+            "长期随访",
+            "随机试验二次分析"
+          ],
+          "sources": [
+            {
+              "title": "原始研究：Individual and family factors as predictors of changes in ultra-processed food consumption…",
+              "url": "https://www.nature.com/articles/s41366-026-02280-3"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41366-026-02280-3/MediaObjects/41366_2026_2280_Fig1_HTML.png",
+              "alt": "原论文图1：两种家庭行为治疗组中儿童和家长超加工食物供能比例随时间变化",
+              "sourceUrl": "https://www.nature.com/articles/s41366-026-02280-3",
+              "caption": "Rivera-Iñiguez等，International Journal of Obesity，2026，图1；保留原图，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。图中横轴0、6、24个月对应基线、6个月治疗结束及治疗后18个月。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "health-2026-12-02",
       "collectionId": "health",
