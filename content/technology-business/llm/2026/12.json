@@ -2,8 +2,125 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-12",
-  "updatedAt": "2026-12-02T01:27:14.410Z",
+  "updatedAt": "2026-12-03T01:28:26.348747Z",
   "briefs": [
+    {
+      "id": "llm-2026-12-03",
+      "collectionId": "llm",
+      "date": "2026-12-03",
+      "title": "大模型｜2026-12-03",
+      "summary": "今日精选3条：Google发布Gemini 4实时音频模型；OpenAI扩大dots可用范围；Anthropic披露代理式代码审查发现逻辑漏洞的研究。三条均发布于12月2日，按影响排序。",
+      "analysis": "持续关注实时音频从演示走向工具执行后的实际延迟与错误率，以及主动智能体的权限、可见性和成本边界。厂商研究与自测成绩可作试用线索，仍需在自身任务和相同条件下验证。",
+      "rawText": "# 大模型｜2026-12-03\n\n今日精选3条：Google发布Gemini 4实时音频模型；OpenAI扩大dots可用范围；Anthropic披露代理式代码审查发现逻辑漏洞的研究。三条均发布于12月2日，按影响排序。\n\n检索截至北京时间2026-12-03 09:28，主要覆盖最近24小时，回查最近7天并对照近期归档去重。综合检索OpenAI、Anthropic、Google/DeepMind、xAI和Meta的中英文线索，优先核对官方公告、模型卡及日志；本期未为公司配额加入重复或证据不足的消息。重要性4=影响较广的模型／产品变化，3=有实践价值但存在外推限制的研究。\n\n## 1. Google发布Gemini 4 Live与Live Translate，实时音频进入新一轮开放\n\n![Google官方Gemini 4 Live与Live Translate发布配图](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png)\n\n[图片出处](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)\n\n**事件／发布：2026-12-02；公司：Google；重要性：4/5。**\n\nGoogle于12月2日发布Gemini 4 Live和Gemini 4 Live Translate，后者支持70多种语言的实时语音互译，开发者可选预设音色扩至2000多种。Live在Antigravity、AI Studio和Gemini Live API的开发者渠道以预览形式提供，定制声音复刻限Gemini API Tier 3项目；两个模型的企业API渠道仍标为即将推出。Gemini应用、搜索、翻译和Meet按各产品逐步接入，不能把模型发布等同于所有账号、地区和Workspace席位已获得相同功能。Google报告Live首音频延迟约0.39秒等改进，属于厂商测试结果，实际端到端延迟仍受网络、工具调用与配置影响。\n\n**为什么值得关注／对使用者或开发者的影响：**语音对话、实时翻译和后台工具执行的结合，为客服、开发助手与会议产品带来新的交互方式。开发者应先核对项目权限、目标语言和预览限制，再用实际业务样本测试打断、误译及延迟；公告没有提供足够依据让本简报确认新的统一API价格。\n\n来源：[Google官方发布：Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)；[Google DeepMind：Gemini 4 Audio模型卡与局限](https://deepmind.google/models/model-cards/gemini-4-audio/)。\n\n## 2. OpenAI将dots扩至Plus，企业试用与Work/Codex用量仍需分别计算\n\n![OpenAI官方dots扩大可用范围公告配图](https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill)\n\n[图片出处](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)\n\n**事件／发布：2026-12-02；公司：OpenAI；重要性：4/5。**\n\nOpenAI于12月2日将dots扩至支持地区的18岁以上ChatGPT Plus用户，并把Pro覆盖延伸至EEA、英国和瑞士；官方还宣布覆盖Business不同席位及Enterprise默认启用。新增Activity视图展示后台任务与执行进度，网站登录可在用户批准后使用受支持的密码管理器。Enterprise的dots可免费试用至2027年1月13日，计划1月14日起计费；由dot启动的ChatGPT Work或Codex任务仍按原有额度与适用费率计算。Wallet仅面向符合条件的美国Plus/Pro用户，不能把dots覆盖扩大理解为支付等子功能全球同步开放。\n\n**为什么值得关注／对使用者或开发者的影响：**对普通用户，持续跟进任务与跨应用操作的可达范围扩大；对组织，权限管理和执行可见性比单次聊天更重要。部署和预算评估应分别看dots、Work/Codex以及地区受限功能，公告中的企业临时试用不能理解为长期免费。\n\n来源：[OpenAI官方公告：Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)；[ChatGPT官方12月2日发布日志：年龄、地区与Wallet限制](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)。\n\n## 3. Anthropic研究：简单代理式代码审查也能发现难以自动判定的逻辑漏洞\n\n![Anthropic逻辑漏洞发现研究的官方配图](https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg)\n\n[图片出处](https://www.anthropic.com/research/finding-logic-bugs)\n\n**事件／发布：2026-12-02；公司：Anthropic；重要性：3/5。**\n\nAnthropic于12月2日公开逻辑漏洞研究，使用21个已经修补的历史漏洞建立基准，并在四类目标程序上探索新漏洞发现。在作者的Claude Mythos 5测试配置中，标准代理式代码审查盲测重新找到11/21个历史问题，复杂工具组合并未自动带来更好表现。这是厂商研究与特定测试环境的结果，不是独立安全认证，也不能推断21例基准代表所有软件或所有公开Claude账号的可用能力。\n\n**为什么值得关注／对使用者或开发者的影响：**它提示开发团队可把推断业务不变量、提出漏洞假设并验证复现纳入授权范围内的代码审查。模型报告仍需人工核验、回归测试与修复复查，不能把“发现过漏洞”写成代码已安全，更不能用不同配置的数字直接排列模型强弱；历史漏洞基准还可能受训练数据记忆影响，真实新漏洞发现能力仍需单独验证。\n\n来源：[Anthropic原始研究：Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)。\n\n## 后续观察\n\n持续关注实时音频从演示走向工具执行后的实际延迟与错误率，以及主动智能体的权限、可见性和成本边界。厂商研究与自测成绩可作试用线索，仍需在自身任务和相同条件下验证。\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "生成于2026-12-03T01:28:26.348747Z，日期按Asia/Shanghai。检索主要覆盖2026-12-02至2026-12-03晨间最近24小时，回查最近7天，读取11月及12月最近归档去重。综合中英文查询OpenAI、Anthropic、Google/DeepMind、xAI、Meta及产品／研究线索，采用官方公告、发布日志、模型卡与原始研究，排除原发布日期超过7天的工程文章。三张配图均从对应原文检索取得、HTTP 200且Content-Type为image，已目视确认相关性。只归档llm，未改其他栏目范围或模型资料快照。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-12-03-gemini-4-live-audio",
+          "title": "Google发布Gemini 4 Live与Live Translate，实时音频进入新一轮开放",
+          "category": "Google",
+          "eventDate": "2026-12-02",
+          "summary": "Google于12月2日发布Gemini 4 Live和Gemini 4 Live Translate，后者支持70多种语言的实时语音互译，开发者可选预设音色扩至2000多种。Live在Antigravity、AI Studio和Gemini Live API的开发者渠道以预览形式提供，定制声音复刻限Gemini API Tier 3项目；两个模型的企业API渠道仍标为即将推出。Gemini应用、搜索、翻译和Meet按各产品逐步接入，不能把模型发布等同于所有账号、地区和Workspace席位已获得相同功能。Google报告Live首音频延迟约0.39秒等改进，属于厂商测试结果，实际端到端延迟仍受网络、工具调用与配置影响。",
+          "analysis": "语音对话、实时翻译和后台工具执行的结合，为客服、开发助手与会议产品带来新的交互方式。开发者应先核对项目权限、目标语言和预览限制，再用实际业务样本测试打断、误译及延迟；公告没有提供足够依据让本简报确认新的统一API价格。",
+          "importance": 4,
+          "importanceReason": "头部厂商发布新的实时语音模型，并明确开发者入口与企业开放边界。",
+          "tags": [
+            "Google",
+            "Gemini 4 Live",
+            "Gemini 4 Live Translate",
+            "实时音频",
+            "语音智能体",
+            "API预览"
+          ],
+          "sources": [
+            {
+              "title": "Google官方发布：Introducing Gemini 4 Live and Gemini 4 Live Translate",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            },
+            {
+              "title": "Google DeepMind：Gemini 4 Audio模型卡与局限",
+              "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+              "alt": "Google官方Gemini 4 Live与Live Translate发布配图",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-03-dots-plus-expansion",
+          "title": "OpenAI将dots扩至Plus，企业试用与Work/Codex用量仍需分别计算",
+          "category": "OpenAI",
+          "eventDate": "2026-12-02",
+          "summary": "OpenAI于12月2日将dots扩至支持地区的18岁以上ChatGPT Plus用户，并把Pro覆盖延伸至EEA、英国和瑞士；官方还宣布覆盖Business不同席位及Enterprise默认启用。新增Activity视图展示后台任务与执行进度，网站登录可在用户批准后使用受支持的密码管理器。Enterprise的dots可免费试用至2027年1月13日，计划1月14日起计费；由dot启动的ChatGPT Work或Codex任务仍按原有额度与适用费率计算。Wallet仅面向符合条件的美国Plus/Pro用户，不能把dots覆盖扩大理解为支付等子功能全球同步开放。",
+          "analysis": "对普通用户，持续跟进任务与跨应用操作的可达范围扩大；对组织，权限管理和执行可见性比单次聊天更重要。部署和预算评估应分别看dots、Work/Codex以及地区受限功能，公告中的企业临时试用不能理解为长期免费。",
+          "importance": 4,
+          "importanceReason": "主动式智能体扩大付费用户与区域覆盖，并影响企业部署及计费判断。",
+          "tags": [
+            "OpenAI",
+            "ChatGPT",
+            "dots",
+            "智能体",
+            "Plus",
+            "Enterprise",
+            "使用额度"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI官方公告：Bringing dots to more people in ChatGPT",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            },
+            {
+              "title": "ChatGPT官方12月2日发布日志：年龄、地区与Wallet限制",
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+              "alt": "OpenAI官方dots扩大可用范围公告配图",
+              "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-03-anthropic-logic-bug-research",
+          "title": "Anthropic研究：简单代理式代码审查也能发现难以自动判定的逻辑漏洞",
+          "category": "Anthropic",
+          "eventDate": "2026-12-02",
+          "summary": "Anthropic于12月2日公开逻辑漏洞研究，使用21个已经修补的历史漏洞建立基准，并在四类目标程序上探索新漏洞发现。在作者的Claude Mythos 5测试配置中，标准代理式代码审查盲测重新找到11/21个历史问题，复杂工具组合并未自动带来更好表现。这是厂商研究与特定测试环境的结果，不是独立安全认证，也不能推断21例基准代表所有软件或所有公开Claude账号的可用能力。",
+          "analysis": "它提示开发团队可把推断业务不变量、提出漏洞假设并验证复现纳入授权范围内的代码审查。模型报告仍需人工核验、回归测试与修复复查，不能把“发现过漏洞”写成代码已安全，更不能用不同配置的数字直接排列模型强弱；历史漏洞基准还可能受训练数据记忆影响，真实新漏洞发现能力仍需单独验证。",
+          "importance": 3,
+          "importanceReason": "针对逻辑漏洞这一自动化测试难点提供可参考的代理审查证据，但样本与复现条件有限。",
+          "tags": [
+            "Anthropic",
+            "Claude Mythos 5",
+            "Claude Code",
+            "代理式代码审查",
+            "安全研究",
+            "逻辑漏洞"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic原始研究：Finding logic bugs without general-purpose bug oracles",
+              "url": "https://www.anthropic.com/research/finding-logic-bugs"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/88c3bb9a64c119e7f9dceeff7a647438286592d0.jpg",
+              "alt": "Anthropic逻辑漏洞发现研究的官方配图",
+              "sourceUrl": "https://www.anthropic.com/research/finding-logic-bugs"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-12-02",
       "collectionId": "llm",
