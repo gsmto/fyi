@@ -2,8 +2,164 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-02T01:07:29Z",
+  "updatedAt": "2026-12-03T01:05:26.462Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-03",
+      "collectionId": "daily-brief",
+      "date": "2026-12-03",
+      "title": "最新资讯｜2026-12-03",
+      "summary": "dots向Plus扩大开放；Varlock加入Cloudflare；MolmoWeb 2开放训练链路；GitHub Actions默认阻断策略生效；ADP就业数据须按修订口径理解。",
+      "analysis": "持续型智能体的落地开始依赖配置、密钥与执行边界；宏观数据则需同时查看修订和行业分化。研究结果与厂商声明均保留适用范围。",
+      "rawText": "# 最新资讯｜2026-12-03\n\n精选5条，以12月2日新公布或开始执行的信息为主，已与近期晨报去重。今日重点落在智能体、工程安全和宏观数据；没有为地区或领域配额补旧闻。\n\n## 1．ChatGPT dots向Plus扩大开放，持续型助手进入更大用户群\n\n事件／发布日期：2026-12-02；重要性：4/5。\n\nOpenAI于12月2日宣布将dots扩展至ChatGPT Plus，并将跨套餐可用范围扩大到欧洲经济区、英国和瑞士；公告列Plus、Pro、Business Standard及Premium可用，Enterprise默认启用。其定位是可持续承担任务、连接应用并主动跟进的个人助手，而不只是一次性对话。具体账号和地区以产品实际开放为准。\n\n为什么值得关注：个人AI正在从回答问题转向持续执行，应用连接、权限、任务状态和关键操作审批会直接影响体验。对开发者，值得观察长期上下文与可恢复任务如何衔接，而非只比较模型单轮输出。\n\n缺图：官方正文可读，但本次未取得经确认可用的对应功能图；返回图片主要为插件标识，检索到的早期发布会图也不代表此次开放，均不采用。\n\n[OpenAI：12月2日正式公告](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)\n\n## 2．Varlock加入Cloudflare，环境变量与密钥管理走向可声明配置\n\n事件／发布日期：2026-12-02；重要性：4/5。\n\nCloudflare于12月2日宣布Varlock加入公司，并承诺继续以MIT许可开放、保持供应商中立。工具用提交到Git的.env.schema声明变量类型、必填和敏感属性，并从密钥库或加密文件加载值，减少配置规则散落各处的问题。原计划中的托管服务投入将转向Cloudflare Secrets Store；推动@env-spec成为开放标准仍是计划，而非已确立的行业标准。\n\n为什么值得关注：编程智能体让密钥误读、日志泄露与配置漂移更容易放大，声明式配置可成为人与Agent共享的约束。实践中应提交规则和引用，避免把真实密钥提交进schema；工具护栏不能替代最小权限与轮换。\n\n缺图：原站取图出现403或超时，图片检索未找到经确认与本次事件对应的直链；不使用通用Cloudflare宣传图。\n\n[Cloudflare官方收购及路线说明](https://blog.cloudflare.com/varlock-joins-cloudflare/)\n\n## 3．Ai2开放MolmoWeb 2训练链路：网页智能体不只发布权重\n\n事件／发布日期：2026-12-02；重要性：4/5。\n\nAi2于12月2日发布4B、9B和27B三档MolmoWeb 2视觉网页智能体，同时提供权重、训练数据、数据生成、SFT／RL代码和评测工具。技术报告称27B模型在Online-Mind2Web上的任务成功率由SFT后的64.8%升至RL后的75.3%，长程Odysseys完全完成率由37.8%升至46.0%。这是作者体系中的评测，真实网站变化、模型裁判与测试配置都会影响结果，不能直接当成独立能力排名。\n\n为什么值得关注：完整训练链路让团队有机会针对自己的网页与工作流复现、微调，并单独测试拒绝行为和任务成功率。它与昨日收录的DR Tulu 2不同：此处核心是截图驱动的界面操作，而非检索式深度研究。\n\n![MolmoWeb 2官方项目标识](https://raw.githubusercontent.com/allenai/molmoweb/main/assets/logo.png)\n\n[图片出处](https://github.com/allenai/molmoweb)；官方仓库发布标识，非性能图；原站实验图未能确认可访问。\n\n[Ai2官方发布](https://allenai.org/blog/molmoweb2)｜[官方技术报告](https://allenai.org/papers/molmoweb2)｜[官方代码与复现说明](https://github.com/allenai/molmoweb)\n\n## 4．GitHub开始执行pull_request_target默认阻断，公开仓库需核查CI策略\n\n事件／发布日期：2026-12-02；重要性：4/5。\n\nGitHub于12月2日开始执行此前11月2日已公告的策略：受影响公开仓库默认阻断pull_request_target工作流，除非适用的Actions事件策略明确允许。范围包括GitHub Free、Team和Enterprise Cloud的相关公开仓库，私有及内部仓库不在此次影响范围，已有适用策略继续有效。触发器运行在基础仓库上下文，可访问其密钥；若同时执行外部PR的不可信代码，会形成高权限执行风险。\n\n为什么值得关注：这是旧公告进入执行期，可能直接改变开源项目的PR自动化，而非今天新提出的规则。维护者应查看Policy insights，能迁移时采用pull_request；确有必要保留时，先审查信任边界，再按具体工作流配置允许策略。\n\n缺图：官方页面仅提供通用deprecations分享图，不能体现此次策略范围，未使用通用图凑数。\n\n[GitHub：12月2日执行提醒及适用范围](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/)\n\n## 5．美国11月ADP私人就业增7.6万，10月下修后比较基线已变\n\n事件／发布日期：2026-12-02；重要性：3/5。\n\nADP于12月2日公布，美国11月私人部门就业增加7.6万人，10月新增从8.6万下修至6.7万；按修订后数据，11月增量高于10月。11月服务业贡献7.3万，其中教育与医疗4万，制造业减少5000；基础薪酬同比中位增幅3.3%，总薪酬为4.8%，两种口径不能混用。报告基于逾2600万私人部门雇员的匿名工资单资料，是独立机构估计，不是BLS全体非农就业数据。\n\n为什么值得关注：就业与薪酬是市场评估经济韧性和利率路径的重要线索，但只看未修订前值会误读趋势。行业分化和修订幅度值得继续跟踪，单份ADP不能证明降息方向，也不能等同投资交易信号。\n\n缺图：原始报告的可读正文以文字表格为主，本次未取得可确认对应11月数据的公开图表直链；不使用交易屏幕或股票风景图代替。\n\n[ADP原始报告：11月就业、薪酬与10月修订](https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November)\n\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间：2026-12-03T01:05:26.462Z；重点检索2026-12-02至12-03（Asia/Shanghai）新增，读取12月1—2日与11月近期归档去重。综合英文官方公告、GitHub开源仓库、论文，以及中文科技／财经报道线索；入稿技术及数字以OpenAI、Cloudflare、Ai2、GitHub与ADP原始来源核对。MolmoWeb 2报告及仓库已打开，作者自测不作独立评测；ADP采用修订后前值。图片逐项检索，MolmoWeb 2仓库图片200 image/png并目视核对，其余因403、超时、通用图片或缺乏对应图表而不收录并明示原因。重要性4为重要产品开放、工程边界变化或开放研究发布，3为值得跟踪的月度经济数据。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-03-dots",
+          "title": "ChatGPT dots向Plus扩大开放，持续型助手进入更大用户群",
+          "category": "AI / 智能体",
+          "eventDate": "2026-12-02",
+          "summary": "OpenAI于12月2日宣布将dots扩展至ChatGPT Plus，并将跨套餐可用范围扩大到欧洲经济区、英国和瑞士；公告列Plus、Pro、Business Standard及Premium可用，Enterprise默认启用。其定位是可持续承担任务、连接应用并主动跟进的个人助手，而不只是一次性对话。具体账号和地区以产品实际开放为准。",
+          "analysis": "为什么值得关注：个人AI正在从回答问题转向持续执行，应用连接、权限、任务状态和关键操作审批会直接影响体验。对开发者，值得观察长期上下文与可恢复任务如何衔接，而非只比较模型单轮输出。",
+          "importance": 4,
+          "tags": [
+            "OpenAI",
+            "ChatGPT",
+            "dots",
+            "Plus",
+            "持续任务",
+            "智能体"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI：12月2日正式公告",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方正文可读，但本次未取得经确认可用的对应功能图；返回图片主要为插件标识，检索到的早期发布会图也不代表此次开放，均不采用。"
+        },
+        {
+          "id": "daily-brief-2026-12-03-varlock",
+          "title": "Varlock加入Cloudflare，环境变量与密钥管理走向可声明配置",
+          "category": "软件工程 / 开发工具",
+          "eventDate": "2026-12-02",
+          "summary": "Cloudflare于12月2日宣布Varlock加入公司，并承诺继续以MIT许可开放、保持供应商中立。工具用提交到Git的.env.schema声明变量类型、必填和敏感属性，并从密钥库或加密文件加载值，减少配置规则散落各处的问题。原计划中的托管服务投入将转向Cloudflare Secrets Store；推动@env-spec成为开放标准仍是计划，而非已确立的行业标准。",
+          "analysis": "为什么值得关注：编程智能体让密钥误读、日志泄露与配置漂移更容易放大，声明式配置可成为人与Agent共享的约束。实践中应提交规则和引用，避免把真实密钥提交进schema；工具护栏不能替代最小权限与轮换。",
+          "importance": 4,
+          "tags": [
+            "Cloudflare",
+            "Varlock",
+            "MIT",
+            "环境变量",
+            "密钥管理",
+            "Web",
+            "智能体"
+          ],
+          "sources": [
+            {
+              "title": "Cloudflare官方收购及路线说明",
+              "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/"
+            }
+          ],
+          "images": [],
+          "imageNote": "原站取图出现403或超时，图片检索未找到经确认与本次事件对应的直链；不使用通用Cloudflare宣传图。"
+        },
+        {
+          "id": "daily-brief-2026-12-03-molmoweb2",
+          "title": "Ai2开放MolmoWeb 2训练链路：网页智能体不只发布权重",
+          "category": "AI / 研究与开源",
+          "eventDate": "2026-12-02",
+          "summary": "Ai2于12月2日发布4B、9B和27B三档MolmoWeb 2视觉网页智能体，同时提供权重、训练数据、数据生成、SFT／RL代码和评测工具。技术报告称27B模型在Online-Mind2Web上的任务成功率由SFT后的64.8%升至RL后的75.3%，长程Odysseys完全完成率由37.8%升至46.0%。这是作者体系中的评测，真实网站变化、模型裁判与测试配置都会影响结果，不能直接当成独立能力排名。",
+          "analysis": "为什么值得关注：完整训练链路让团队有机会针对自己的网页与工作流复现、微调，并单独测试拒绝行为和任务成功率。它与昨日收录的DR Tulu 2不同：此处核心是截图驱动的界面操作，而非检索式深度研究。",
+          "importance": 4,
+          "tags": [
+            "Ai2",
+            "MolmoWeb 2",
+            "网页智能体",
+            "强化学习",
+            "开源",
+            "GitHub",
+            "论文"
+          ],
+          "sources": [
+            {
+              "title": "Ai2官方发布",
+              "url": "https://allenai.org/blog/molmoweb2"
+            },
+            {
+              "title": "官方技术报告",
+              "url": "https://allenai.org/papers/molmoweb2"
+            },
+            {
+              "title": "官方代码与复现说明",
+              "url": "https://github.com/allenai/molmoweb"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/allenai/molmoweb/main/assets/logo.png",
+              "alt": "MolmoWeb 2官方项目标识",
+              "sourceUrl": "https://github.com/allenai/molmoweb",
+              "caption": "官方仓库发布标识，非性能图；原站实验图未能确认可访问。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-03-actions-policy",
+          "title": "GitHub开始执行pull_request_target默认阻断，公开仓库需核查CI策略",
+          "category": "软件工程 / 安全",
+          "eventDate": "2026-12-02",
+          "summary": "GitHub于12月2日开始执行此前11月2日已公告的策略：受影响公开仓库默认阻断pull_request_target工作流，除非适用的Actions事件策略明确允许。范围包括GitHub Free、Team和Enterprise Cloud的相关公开仓库，私有及内部仓库不在此次影响范围，已有适用策略继续有效。触发器运行在基础仓库上下文，可访问其密钥；若同时执行外部PR的不可信代码，会形成高权限执行风险。",
+          "analysis": "为什么值得关注：这是旧公告进入执行期，可能直接改变开源项目的PR自动化，而非今天新提出的规则。维护者应查看Policy insights，能迁移时采用pull_request；确有必要保留时，先审查信任边界，再按具体工作流配置允许策略。",
+          "importance": 4,
+          "tags": [
+            "GitHub",
+            "Actions",
+            "CI/CD",
+            "pull_request_target",
+            "供应链安全",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "GitHub：12月2日执行提醒及适用范围",
+              "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方页面仅提供通用deprecations分享图，不能体现此次策略范围，未使用通用图凑数。"
+        },
+        {
+          "id": "daily-brief-2026-12-03-adp",
+          "title": "美国11月ADP私人就业增7.6万，10月下修后比较基线已变",
+          "category": "财经 / 市场",
+          "eventDate": "2026-12-02",
+          "summary": "ADP于12月2日公布，美国11月私人部门就业增加7.6万人，10月新增从8.6万下修至6.7万；按修订后数据，11月增量高于10月。11月服务业贡献7.3万，其中教育与医疗4万，制造业减少5000；基础薪酬同比中位增幅3.3%，总薪酬为4.8%，两种口径不能混用。报告基于逾2600万私人部门雇员的匿名工资单资料，是独立机构估计，不是BLS全体非农就业数据。",
+          "analysis": "为什么值得关注：就业与薪酬是市场评估经济韧性和利率路径的重要线索，但只看未修订前值会误读趋势。行业分化和修订幅度值得继续跟踪，单份ADP不能证明降息方向，也不能等同投资交易信号。",
+          "importance": 3,
+          "tags": [
+            "美国",
+            "ADP",
+            "就业",
+            "薪酬",
+            "宏观经济",
+            "数据修订"
+          ],
+          "sources": [
+            {
+              "title": "ADP原始报告：11月就业、薪酬与10月修订",
+              "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November"
+            }
+          ],
+          "images": [],
+          "imageNote": "原始报告的可读正文以文字表格为主，本次未取得可确认对应11月数据的公开图表直链；不使用交易屏幕或股票风景图代替。"
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-02",
       "collectionId": "daily-brief",
