@@ -2,8 +2,250 @@
   "schemaVersion": 1,
   "collectionId": "games",
   "month": "2026-12",
-  "updatedAt": "2026-12-02T01:18:05.696Z",
+  "updatedAt": "2026-12-03T01:18:42.974362Z",
   "briefs": [
+    {
+      "id": "games-2026-12-03",
+      "collectionId": "games",
+      "date": "2026-12-03",
+      "title": "游戏｜2026-12-03",
+      "summary": "《腐烂国度3》确认PC抢先体验日期与新发行商；《雷曼：传奇再叙》首轮实测出现分歧；国产《隐藏真探》已正式上线。今日精选6条，国内1条、国外5条，均为12月2日新增发布或上线信息。",
+      "analysis": "后续优先追踪《腐烂国度3》的抢先体验路线图、《雷曼》各平台补丁与性能，以及12月9日Pokopia扩展的内容量。定档、正式发售与抢先体验是不同状态；现有资料不足以提前判断未发售作品质量。",
+      "rawText": "# 游戏｜2026-12-03\n\n## 今日重点\n\n《腐烂国度3》确认PC抢先体验日期与新发行商；《雷曼：传奇再叙》首轮实测出现分歧；国产《隐藏真探》已正式上线。今日精选6条，国内1条、国外5条，均为12月2日新增发布或上线信息。\n\n检索截至北京时间2026-12-03 09:18；以最近24小时为主，回查11月26日以来消息并与近期归档去重。国内外按主要开发／发行主体划分，分栏内按重要性排序。重要性5=重大系列或行业变化，4=重要发售评测，3=值得跟进的新作／扩展，2=有特色的独立作品。\n\n## 国内\n\n### 1. 国产真人互动影游《隐藏真探》正式上线PC\n\n![国产真人互动影游《隐藏真探》官方Steam封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/924e72565c1a6d2fa0317f75c26c305f9dce6c01/header.jpg?t=1796199257)\n\n[图片出处](https://store.steampowered.com/app/1647220/)\n\n**事件日期：2026-12-02；重要性：3/5。**\n\nGREAT FISH INTERACTIVE开发的民国谍战互动影游于北京时间12月2日12:00在Steam与蒸汽平台上线；Steam现已处于正式版可购买状态，区别于此前Demo。玩家扮演失忆特工“胡杨”，通过情报推理和分支选择推进上海背景的故事，Steam列出的发行商为凤麟工作室、一相逢互动娱乐。商店API日期栏仍显示12月1日，与公告的北京时间日期不同，本条采用明确标注UTC+8的官方上线公告及12月2日发售报道，不推测日期差异原因。\n\n**为什么值得关注：**它为关注国产叙事单机、真人互动电影的玩家提供了新的完整作品。首发少量玩家评价不足以形成质量共识，日报不把报道中的早期100%好评当成最终口碑，也不把宣传片总时长等同于单周目时长。\n\n来源：[Steam官方商店：开发发行与正式版状态](https://store.steampowered.com/app/1647220/?l=schinese)；[Steam官方社区：北京时间上线公告](https://steamcommunity.com/app/1647220/)；[游民星空12月2日正式发售报道](https://www.gamersky.com/news/202612/2258418.shtml)。\n\n## 国外\n\n### 1. 《腐烂国度3》定于2027年3月2日开启PC抢先体验\n\n配图：开发商与Xbox Wire页面的图片抓取均遭HTTP 403，未取得经验证可访问的相关图片直链。\n\n**事件日期：2026-12-02；重要性：5/5。**\n\nUndead Labs于12月2日宣布，《State of Decay 3》将于2027年3月2日进入Steam Early Access与Xbox PC Game Preview，并在此期间持续更新。PS5和Xbox Series X|S版本安排在后续正式版阶段，正式版日期尚未公布；本次日期不适用于主机正式发售。美国开发团队同时宣布由英国Secret Mode承接系列发行，属于跨国开发与发行合作。\n\n**为什么值得关注：**这是长期开发项目首次给出明确的公开可玩节点，也涉及系列发行权调整。PC玩家需按未完成版本评估稳定性与内容量；不能据此认定主机版或Game Pass同步上线。\n\n来源：[Undead Labs：Early Access日期及Secret Mode发行公告](https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/)；[Xbox Wire：PC Game Preview日期](https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/)。\n\n### 2. 《雷曼：传奇再叙》首轮评测：平台跳跃仍扎实，重制价值有分歧\n\n![《Rayman Legends Retold》Steam官方商店封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796058729)\n\n[图片出处](https://store.steampowered.com/app/4084710/)\n\n**事件日期：2026-12-02；重要性：4/5。**\n\n12月2日首轮评测集中发布：游民星空给出8分，肯定关卡和四人本地同乐；Nintendo World Report给出8.5分，认为核心平台跳跃仍优秀。PlayStation Universe的PS5评测为6.5分，并报告其测试版本的技术问题；美术替换、叙事扩展及是否值得老玩家重购，尚无一致结论。育碧官方计划12月3日在PC、PS5、Xbox Series X|S、Switch 2推出；截至本次核验，Steam API仍标记尚未解锁，各区具体时间应查商店。\n\n**为什么值得关注：**这批实测比预告更能帮助判断购买价值：新玩家和家庭同乐用户可重点关注，已有原版者宜比较新关卡与画风。不同评测平台和版本条件不同，个别PS5报告不能推广成全平台问题；本条收录的是新评测，并非重复六月定档公告。\n\n来源：[育碧官方产品页：日期、平台及内容](https://www.ubisoft.com/en-us/games/rayman-legends-retold)；[游民星空PC评测：8分](https://www.gamersky.com/news/202612/2258777.shtml)；[Nintendo World Report：Switch 2评测8.5分](https://nintendoworldreport.com/review/78537/rayman-legend-retold-switch-2-review)；[PlayStation Universe：PS5评测6.5分](https://www.psu.com/reviews/rayman-legends-retold-ps5-review/)。\n\n### 3. 《Pokémon Pokopia》公开扩展第二部分细节，付费DLC与免费更新分开\n\n![《Pokémon Pokopia》Dazzling Decorations官方扩展宣传图](https://asia-press.portal-pokemon.com/images/f807bae5b8ea7927bb4c912465c79a6b.jpg)\n\n[图片出处](https://asia-press.portal-pokemon.com/press-release/pokemon-pokopia_20261202/)\n\n**事件日期：2026-12-02；重要性：3/5。**\n\n宝可梦公司12月2日公布扩展通行证第二部分“Dazzling Decorations”的饰品、主题摄影与Galcremie等内容，计划12月9日登陆Switch 2。同日还将提供免费的3.0.0更新，改善拍照等功能；新增付费内容需要本体、相应DLC授权及规定的游戏进度。该作由日本宝可梦公司、GAME FREAK与光荣特库摩共同企划开发，本次属于新内容细节公布，扩展尚未上线。\n\n**为什么值得关注：**已有本体的玩家可据此区分免费改进和需要额外购买的玩法，避免误以为3.0.0包含全部扩展。比外观宣传更值得跟进的是新增家具、栖息地和摄影任务能否带来持续游玩空间，仍需等待上线实测。\n\n来源：[宝可梦亚洲官方新闻稿：DLC细节与3.0.0](https://asia-press.portal-pokemon.com/press-release/pokemon-pokopia_20261202/)；[宝可梦国际官方新闻稿：12月9日与免费更新](https://pokemon.gamespress.com/en-GB/Show-a-Passion-for-Fashion-with-New-Features-Announced-for-Pokemon-Pok)。\n\n### 4. 《铁甲飞龙Zwei》重制定档2027年1月21日\n\n![《Panzer Dragoon II Zwei: Remake》定档报道配图](https://www.gematsu.com/wp-content/uploads/2026/12/Panzer-Dragoon-Zwei_12-02-26.jpg)\n\n[图片出处](https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc)\n\n**事件日期：2026-12-02；重要性：3/5。**\n\nForever Entertainment及开发团队12月2日确认，《Panzer Dragoon Zwei: Remake》计划2027年1月21日登陆PC（Steam、Epic、GOG）、PS5、Xbox Series X|S和Switch 2；Steam API也已更新至该日期。游戏保留轨道射击、飞龙成长和分支路线，并提供经典／现代操控及原版／重编音乐。本次已确认名单未包含PS4、Xbox One和初代Switch，但不能据媒体“似乎不再计划”的表述认定这些版本已正式取消。\n\n**为什么值得关注：**明确日期使这款长期等待的经典重制进入可追踪阶段，适合关注世嘉旧作与轨道射击的玩家。画面重制不等于手感与性能已过关，仍应关注发售前实机和具体平台表现。\n\n来源：[Steam官方商店：2027年1月21日](https://store.steampowered.com/app/3417530/Panzer_Dragoon_Zwei_Remake/)；[Gematsu：发行商公告、平台及功能](https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc)。\n\n### 5. 独立节奏冒险《Mirth Island》定档2027年1月28日\n\n![《Mirth Island》官方Steam封面：Dodo与伙伴在剧院前演奏](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410360/62de49683ace96547588447226bd26ed5d18a550/header.jpg?t=1796210168)\n\n[图片出处](https://store.steampowered.com/app/2410360/)\n\n**事件日期：2026-12-02；重要性：2/5。**\n\n荷兰发行商SOEDESCO与Clay Game Studio于12月2日发布新实机预告，宣布《Mirth Island》将于2027年1月28日正式登陆PC Steam、PS5、PS4、Xbox Series X|S和Switch。玩家帮助小鸭Dodo修复社区剧院，通过邻里任务和节奏小游戏招募演出伙伴；Steam列有简体中文支持。已有Demo并非本次新推出，且本次公告没有确认Switch 2独立版本。\n\n**为什么值得关注：**这是以音乐互动串联社区叙事的独立游戏，可作为大作之外的轻量体验候选。当前只有玩法展示与试玩线索，不能先写成已经获得评测共识的优秀作品；正式版内容量和操作适配仍待验证。\n\n来源：[SOEDESCO官方定档与实机公告](https://www.soedesco.com/news/mirth-island-launches-on-january-28-2027)；[Steam官方商店：日期、中文与Demo](https://store.steampowered.com/app/2410360/)；[Gematsu：12月2日定档报道](https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027)。\n\n## 后续观察\n\n后续优先追踪《腐烂国度3》的抢先体验路线图、《雷曼》各平台补丁与性能，以及12月9日Pokopia扩展的内容量。定档、正式发售与抢先体验是不同状态；现有资料不足以提前判断未发售作品质量。\n",
+      "completeness": "full",
+      "sourceConversation": "游戏",
+      "provenance": "生成于2026-12-03T01:18:42.974362Z；Asia/Shanghai。综合检索中英文开发商、发行商、平台公告及游戏媒体，主要覆盖2026-12-02至2026-12-03晨间最近24小时，回查最近7天并对照11月、12月最近归档去重。Steam商店与API核对状态、日期及开发发行；照片直链逐张HTTP 200、image/jpeg并目视核对，5条配图，1条因官方资源HTTP 403缺图。未使用传闻或早期少量评价推定质量共识。",
+      "score": 4,
+      "items": [
+        {
+          "title": "《腐烂国度3》定于2027年3月2日开启PC抢先体验",
+          "category": "国外",
+          "eventDate": "2026-12-02",
+          "summary": "Undead Labs于12月2日宣布，《State of Decay 3》将于2027年3月2日进入Steam Early Access与Xbox PC Game Preview，并在此期间持续更新。PS5和Xbox Series X|S版本安排在后续正式版阶段，正式版日期尚未公布；本次日期不适用于主机正式发售。美国开发团队同时宣布由英国Secret Mode承接系列发行，属于跨国开发与发行合作。",
+          "analysis": "这是长期开发项目首次给出明确的公开可玩节点，也涉及系列发行权调整。PC玩家需按未完成版本评估稳定性与内容量；不能据此认定主机版或Game Pass同步上线。",
+          "importance": 5,
+          "importanceReason": "重要系列明确公开可玩日期，并确认发行主体变化。",
+          "tags": [
+            "PC",
+            "Steam",
+            "Xbox PC Game Preview",
+            "生存",
+            "抢先体验",
+            "State of Decay 3",
+            "腐烂国度3"
+          ],
+          "sources": [
+            {
+              "title": "Undead Labs：Early Access日期及Secret Mode发行公告",
+              "url": "https://www.stateofdecay.com/state-of-decay-3-early-access-begins-march-2-2027/"
+            },
+            {
+              "title": "Xbox Wire：PC Game Preview日期",
+              "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+            }
+          ],
+          "imageNote": "开发商与Xbox Wire页面的图片抓取均遭HTTP 403，未取得经验证可访问的相关图片直链。",
+          "id": "games-2026-12-03-state-of-decay-3-early-access",
+          "images": []
+        },
+        {
+          "title": "《雷曼：传奇再叙》首轮评测：平台跳跃仍扎实，重制价值有分歧",
+          "category": "国外",
+          "eventDate": "2026-12-02",
+          "summary": "12月2日首轮评测集中发布：游民星空给出8分，肯定关卡和四人本地同乐；Nintendo World Report给出8.5分，认为核心平台跳跃仍优秀。PlayStation Universe的PS5评测为6.5分，并报告其测试版本的技术问题；美术替换、叙事扩展及是否值得老玩家重购，尚无一致结论。育碧官方计划12月3日在PC、PS5、Xbox Series X|S、Switch 2推出；截至本次核验，Steam API仍标记尚未解锁，各区具体时间应查商店。",
+          "analysis": "这批实测比预告更能帮助判断购买价值：新玩家和家庭同乐用户可重点关注，已有原版者宜比较新关卡与画风。不同评测平台和版本条件不同，个别PS5报告不能推广成全平台问题；本条收录的是新评测，并非重复六月定档公告。",
+          "importance": 4,
+          "importanceReason": "知名平台游戏临近发售，首轮独立实测直接影响购买判断。",
+          "tags": [
+            "PC",
+            "PS5",
+            "Xbox Series X|S",
+            "Switch 2",
+            "平台跳跃",
+            "本地合作",
+            "雷曼：传奇再叙"
+          ],
+          "sources": [
+            {
+              "title": "育碧官方产品页：日期、平台及内容",
+              "url": "https://www.ubisoft.com/en-us/games/rayman-legends-retold"
+            },
+            {
+              "title": "游民星空PC评测：8分",
+              "url": "https://www.gamersky.com/news/202612/2258777.shtml"
+            },
+            {
+              "title": "Nintendo World Report：Switch 2评测8.5分",
+              "url": "https://nintendoworldreport.com/review/78537/rayman-legend-retold-switch-2-review"
+            },
+            {
+              "title": "PlayStation Universe：PS5评测6.5分",
+              "url": "https://www.psu.com/reviews/rayman-legends-retold-ps5-review/"
+            }
+          ],
+          "id": "games-2026-12-03-rayman-legends-retold-reviews",
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4084710/4fc23980ce04f33d7dc91bf38d74591ec00015cb/header.jpg?t=1796058729",
+              "alt": "《Rayman Legends Retold》Steam官方商店封面",
+              "sourceUrl": "https://store.steampowered.com/app/4084710/"
+            }
+          ]
+        },
+        {
+          "title": "国产真人互动影游《隐藏真探》正式上线PC",
+          "category": "国内",
+          "eventDate": "2026-12-02",
+          "summary": "GREAT FISH INTERACTIVE开发的民国谍战互动影游于北京时间12月2日12:00在Steam与蒸汽平台上线；Steam现已处于正式版可购买状态，区别于此前Demo。玩家扮演失忆特工“胡杨”，通过情报推理和分支选择推进上海背景的故事，Steam列出的发行商为凤麟工作室、一相逢互动娱乐。商店API日期栏仍显示12月1日，与公告的北京时间日期不同，本条采用明确标注UTC+8的官方上线公告及12月2日发售报道，不推测日期差异原因。",
+          "analysis": "它为关注国产叙事单机、真人互动电影的玩家提供了新的完整作品。首发少量玩家评价不足以形成质量共识，日报不把报道中的早期100%好评当成最终口碑，也不把宣传片总时长等同于单周目时长。",
+          "importance": 3,
+          "importanceReason": "国产叙事单机正式发售，已核对正式版与试玩版的区别。",
+          "tags": [
+            "PC",
+            "Steam",
+            "蒸汽平台",
+            "FMV",
+            "互动叙事",
+            "单人",
+            "隐藏真探"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方商店：开发发行与正式版状态",
+              "url": "https://store.steampowered.com/app/1647220/?l=schinese"
+            },
+            {
+              "title": "Steam官方社区：北京时间上线公告",
+              "url": "https://steamcommunity.com/app/1647220/"
+            },
+            {
+              "title": "游民星空12月2日正式发售报道",
+              "url": "https://www.gamersky.com/news/202612/2258418.shtml"
+            }
+          ],
+          "id": "games-2026-12-03-once-in-times-of-chaos-launch",
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/924e72565c1a6d2fa0317f75c26c305f9dce6c01/header.jpg?t=1796199257",
+              "alt": "国产真人互动影游《隐藏真探》官方Steam封面",
+              "sourceUrl": "https://store.steampowered.com/app/1647220/"
+            }
+          ]
+        },
+        {
+          "title": "《Pokémon Pokopia》公开扩展第二部分细节，付费DLC与免费更新分开",
+          "category": "国外",
+          "eventDate": "2026-12-02",
+          "summary": "宝可梦公司12月2日公布扩展通行证第二部分“Dazzling Decorations”的饰品、主题摄影与Galcremie等内容，计划12月9日登陆Switch 2。同日还将提供免费的3.0.0更新，改善拍照等功能；新增付费内容需要本体、相应DLC授权及规定的游戏进度。该作由日本宝可梦公司、GAME FREAK与光荣特库摩共同企划开发，本次属于新内容细节公布，扩展尚未上线。",
+          "analysis": "已有本体的玩家可据此区分免费改进和需要额外购买的玩法，避免误以为3.0.0包含全部扩展。比外观宣传更值得跟进的是新增家具、栖息地和摄影任务能否带来持续游玩空间，仍需等待上线实测。",
+          "importance": 3,
+          "importanceReason": "主要主机作品的重要扩展，明确付费与免费内容边界。",
+          "tags": [
+            "Switch 2",
+            "模拟",
+            "建造",
+            "DLC",
+            "Pokémon Pokopia",
+            "Dazzling Decorations"
+          ],
+          "sources": [
+            {
+              "title": "宝可梦亚洲官方新闻稿：DLC细节与3.0.0",
+              "url": "https://asia-press.portal-pokemon.com/press-release/pokemon-pokopia_20261202/"
+            },
+            {
+              "title": "宝可梦国际官方新闻稿：12月9日与免费更新",
+              "url": "https://pokemon.gamespress.com/en-GB/Show-a-Passion-for-Fashion-with-New-Features-Announced-for-Pokemon-Pok"
+            }
+          ],
+          "id": "games-2026-12-03-pokopia-dazzling-decorations-details",
+          "images": [
+            {
+              "url": "https://asia-press.portal-pokemon.com/images/f807bae5b8ea7927bb4c912465c79a6b.jpg",
+              "alt": "《Pokémon Pokopia》Dazzling Decorations官方扩展宣传图",
+              "sourceUrl": "https://asia-press.portal-pokemon.com/press-release/pokemon-pokopia_20261202/"
+            }
+          ]
+        },
+        {
+          "title": "《铁甲飞龙Zwei》重制定档2027年1月21日",
+          "category": "国外",
+          "eventDate": "2026-12-02",
+          "summary": "Forever Entertainment及开发团队12月2日确认，《Panzer Dragoon Zwei: Remake》计划2027年1月21日登陆PC（Steam、Epic、GOG）、PS5、Xbox Series X|S和Switch 2；Steam API也已更新至该日期。游戏保留轨道射击、飞龙成长和分支路线，并提供经典／现代操控及原版／重编音乐。本次已确认名单未包含PS4、Xbox One和初代Switch，但不能据媒体“似乎不再计划”的表述认定这些版本已正式取消。",
+          "analysis": "明确日期使这款长期等待的经典重制进入可追踪阶段，适合关注世嘉旧作与轨道射击的玩家。画面重制不等于手感与性能已过关，仍应关注发售前实机和具体平台表现。",
+          "importance": 3,
+          "importanceReason": "经典作品重制确认日期和当前平台范围。",
+          "tags": [
+            "PC",
+            "PS5",
+            "Xbox Series X|S",
+            "Switch 2",
+            "轨道射击",
+            "重制",
+            "Panzer Dragoon Zwei: Remake"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方商店：2027年1月21日",
+              "url": "https://store.steampowered.com/app/3417530/Panzer_Dragoon_Zwei_Remake/"
+            },
+            {
+              "title": "Gematsu：发行商公告、平台及功能",
+              "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+            }
+          ],
+          "id": "games-2026-12-03-panzer-dragoon-zwei-remake-date",
+          "images": [
+            {
+              "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Panzer-Dragoon-Zwei_12-02-26.jpg",
+              "alt": "《Panzer Dragoon II Zwei: Remake》定档报道配图",
+              "sourceUrl": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+            }
+          ]
+        },
+        {
+          "title": "独立节奏冒险《Mirth Island》定档2027年1月28日",
+          "category": "国外",
+          "eventDate": "2026-12-02",
+          "summary": "荷兰发行商SOEDESCO与Clay Game Studio于12月2日发布新实机预告，宣布《Mirth Island》将于2027年1月28日正式登陆PC Steam、PS5、PS4、Xbox Series X|S和Switch。玩家帮助小鸭Dodo修复社区剧院，通过邻里任务和节奏小游戏招募演出伙伴；Steam列有简体中文支持。已有Demo并非本次新推出，且本次公告没有确认Switch 2独立版本。",
+          "analysis": "这是以音乐互动串联社区叙事的独立游戏，可作为大作之外的轻量体验候选。当前只有玩法展示与试玩线索，不能先写成已经获得评测共识的优秀作品；正式版内容量和操作适配仍待验证。",
+          "importance": 2,
+          "importanceReason": "玩法具有辨识度的独立游戏确定正式发售时间。",
+          "tags": [
+            "PC",
+            "PS5",
+            "PS4",
+            "Xbox Series X|S",
+            "Switch",
+            "节奏",
+            "独立游戏",
+            "Mirth Island"
+          ],
+          "sources": [
+            {
+              "title": "SOEDESCO官方定档与实机公告",
+              "url": "https://www.soedesco.com/news/mirth-island-launches-on-january-28-2027"
+            },
+            {
+              "title": "Steam官方商店：日期、中文与Demo",
+              "url": "https://store.steampowered.com/app/2410360/"
+            },
+            {
+              "title": "Gematsu：12月2日定档报道",
+              "url": "https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027"
+            }
+          ],
+          "id": "games-2026-12-03-mirth-island-release-date",
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2410360/62de49683ace96547588447226bd26ed5d18a550/header.jpg?t=1796210168",
+              "alt": "《Mirth Island》官方Steam封面：Dodo与伙伴在剧院前演奏",
+              "sourceUrl": "https://store.steampowered.com/app/2410360/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "games-2026-12-02",
       "collectionId": "games",
