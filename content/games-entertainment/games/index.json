@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "collectionId": "games",
-  "updatedAt": "2026-12-03T01:18:42.974362Z",
+  "updatedAt": "2026-12-04T01:19:24.124282Z",
   "shards": [
     {
       "month": "2026-12",
       "path": "2026/12.json",
-      "briefCount": 3,
-      "itemCount": 17,
-      "updatedAt": "2026-12-03T01:18:42.974362Z"
+      "briefCount": 4,
+      "itemCount": 22,
+      "updatedAt": "2026-12-04T01:19:24.124282Z"
     },
     {
       "month": "2026-11",
