@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "collectionId": "llm",
-  "updatedAt": "2026-12-03T01:28:26.348747Z",
+  "updatedAt": "2026-12-04T01:29:44.264507Z",
   "shards": [
     {
       "month": "2026-12",
       "path": "2026/12.json",
-      "briefCount": 3,
-      "itemCount": 10,
-      "updatedAt": "2026-12-03T01:28:26.348747Z"
+      "briefCount": 4,
+      "itemCount": 14,
+      "updatedAt": "2026-12-04T01:29:44.264507Z"
     },
     {
       "month": "2026-11",

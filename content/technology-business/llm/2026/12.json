@@ -2,8 +2,179 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-12",
-  "updatedAt": "2026-12-03T01:28:26.348747Z",
+  "updatedAt": "2026-12-04T01:29:44.264507Z",
   "briefs": [
+    {
+      "id": "llm-2026-12-04",
+      "collectionId": "llm",
+      "date": "2026-12-04",
+      "title": "大模型｜2026-12-04",
+      "summary": "今日精选4条，聚焦领域模型开放、API运维、持久智能体与硬件入口。以12月3日新增技术说明、功能日志和销售渠道变化为主；MedGemma 2与Muse Charm的较早首次公告日期分别列明，未将旧发布包装为今日首发。",
+      "analysis": "观察：本轮新增的价值主要在可部署、可监控和可持续执行的产品能力，不能只看模型分数。开放权重、已公布的产品更新与地区限售分别有不同使用条件，正式接入前仍需按当前文档核对。",
+      "rawText": "# 大模型｜2026-12-04\n\n## 今日重点\n\n今日精选4条，聚焦领域模型开放、API运维、持久智能体与硬件入口。以12月3日新增技术说明、功能日志和销售渠道变化为主；MedGemma 2与Muse Charm的较早首次公告日期分别列明，未将旧发布包装为今日首发。\n\n### 1. MedGemma 2补齐技术细节：双规格权重与原生工具调用\n\n公司：Google｜事件／发布日期：2026-12-03。12月1日已有首度公告；12月3日发布技术详解，模型卡将两个检查点的初始发布日列为12月3日。\n\nGoogle于12月3日发布MedGemma 2技术详解，模型卡同步列出E4B和26B MoE两个指令微调检查点，基于Gemma 4，支持医疗工具调用、病历检索、代码生成及带出处回答；26B版本每token激活约4B参数。官方已提供Hugging Face权重及端侧、私有部署等开发渠道，但下载须接受HAI-DEF条款，不能按Apache类宽松许可理解。时间上，12月1日已有首度公告，本条关注3日新增的技术与模型卡信息。\n\n为什么值得关注：为需要本地处理医疗数据的开发者增加了可改造的智能体基础，E4B面向端侧，MoE面向服务器。性能数据属于厂商评估，模型仍是需验证、适配和专业监督的开发起点，不能直接把基准表现视为临床安全证明。\n\n重要性：4/5（头部公司开放领域模型权重和工具调用能力，对本地部署与行业智能体开发有实质影响。）\n\n![MedGemma 2官方能力图：影像、临床音频、文本与智能体工具调用](https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png)\n\n图片出处：[原页面](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)。Google官方能力概览；展示设计能力，不代表临床验证结果。\n\n来源：[Google Research：12月3日技术详解](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/)；[Google官方模型卡：版本、许可、限制及初始发布日期](https://developers.google.com/health-ai-developer-foundations/medgemma/model-card)；[Google：12月1日首次公告（时间线核对）](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)；[Google官方Hugging Face权重：下载条件与HAI-DEF许可](https://huggingface.co/google/medgemma-2-26B-A4B-it)。\n\n### 2. OpenAI API上线运行告警，Webhook开放取决于组织额度\n\n公司：OpenAI｜事件／发布日期：2026-12-03。12月3日API发布日志；额度与权限以12月4日读取的官方文档为准。\n\nOpenAI于12月3日在API发布日志中上线Health alerts，可监控错误率、提示缓存命中率、接近速率限制及服务层回退等指标，并在触发或恢复时发出通知。规则可通过控制台和Admin API管理；默认组织有3条自定义规则且不含Webhook，累计合格预付额度采购至少500美元、或符合相应商务计费条件的组织可获得100条规则及Webhook。邮件通知在各档均可用，规则创建与查看仍受组织或项目权限约束。\n\n为什么值得关注：生产应用可以把上游错误、缓存效率与限额压力纳入既有运维流程。Webhook只携带通知标识，取回详细数据需要组织Admin API Key并应在服务端处理；告警本身不会自动停止API请求。\n\n重要性：3/5（新增生产运维能力，且额度和权限差异会直接影响开发接入。）\n\n![OpenAI Health alerts官方文档封面](https://developers.openai.com/og/api/docs/guides/health-alerts.png)\n\n图片出处：[原页面](https://developers.openai.com/api/docs/guides/health-alerts)。官方文档封面，非实际控制台界面截图。\n\n来源：[OpenAI API官方12月3日发布日志](https://developers.openai.com/api/docs/changelog)；[OpenAI官方告警文档：指标、权限、Webhook和额度](https://developers.openai.com/api/docs/guides/health-alerts)。\n\n### 3. Grok Bot 1.7.0允许个人定时任务复用已保存的网站登录\n\n公司：xAI｜事件／发布日期：2026-12-03。官方当前发布日志列出12月3日1.7.0；早先检索缓存仍可能显示1.6.0。\n\nGrok Bot官方12月3日发布日志列出1.7.0：本人拥有、且未共享的个人Bot，其routine可以在对应网站填入已保存的登录信息，并且不会改写保存内容。更新也调整了任务的暂停、恢复和编辑界面，并改进结账总额确认及付款失败后的再次授权流程。这里是Grok Bot产品更新，不能外推为Grok模型或API的新能力，也不能视为团队共享Bot获得同样的登录权限。\n\n为什么值得关注：登录复用有助于定时任务在需要账号的网站持续完成工作，权限范围因而比单纯会话更重要。集成或评估类似智能体时，应核对任务归属、共享状态和付款确认等实际边界；官方日志并未确认所有地区和账号已同时获得相同功能。\n\n重要性：3/5（持久任务新增关键登录能力，对无人值守工作流与权限设计有直接影响。）\n\n缺图：已验证官方分享图仍含0.78.1等旧版本号，无法代表1.7.0；未取得可验证的新版功能图片直链，故不使用。\n\n来源：[Grok官方发布日志：1.7.0，12月3日（实际打开核对）](https://grok.com/product/bot/changelog)。\n\n### 4. Muse Charm新增实体店销售：299美元的随身智能体终端\n\n公司：Meta｜事件／发布日期：2026-12-03。12月1日开始通过Muse接单；12月3日官方宣布Meta Lab实体店限量开售。\n\nMeta于12月3日宣布Muse Charm进入Meta Lab门店限量销售，售价299美元；它此前已于12月1日通过Muse开放购买，并非今天首次公布硬件。设备以语音和双摄像头连接个人Muse，配2英寸OLED、指纹解锁及5G／Wi-Fi，可在初始设置后独立于手机使用。当前仅在美国面向18岁以上用户销售，附带12个月Verizon无线服务，之后需付费，不能理解为全球开售或永久免费联网。\n\n为什么值得关注：个人智能体开始以独立硬件承接日常任务，值得观察随身输入、后台执行和跨设备上下文是否真正降低操作成本。现有规格与续航来自厂商说明，首批供货、长期使用体验和后续网络费用仍需跟踪，不能据此断言会替代手机。\n\n重要性：3/5（头部公司个人智能体硬件进入更多实际销售渠道，但地区与规模仍有限。）\n\n![Muse Charm官方产品外观与随身挂绳](https://asset.watch.impress.co.jp/img/pcw/docs/2161/149/1_l.jpg)\n\n图片出处：[原页面](https://pc.watch.impress.co.jp/docs/news/2161149.html)。PC Watch报道所用产品图；功能与购买条件以Meta官方页面为准。\n\n来源：[Meta官方12月3日公告：实体店销售、规格及适用限制](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)；[Meta官方产品与FAQ：299美元、美国18+及手机设置条件](https://www.meta.com/muse-charm/)；[PC Watch：12月2日报道及产品图（补充12月1日线上开售背景）](https://pc.watch.impress.co.jp/docs/news/2161149.html)。\n\n观察：本轮新增的价值主要在可部署、可监控和可持续执行的产品能力，不能只看模型分数。开放权重、已公布的产品更新与地区限售分别有不同使用条件，正式接入前仍需按当前文档核对。\n\n检索说明：已读取本栏目近期报告去重，检索OpenAI、Anthropic、Google／DeepMind、xAI、Meta官方及中英文线索；未为覆盖所有公司而补入旧模型参数、普通营销或传闻。",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "真实生成时间：2026-12-04T01:29:44.264507Z；报告日期按Asia/Shanghai为2026-12-04。检索以最近24小时新增为主，回看最近7天未收录事件，已读取2026年11—12月归档去重。覆盖OpenAI、Anthropic、Google／DeepMind、xAI、Meta官方新闻、发布日志、文档及模型卡；中英文检索参考财联社12月4日MedGemma快讯及其他媒体线索，技术、许可、价格、权限及地区以实际打开的一手资料为准。MedGemma首度公告12月1日与12月3日技术详解分开；Muse Charm线上首售与实体店销售分开。Grok官方网页实际下载确认1.7.0，未采用旧搜索缓存的1.6.0版本。3张配图均HTTP 200且检查内容对应；拒绝含旧版本号的Grok分享图。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-12-04-medgemma2-technical-release",
+          "title": "MedGemma 2补齐技术细节：双规格权重与原生工具调用",
+          "category": "Google",
+          "eventDate": "2026-12-03",
+          "dateNote": "12月1日已有首度公告；12月3日发布技术详解，模型卡将两个检查点的初始发布日列为12月3日。",
+          "summary": "Google于12月3日发布MedGemma 2技术详解，模型卡同步列出E4B和26B MoE两个指令微调检查点，基于Gemma 4，支持医疗工具调用、病历检索、代码生成及带出处回答；26B版本每token激活约4B参数。官方已提供Hugging Face权重及端侧、私有部署等开发渠道，但下载须接受HAI-DEF条款，不能按Apache类宽松许可理解。时间上，12月1日已有首度公告，本条关注3日新增的技术与模型卡信息。",
+          "analysis": "为什么值得关注：为需要本地处理医疗数据的开发者增加了可改造的智能体基础，E4B面向端侧，MoE面向服务器。性能数据属于厂商评估，模型仍是需验证、适配和专业监督的开发起点，不能直接把基准表现视为临床安全证明。",
+          "importance": 4,
+          "importanceReason": "头部公司开放领域模型权重和工具调用能力，对本地部署与行业智能体开发有实质影响。",
+          "tags": [
+            "Google",
+            "Google Research",
+            "MedGemma 2",
+            "Gemma 4",
+            "开放权重",
+            "医疗AI",
+            "工具调用",
+            "端侧部署"
+          ],
+          "sources": [
+            {
+              "title": "Google Research：12月3日技术详解",
+              "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+            },
+            {
+              "title": "Google官方模型卡：版本、许可、限制及初始发布日期",
+              "url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+            },
+            {
+              "title": "Google：12月1日首次公告（时间线核对）",
+              "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+            },
+            {
+              "title": "Google官方Hugging Face权重：下载条件与HAI-DEF许可",
+              "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
+              "alt": "MedGemma 2官方能力图：影像、临床音频、文本与智能体工具调用",
+              "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+              "caption": "Google官方能力概览；展示设计能力，不代表临床验证结果。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-04-openai-api-health-alerts",
+          "title": "OpenAI API上线运行告警，Webhook开放取决于组织额度",
+          "category": "OpenAI",
+          "eventDate": "2026-12-03",
+          "dateNote": "12月3日API发布日志；额度与权限以12月4日读取的官方文档为准。",
+          "summary": "OpenAI于12月3日在API发布日志中上线Health alerts，可监控错误率、提示缓存命中率、接近速率限制及服务层回退等指标，并在触发或恢复时发出通知。规则可通过控制台和Admin API管理；默认组织有3条自定义规则且不含Webhook，累计合格预付额度采购至少500美元、或符合相应商务计费条件的组织可获得100条规则及Webhook。邮件通知在各档均可用，规则创建与查看仍受组织或项目权限约束。",
+          "analysis": "为什么值得关注：生产应用可以把上游错误、缓存效率与限额压力纳入既有运维流程。Webhook只携带通知标识，取回详细数据需要组织Admin API Key并应在服务端处理；告警本身不会自动停止API请求。",
+          "importance": 3,
+          "importanceReason": "新增生产运维能力，且额度和权限差异会直接影响开发接入。",
+          "tags": [
+            "OpenAI",
+            "OpenAI API",
+            "Health alerts",
+            "Webhook",
+            "Admin API",
+            "可观测性",
+            "速率限制"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI API官方12月3日发布日志",
+              "url": "https://developers.openai.com/api/docs/changelog"
+            },
+            {
+              "title": "OpenAI官方告警文档：指标、权限、Webhook和额度",
+              "url": "https://developers.openai.com/api/docs/guides/health-alerts"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://developers.openai.com/og/api/docs/guides/health-alerts.png",
+              "alt": "OpenAI Health alerts官方文档封面",
+              "sourceUrl": "https://developers.openai.com/api/docs/guides/health-alerts",
+              "caption": "官方文档封面，非实际控制台界面截图。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-04-grok-bot170-saved-logins",
+          "title": "Grok Bot 1.7.0允许个人定时任务复用已保存的网站登录",
+          "category": "xAI",
+          "eventDate": "2026-12-03",
+          "dateNote": "官方当前发布日志列出12月3日1.7.0；早先检索缓存仍可能显示1.6.0。",
+          "summary": "Grok Bot官方12月3日发布日志列出1.7.0：本人拥有、且未共享的个人Bot，其routine可以在对应网站填入已保存的登录信息，并且不会改写保存内容。更新也调整了任务的暂停、恢复和编辑界面，并改进结账总额确认及付款失败后的再次授权流程。这里是Grok Bot产品更新，不能外推为Grok模型或API的新能力，也不能视为团队共享Bot获得同样的登录权限。",
+          "analysis": "为什么值得关注：登录复用有助于定时任务在需要账号的网站持续完成工作，权限范围因而比单纯会话更重要。集成或评估类似智能体时，应核对任务归属、共享状态和付款确认等实际边界；官方日志并未确认所有地区和账号已同时获得相同功能。",
+          "importance": 3,
+          "importanceReason": "持久任务新增关键登录能力，对无人值守工作流与权限设计有直接影响。",
+          "tags": [
+            "xAI",
+            "Grok",
+            "Grok Bot",
+            "1.7.0",
+            "智能体",
+            "定时任务",
+            "登录状态",
+            "权限"
+          ],
+          "sources": [
+            {
+              "title": "Grok官方发布日志：1.7.0，12月3日（实际打开核对）",
+              "url": "https://grok.com/product/bot/changelog"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：已验证官方分享图仍含0.78.1等旧版本号，无法代表1.7.0；未取得可验证的新版功能图片直链，故不使用。"
+        },
+        {
+          "id": "llm-2026-12-04-muse-charm-retail-sales",
+          "title": "Muse Charm新增实体店销售：299美元的随身智能体终端",
+          "category": "Meta",
+          "eventDate": "2026-12-03",
+          "dateNote": "12月1日开始通过Muse接单；12月3日官方宣布Meta Lab实体店限量开售。",
+          "summary": "Meta于12月3日宣布Muse Charm进入Meta Lab门店限量销售，售价299美元；它此前已于12月1日通过Muse开放购买，并非今天首次公布硬件。设备以语音和双摄像头连接个人Muse，配2英寸OLED、指纹解锁及5G／Wi-Fi，可在初始设置后独立于手机使用。当前仅在美国面向18岁以上用户销售，附带12个月Verizon无线服务，之后需付费，不能理解为全球开售或永久免费联网。",
+          "analysis": "为什么值得关注：个人智能体开始以独立硬件承接日常任务，值得观察随身输入、后台执行和跨设备上下文是否真正降低操作成本。现有规格与续航来自厂商说明，首批供货、长期使用体验和后续网络费用仍需跟踪，不能据此断言会替代手机。",
+          "importance": 3,
+          "importanceReason": "头部公司个人智能体硬件进入更多实际销售渠道，但地区与规模仍有限。",
+          "tags": [
+            "Meta",
+            "Muse",
+            "Muse Charm",
+            "AI硬件",
+            "个人智能体",
+            "语音",
+            "美国"
+          ],
+          "sources": [
+            {
+              "title": "Meta官方12月3日公告：实体店销售、规格及适用限制",
+              "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+            },
+            {
+              "title": "Meta官方产品与FAQ：299美元、美国18+及手机设置条件",
+              "url": "https://www.meta.com/muse-charm/"
+            },
+            {
+              "title": "PC Watch：12月2日报道及产品图（补充12月1日线上开售背景）",
+              "url": "https://pc.watch.impress.co.jp/docs/news/2161149.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://asset.watch.impress.co.jp/img/pcw/docs/2161/149/1_l.jpg",
+              "alt": "Muse Charm官方产品外观与随身挂绳",
+              "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2161149.html",
+              "caption": "PC Watch报道所用产品图；功能与购买条件以Meta官方页面为准。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-12-03",
       "collectionId": "llm",
