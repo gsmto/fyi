@@ -2,8 +2,181 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-03T01:05:26.462Z",
+  "updatedAt": "2026-12-04T01:05:58.527803Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-04",
+      "collectionId": "daily-brief",
+      "date": "2026-12-04",
+      "title": "最新资讯｜2026-12-04",
+      "summary": "今天的5条重点围绕安全迁移、API生产运维、智能体工程验证、Electron维护节奏与美国就业数据。技术上线之后，如何验证正确性、观测运行与安排维护，正变得与模型能力本身同样重要。",
+      "analysis": "优先跟进可实际接入的运维能力和上游维护安排；对研究结论、加密风险与高频就业数据，保留测试条件、未公开细节和统计口径的边界。",
+      "rawText": "# 最新资讯｜2026-12-04\n\n## 今日重点\n\n今天的5条重点围绕安全迁移、API生产运维、智能体工程验证、Electron维护节奏与美国就业数据。技术上线之后，如何验证正确性、观测运行与安排维护，正变得与模型能力本身同样重要。\n\n检索截至北京时间2026-12-04 09:05；优先核对12月3日新增，另补充近期未归档的12月2日重要公告／研究，均标明真实日期。已读取近期报告去重；综合检索全球英文与中文科技线索、开源项目和论文，关键结论采用官方文档、原始论文及统计发布。今日未为游戏领域硬凑普通发售或营销信息。重要性4=影响较广的行业变化／生产功能，3=重要工程与市场观察。\n\n## 1. 八家科技公司呼吁加快后量子密码迁移，不能解读为通用加密已失守\n\n![八家科技公司后量子密码迁移联合声明官方封面](https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill)\n\n[图片出处](https://openai.com/index/joint-statement-post-quantum-cryptography/)\n\n**事件／发布：2026-12-02；重要性：4/5。**\n\nAmazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI和Oracle于12月2日联署，支持加速迁移至NIST后量子密码标准；12月3日相关报道持续发酵。美国ONCD、NSA、CISA同日联合声明称，AI企业披露的发现涉及部分现用密码系统，但其当前判断是尚不构成即时且广泛的威胁。声明没有公开具体受影响系统、攻击条件或可复现细节，因此不能写成RSA、TLS或所有后量子算法已被实际攻破。\n\n**为什么值得关注／可能影响什么：**对工程团队的实际信号是把密码依赖清单、长期敏感数据和供应商迁移能力纳入路线图。先依据标准和供应商验证推进兼容性测试，不应因未公开细节的预警仓促替换生产加密方案。\n\n来源：[八家公司联合声明原文（12月2日）](https://openai.com/index/joint-statement-post-quantum-cryptography/)；[ONCD、NSA、CISA官方联合声明](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/)。\n\n## 2. OpenAI API新增运行告警：缓存、限流和服务层回退可进入运维闭环\n\n![OpenAI官方API发布日志页面封面（文档配图，非告警控制台截图）](https://developers.openai.com/og/api/docs/changelog.png)\n\n[图片出处](https://developers.openai.com/api/docs/changelog)\n\n**事件／发布：2026-12-03；重要性：4/5。**\n\nOpenAI在12月3日API日志中发布Health alerts，可监测错误率、提示缓存命中率、接近限流和Fast层因容量回退等情况，通过邮件或Webhook通知。规则按组织或项目管理，读取与修改需要对应权限；Webhook可用性及规则数量取决于组织告警额度。缓存命中率按输入token占比计算，并非请求命中比例；通知有评估窗口和异步延迟，不能当成即时故障探针。\n\n**为什么值得关注／可能影响什么：**对接多模型或长任务的应用，可以将原先事后查账和人工排障转为可观测的阈值事件。团队应先选少量贴近业务的规则并接入现有告警流程，避免把普通项目API密钥当成管理密钥使用。\n\n来源：[OpenAI API：12月3日发布日志](https://developers.openai.com/api/docs/changelog)；[OpenAI官方Health alerts指南：指标口径、权限与通知限制](https://developers.openai.com/api/docs/guides/health-alerts)。\n\n## 3. AscendInfraBench把智能体评测推进到训练与推理基础设施，强调先正确再加速\n\n配图：作者项目页访问超时；论文社区未提供已核验的相关图片文件直链，未使用作者头像或无关图片。\n\n**事件／发布：2026-12-02；重要性：3/5。**\n\nAscendInfraBench预印本于12月2日提交，12月3日进入Hugging Face论文社区，采用昇腾NPU上的24项任务评估大模型基础设施工程。研究覆盖预训练、强化学习训练和推理服务，对9个智能体进行216次运行，每项任务开发预算为2小时。作者发现模型可完成多类实现与适配，但在保持计算和状态转换正确的同时实现加速仍困难，强化学习训练链路尤其突出；这是作者评测的预印本，不能等同于通用生产能力排名。\n\n**为什么值得关注／可能影响什么：**对采用智能体写底层代码的团队，单看测试通过或短段运行速度不够，还应验证训练更新、权重传递与后续生成之间的一致性。具体硬件、任务集和预算限制了外推，结果不宜直接搬到CUDA平台或普通Web开发场景。\n\n来源：[arXiv原始论文及真实提交日期](https://arxiv.org/abs/2612.03065)；[Hugging Face论文社区：12月3日收录](https://huggingface.co/papers/2612.03065)；[作者项目页](https://ascendinfrabench.github.io/)。\n\n## 4. Electron进入12月安静期：例行稳定版暂停，重大安全修复继续\n\n![Electron官方2026年12月安静期公告封面](https://www.electronjs.org/blog/dec-quiet-period-26/og-image.png)\n\n[图片出处](https://www.electronjs.org/blog/dec-quiet-period-26)\n\n**事件／发布：2026-12-02；重要性：3/5。**\n\nElectron于12月2日说明，自12月1日起进入安静期，预计2027年1月恢复完整维护节奏。12月1日之后计划中的周二稳定版发布暂停，常规工作组会议暂停，Issue分诊及PR审查、合并可能延后；零日和其他重大安全修复仍会按需发布。团队解释，代理编程推动产出增长的同时也增加维护压力，提交可合并PR本身已不足以建立贡献者信任；本条是未收录的近7日补充，并非今日才实施。\n\n**为什么值得关注／可能影响什么：**Electron桌面应用与基于Web的游戏工具应为年底依赖升级、补丁验证和上游反馈预留更长时间。安静期不代表项目停更，也不支持忽视安全版本；规划应依据实际发布和测试结果，而非固定每周有稳定版的假设。\n\n来源：[Electron官方：December Quiet Month（Dec’26）](https://www.electronjs.org/blog/dec-quiet-period-26)。\n\n## 5. 美国初请失业金降至18.1万，但续请增加，单周不能推断就业转强\n\n配图：原始周报为PDF，未检索到经验证、可直接外链的对应图片文件；不以无关市场图片替代。\n\n**事件／发布：2026-12-03；重要性：3/5。**\n\n美国劳工部12月3日公布，截至11月28日当周季调初请失业金18.1万人，较上周修订后的19.1万减少1万；四周均值为19.4万，下降2500。上周初值18.9万已上修，比较必须用修订值；截至11月21日的续请为173万人，较修订前周增加4.4万。初请与续请对应不同周，且感恩节附近季调可能放大波动，这组数据不能单独证明招聘或整体就业同步改善。\n\n**为什么值得关注／可能影响什么：**对市场观察者，低初请偏向说明裁员仍少，续请回升则提示再就业速度仍需关注。应结合随后公布的就业、工资和失业率数据判断，不把单周读数直接转换为降息或资产涨跌结论。\n\n来源：[美国劳工部12月3日原始周报（PDF）](https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf)；[Reuters：节假日附近数据易波动](https://ca.finance.yahoo.com/news/us-weekly-jobless-claims-decline-134401450.html/)。\n\n## 持续观察\n\n优先跟进可实际接入的运维能力和上游维护安排；对研究结论、加密风险与高频就业数据，保留测试条件、未公开细节和统计口径的边界。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-04T01:05:58.527803Z；Asia/Shanghai。主要检索2026-12-03至12-04晨间，回查最近7天并读取9—12月档案、对近期报告去重。综合中英文科技媒体线索、开源社区、论文与政府统计；最终核对公司联合声明、NSA联合公告、OpenAI发布日志及运行告警文档、Electron公告、arXiv与Hugging Face原文、劳工部PDF。3张相关官方图片HTTP 200且Content-Type为image，已目视核对；另2条明确缺图原因。未写入私人上下文。",
+      "score": 4,
+      "items": [
+        {
+          "title": "八家科技公司呼吁加快后量子密码迁移，不能解读为通用加密已失守",
+          "category": "科技与安全",
+          "eventDate": "2026-12-02",
+          "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI和Oracle于12月2日联署，支持加速迁移至NIST后量子密码标准；12月3日相关报道持续发酵。美国ONCD、NSA、CISA同日联合声明称，AI企业披露的发现涉及部分现用密码系统，但其当前判断是尚不构成即时且广泛的威胁。声明没有公开具体受影响系统、攻击条件或可复现细节，因此不能写成RSA、TLS或所有后量子算法已被实际攻破。",
+          "analysis": "对工程团队的实际信号是把密码依赖清单、长期敏感数据和供应商迁移能力纳入路线图。先依据标准和供应商验证推进兼容性测试，不应因未公开细节的预警仓促替换生产加密方案。",
+          "importance": 4,
+          "importanceReason": "多家基础设施与AI公司共同推动安全迁移，对长期技术路线影响广。",
+          "tags": [
+            "后量子密码",
+            "AI安全",
+            "NIST",
+            "基础设施"
+          ],
+          "sources": [
+            {
+              "title": "八家公司联合声明原文（12月2日）",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "title": "ONCD、NSA、CISA官方联合声明",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+            }
+          ],
+          "id": "daily-brief-2026-12-04-post-quantum-migration",
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+              "alt": "八家科技公司后量子密码迁移联合声明官方封面",
+              "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI API新增运行告警：缓存、限流和服务层回退可进入运维闭环",
+          "category": "AI与开发工具",
+          "eventDate": "2026-12-03",
+          "summary": "OpenAI在12月3日API日志中发布Health alerts，可监测错误率、提示缓存命中率、接近限流和Fast层因容量回退等情况，通过邮件或Webhook通知。规则按组织或项目管理，读取与修改需要对应权限；Webhook可用性及规则数量取决于组织告警额度。缓存命中率按输入token占比计算，并非请求命中比例；通知有评估窗口和异步延迟，不能当成即时故障探针。",
+          "analysis": "对接多模型或长任务的应用，可以将原先事后查账和人工排障转为可观测的阈值事件。团队应先选少量贴近业务的规则并接入现有告警流程，避免把普通项目API密钥当成管理密钥使用。",
+          "importance": 4,
+          "importanceReason": "正式发布的生产运维能力，直接影响API应用可靠性与成本诊断。",
+          "tags": [
+            "OpenAI",
+            "API",
+            "可观测性",
+            "Health alerts",
+            "开发工具"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI API：12月3日发布日志",
+              "url": "https://developers.openai.com/api/docs/changelog"
+            },
+            {
+              "title": "OpenAI官方Health alerts指南：指标口径、权限与通知限制",
+              "url": "https://developers.openai.com/api/docs/guides/health-alerts"
+            }
+          ],
+          "id": "daily-brief-2026-12-04-openai-api-health-alerts",
+          "images": [
+            {
+              "url": "https://developers.openai.com/og/api/docs/changelog.png",
+              "alt": "OpenAI官方API发布日志页面封面（文档配图，非告警控制台截图）",
+              "sourceUrl": "https://developers.openai.com/api/docs/changelog"
+            }
+          ]
+        },
+        {
+          "title": "AscendInfraBench把智能体评测推进到训练与推理基础设施，强调先正确再加速",
+          "category": "研究与开源",
+          "eventDate": "2026-12-02",
+          "summary": "AscendInfraBench预印本于12月2日提交，12月3日进入Hugging Face论文社区，采用昇腾NPU上的24项任务评估大模型基础设施工程。研究覆盖预训练、强化学习训练和推理服务，对9个智能体进行216次运行，每项任务开发预算为2小时。作者发现模型可完成多类实现与适配，但在保持计算和状态转换正确的同时实现加速仍困难，强化学习训练链路尤其突出；这是作者评测的预印本，不能等同于通用生产能力排名。",
+          "analysis": "对采用智能体写底层代码的团队，单看测试通过或短段运行速度不够，还应验证训练更新、权重传递与后续生成之间的一致性。具体硬件、任务集和预算限制了外推，结果不宜直接搬到CUDA平台或普通Web开发场景。",
+          "importance": 3,
+          "importanceReason": "新的工程型评测为国产算力和编码智能体提供更接近系统交付的验证框架。",
+          "tags": [
+            "AscendInfraBench",
+            "昇腾NPU",
+            "编码智能体",
+            "预印本",
+            "LLM基础设施"
+          ],
+          "sources": [
+            {
+              "title": "arXiv原始论文及真实提交日期",
+              "url": "https://arxiv.org/abs/2612.03065"
+            },
+            {
+              "title": "Hugging Face论文社区：12月3日收录",
+              "url": "https://huggingface.co/papers/2612.03065"
+            },
+            {
+              "title": "作者项目页",
+              "url": "https://ascendinfrabench.github.io/"
+            }
+          ],
+          "imageNote": "作者项目页访问超时；论文社区未提供已核验的相关图片文件直链，未使用作者头像或无关图片。",
+          "id": "daily-brief-2026-12-04-ascend-infra-bench",
+          "images": []
+        },
+        {
+          "title": "Electron进入12月安静期：例行稳定版暂停，重大安全修复继续",
+          "category": "软件工程",
+          "eventDate": "2026-12-02",
+          "summary": "Electron于12月2日说明，自12月1日起进入安静期，预计2027年1月恢复完整维护节奏。12月1日之后计划中的周二稳定版发布暂停，常规工作组会议暂停，Issue分诊及PR审查、合并可能延后；零日和其他重大安全修复仍会按需发布。团队解释，代理编程推动产出增长的同时也增加维护压力，提交可合并PR本身已不足以建立贡献者信任；本条是未收录的近7日补充，并非今日才实施。",
+          "analysis": "Electron桌面应用与基于Web的游戏工具应为年底依赖升级、补丁验证和上游反馈预留更长时间。安静期不代表项目停更，也不支持忽视安全版本；规划应依据实际发布和测试结果，而非固定每周有稳定版的假设。",
+          "importance": 3,
+          "importanceReason": "影响桌面开发与年底发布排期的正式上游维护政策。",
+          "tags": [
+            "Electron",
+            "桌面应用",
+            "Web",
+            "开源维护",
+            "开发工具"
+          ],
+          "sources": [
+            {
+              "title": "Electron官方：December Quiet Month（Dec’26）",
+              "url": "https://www.electronjs.org/blog/dec-quiet-period-26"
+            }
+          ],
+          "id": "daily-brief-2026-12-04-electron-december-quiet-period",
+          "images": [
+            {
+              "url": "https://www.electronjs.org/blog/dec-quiet-period-26/og-image.png",
+              "alt": "Electron官方2026年12月安静期公告封面",
+              "sourceUrl": "https://www.electronjs.org/blog/dec-quiet-period-26"
+            }
+          ]
+        },
+        {
+          "title": "美国初请失业金降至18.1万，但续请增加，单周不能推断就业转强",
+          "category": "财经与市场",
+          "eventDate": "2026-12-03",
+          "summary": "美国劳工部12月3日公布，截至11月28日当周季调初请失业金18.1万人，较上周修订后的19.1万减少1万；四周均值为19.4万，下降2500。上周初值18.9万已上修，比较必须用修订值；截至11月21日的续请为173万人，较修订前周增加4.4万。初请与续请对应不同周，且感恩节附近季调可能放大波动，这组数据不能单独证明招聘或整体就业同步改善。",
+          "analysis": "对市场观察者，低初请偏向说明裁员仍少，续请回升则提示再就业速度仍需关注。应结合随后公布的就业、工资和失业率数据判断，不把单周读数直接转换为降息或资产涨跌结论。",
+          "importance": 3,
+          "importanceReason": "最新官方高频就业数据影响利率预期，但节日季调与口径差异限制解读。",
+          "tags": [
+            "美国",
+            "初请失业金",
+            "劳动力市场",
+            "利率预期"
+          ],
+          "sources": [
+            {
+              "title": "美国劳工部12月3日原始周报（PDF）",
+              "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+            },
+            {
+              "title": "Reuters：节假日附近数据易波动",
+              "url": "https://ca.finance.yahoo.com/news/us-weekly-jobless-claims-decline-134401450.html/"
+            }
+          ],
+          "imageNote": "原始周报为PDF，未检索到经验证、可直接外链的对应图片文件；不以无关市场图片替代。",
+          "id": "daily-brief-2026-12-04-us-jobless-claims-nov28",
+          "images": []
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-03",
       "collectionId": "daily-brief",
