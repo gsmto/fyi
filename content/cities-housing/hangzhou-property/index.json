@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "collectionId": "hangzhou-property",
-  "updatedAt": "2026-12-03T01:09:41.208Z",
+  "updatedAt": "2026-12-04T01:11:29.457151Z",
   "shards": [
     {
       "month": "2026-12",
       "path": "2026/12.json",
-      "briefCount": 3,
-      "itemCount": 15,
-      "updatedAt": "2026-12-03T01:09:41.208Z"
+      "briefCount": 4,
+      "itemCount": 20,
+      "updatedAt": "2026-12-04T01:11:29.457151Z"
     },
     {
       "month": "2026-11",
