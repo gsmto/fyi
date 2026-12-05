@@ -2,8 +2,185 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-12",
-  "updatedAt": "2026-12-04T01:29:44.264507Z",
+  "updatedAt": "2026-12-05T01:24:10.896339Z",
   "briefs": [
+    {
+      "id": "llm-2026-12-05",
+      "collectionId": "llm",
+      "date": "2026-12-05",
+      "title": "大模型｜2026-12-05",
+      "summary": "今日4条重点为Qwen4开放发布、Gemini 4 Neon扩展搜索渠道、Anthropic公开能力度量讨论，以及OpenAI加州政府采购安排。均为12月4日新增信息，按重要程度排序；不以旧模型发布或未经核实的传闻补数量。",
+      "analysis": "可实际使用的变化集中在下载部署与产品入口；训练指标披露和采购协议则分别影响评估方法与机构采用路径。各项开放状态、地区、账号与费用边界须分别判断，不把厂商自测和预期收益写成独立实证。",
+      "rawText": "# 大模型｜2026-12-05\n\n## 今日重点\n\n今日4条重点为Qwen4开放发布、Gemini 4 Neon扩展搜索渠道、Anthropic公开能力度量讨论，以及OpenAI加州政府采购安排。均为12月4日新增信息，按重要程度排序；不以旧模型发布或未经核实的传闻补数量。\n\n优先检索最近24小时，并补查最近7天；先读取本栏目近期归档去重，不重复昨日API告警、Grok Bot登录功能和Muse Charm销售消息。重要性4=影响较广的模型或使用入口变化；3=重要研究披露、计费及机构采用进展。\n\n## 1. Qwen4-35B-A3B开放权重，多模态与百万上下文同步接入主流框架\n\n**事件／发布日期：2026-12-04。**12月4日发布并开放获取。\n\n**状态：已发布开放权重；重要性：4/5。**\n\n![Qwen4-35B-A3B在Hugging Face发布的官方封面](https://huggingface.co/blog/assets/qwen4/thumbnail.png)\n\n[图片出处](https://huggingface.co/blog/qwen4)\n\nQwen团队与Hugging Face于12月4日发布Qwen4-35B-A3B，原生支持文本、图片和视频输入、文本输出及百万token上下文，权重采用Apache 2.0许可。联合说明列出约35B主模型参数、另约20.5B逐层N-gram嵌入参数，合计约56B，每token约3.8B激活；这些口径不能混写为“总参数只有3B”。权重可经Hugging Face、ModelScope获取，Transformers、llama.cpp、vLLM、SGLang和MLX等已有首日支持。\n\n**为什么值得关注／对使用者与开发者的影响：**对本地模型和私有化智能体，这是可实际下载验证的新候选；完整权重、嵌入存放方式、量化与上下文缓存共同决定资源需求。厂商的能力和效率结果仍需在相同任务、硬件和配置下独立复测，不能据激活参数直接承诺设备能跑或与闭源模型等效。\n\n**重要性依据：**重要开放模型发布且运行生态同步支持，影响本地部署、成本与模型选型。\n\n来源：[Hugging Face与Qwen联合原始发布及部署说明](https://huggingface.co/blog/qwen4)；[Qwen官方项目仓库](https://github.com/QwenLM/Qwen4)；[IT之家：12月4日中文发布报道](https://www.ithome.com/1/036/777.htm)。\n\n## 2. Gemini 4 Neon进入谷歌搜索AI Mode，面向Pro与Ultra分批开放\n\n**事件／发布日期：2026-12-04。**12月4日公告的新增渠道；模型本身已于11月18日发布。\n\n**状态：搜索渠道逐步开放；重要性：4/5。**\n\n![IT之家收录的Google官号公告与搜索AI Mode模型选择界面](https://img.ithome.com/newsuploadfiles/2026/12/dd107c15-a19a-496c-ae00-bc3b4ed57e46.png?x-bce-process=image/format,f_auto)\n\n[图片出处](https://www.ithome.com/1/037/259.htm)。这是12月4日搜索渠道扩展的公告截图，非首次模型发布。\n\nGoogle于12月4日宣布，Gemini 4 Neon开始在搜索AI Mode中向Google AI Pro、Ultra订阅者全球逐步推出，符合条件者可在模型菜单手动选择，用于复杂、多步骤问题。现行Google帮助中心确认，Neon需要18岁以上、可自行管理的个人账号及相应订阅，地区和账号类型仍受可用范围限制，并可能有每日额度。此次是搜索入口扩展，不是Neon新模型发布，也不意味着API价格或上下文规格在当天改变；中国大陆未列入该帮助页的AI Mode开放地区。\n\n**为什么值得关注／对使用者与开发者的影响：**对已具资格的订阅用户，更强推理与网页检索进入同一搜索流程，值得检查引用是否真正支持回答。面向开发者的API与面向消费者的搜索订阅属于不同渠道，不能互相套用价格、额度或开放范围。\n\n**重要性依据：**主流搜索产品扩大模型选择，直接影响付费用户获取与使用AI的入口。\n\n来源：[Google官方帮助：模型选择、年龄、订阅、地区及用量限制](https://support.google.com/websearch/answer/16011537?hl=en)；[IT之家12月4日报道，收录Google原始公告截图](https://www.ithome.com/1/037/259.htm)；[Google原始模型发布：11月18日，仅核时间线](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)。\n\n## 3. Anthropic公开预训练损失曲线，主张安全门槛结合能力与独立评估\n\n**事件／发布日期：2026-12-04。**12月4日原始研究与政策讨论文章；不是新模型、法规或新的统一行业标准。\n\n**状态：研究披露与政策建议；重要性：3/5。**\n\n![Anthropic原文的两家公司预训练损失时间曲线](https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png)\n\n[图片出处](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)。两侧数据集和单位不同，曲线高度不可直接比较；包含内部模型，非产品开放清单。\n\nAnthropic首席科学家Jared Kaplan于12月4日公开公司预训练损失曲线，回应OpenAI此前以损失等指标约束前沿研发速度的倡议。文章认为，预训练损失无法覆盖强化学习带来的能力提升，单独限预训练还可能把研发转向更多强化学习；建议结合训练后能力、规避监控能力、AI加速研发程度及独立评估。两家损失是在不同数据和代码基准上测得，纵轴不能直接比高低；文中AECI对Claude使用最佳内部配置、对OpenAI使用公开配置，也不是公平的独立排行榜。\n\n**为什么值得关注／对使用者与开发者的影响：**对使用者和开发者的启示是，选择模型或设置上线门槛不能只看一个训练或评测数字，需覆盖真实任务与风险行为。文中安全性判断主要来自厂商内部经验和初步证据，属于讨论与建议，不能当成已验证的通用规律。\n\n**重要性依据：**重要厂商增加训练透明度并具体讨论安全评价边界，结论仍需独立验证。\n\n来源：[Anthropic原文：Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)。\n\n## 4. OpenAI与加州达成全州政府采购安排，符合条件机构获用量折扣\n\n**事件／发布日期：2026-12-04。**12月4日正式宣布；实际采用仍须机构采购与资格流程。\n\n**状态：合作与采购渠道已公布；重要性：3/5。**\n\n![OpenAI扩大加州公共部门AI使用的官方公告封面](https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill)\n\n[图片出处](https://openai.com/index/expanding-ai-access-california-government/)。公告封面，非政府部门实际部署或成效现场照片。\n\nOpenAI于12月4日宣布与加州合作，将工具通过全州协议提供给州及地方政府机构。公告写明，符合条件机构使用ChatGPT Enterprise免每用户月度平台费、用量享50%折扣，无最低席位数或最低消费承诺，采购说明链接至加州CDT的SITES门户。该安排针对加州政府机构，不是面向公众的免费Enterprise，也不是所有地区API统一降价；公告提出文档、预算和行政服务用途，但没有公布加州实际部署效果的独立评测。\n\n**为什么值得关注／对使用者与开发者的影响：**这体现企业AI采购从固定席位向用量和小规模试用进一步延伸，可能降低小型政府部门启动试点的门槛。服务效率能否提高仍取决于数据接入、人员复核与实际流程，应把合同可用性与已经实现的成效分开判断。\n\n**重要性依据：**重要公共部门采购与计费渠道变化，实际影响限定于符合资格的加州机构。\n\n来源：[OpenAI12月4日原始公告：适用机构与50%用量折扣](https://openai.com/index/expanding-ai-access-california-government/)；[加州CDT SITES采购门户，公告所链接入口](https://ostp.cdt.ca.gov/ostp?id=sites_statewide)。\n\n## 继续观察\n\n可实际使用的变化集中在下载部署与产品入口；训练指标披露和采购协议则分别影响评估方法与机构采用路径。各项开放状态、地区、账号与费用边界须分别判断，不把厂商自测和预期收益写成独立实证。\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "真实生成时间：2026-12-05T01:24:10.896339Z；日期采用Asia/Shanghai。优先检索最近24小时，补查最近7天；覆盖OpenAI、Anthropic、Google／DeepMind／Gemini、xAI与Meta官方公告及发布日志，补充阿里Qwen重要开放发布。读取本栏目12月、11月近期档案去重；综合中英文检索，关键功能及限制核对官方帮助、原始研究、模型联合说明与官方仓库。4张图片均从对应页面实际发现、公开HTTP 200并目视核对；Google官方社交公告用中文报道收录截图交叉核对，技术可用范围依据Google现行官方帮助。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-12-05-qwen4-open-release",
+          "title": "Qwen4-35B-A3B开放权重，多模态与百万上下文同步接入主流框架",
+          "category": "阿里巴巴",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日发布并开放获取。",
+          "status": "已发布开放权重",
+          "summary": "Qwen团队与Hugging Face于12月4日发布Qwen4-35B-A3B，原生支持文本、图片和视频输入、文本输出及百万token上下文，权重采用Apache 2.0许可。联合说明列出约35B主模型参数、另约20.5B逐层N-gram嵌入参数，合计约56B，每token约3.8B激活；这些口径不能混写为“总参数只有3B”。权重可经Hugging Face、ModelScope获取，Transformers、llama.cpp、vLLM、SGLang和MLX等已有首日支持。",
+          "analysis": "对本地模型和私有化智能体，这是可实际下载验证的新候选；完整权重、嵌入存放方式、量化与上下文缓存共同决定资源需求。厂商的能力和效率结果仍需在相同任务、硬件和配置下独立复测，不能据激活参数直接承诺设备能跑或与闭源模型等效。",
+          "importance": 4,
+          "importanceReason": "重要开放模型发布且运行生态同步支持，影响本地部署、成本与模型选型。",
+          "tags": [
+            "阿里巴巴",
+            "Qwen",
+            "Qwen4-35B-A3B",
+            "开放权重",
+            "多模态",
+            "本地部署",
+            "长上下文"
+          ],
+          "sources": [
+            {
+              "title": "Hugging Face与Qwen联合原始发布及部署说明",
+              "url": "https://huggingface.co/blog/qwen4"
+            },
+            {
+              "title": "Qwen官方项目仓库",
+              "url": "https://github.com/QwenLM/Qwen4"
+            },
+            {
+              "title": "IT之家：12月4日中文发布报道",
+              "url": "https://www.ithome.com/1/036/777.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+              "alt": "Qwen4-35B-A3B在Hugging Face发布的官方封面",
+              "sourceUrl": "https://huggingface.co/blog/qwen4"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-05-gemini-neon-search-rollout",
+          "title": "Gemini 4 Neon进入谷歌搜索AI Mode，面向Pro与Ultra分批开放",
+          "category": "Google",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日公告的新增渠道；模型本身已于11月18日发布。",
+          "status": "搜索渠道逐步开放",
+          "summary": "Google于12月4日宣布，Gemini 4 Neon开始在搜索AI Mode中向Google AI Pro、Ultra订阅者全球逐步推出，符合条件者可在模型菜单手动选择，用于复杂、多步骤问题。现行Google帮助中心确认，Neon需要18岁以上、可自行管理的个人账号及相应订阅，地区和账号类型仍受可用范围限制，并可能有每日额度。此次是搜索入口扩展，不是Neon新模型发布，也不意味着API价格或上下文规格在当天改变；中国大陆未列入该帮助页的AI Mode开放地区。",
+          "analysis": "对已具资格的订阅用户，更强推理与网页检索进入同一搜索流程，值得检查引用是否真正支持回答。面向开发者的API与面向消费者的搜索订阅属于不同渠道，不能互相套用价格、额度或开放范围。",
+          "importance": 4,
+          "importanceReason": "主流搜索产品扩大模型选择，直接影响付费用户获取与使用AI的入口。",
+          "tags": [
+            "Google",
+            "Gemini 4 Neon",
+            "Google Search",
+            "AI Mode",
+            "Google AI Pro",
+            "Google AI Ultra",
+            "渠道",
+            "可用范围"
+          ],
+          "sources": [
+            {
+              "title": "Google官方帮助：模型选择、年龄、订阅、地区及用量限制",
+              "url": "https://support.google.com/websearch/answer/16011537?hl=en"
+            },
+            {
+              "title": "IT之家12月4日报道，收录Google原始公告截图",
+              "url": "https://www.ithome.com/1/037/259.htm"
+            },
+            {
+              "title": "Google原始模型发布：11月18日，仅核时间线",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://img.ithome.com/newsuploadfiles/2026/12/dd107c15-a19a-496c-ae00-bc3b4ed57e46.png?x-bce-process=image/format,f_auto",
+              "sourceUrl": "https://www.ithome.com/1/037/259.htm",
+              "alt": "IT之家收录的Google官号公告与搜索AI Mode模型选择界面",
+              "caption": "这是12月4日搜索渠道扩展的公告截图，非首次模型发布。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-05-anthropic-capability-pacing-metrics",
+          "title": "Anthropic公开预训练损失曲线，主张安全门槛结合能力与独立评估",
+          "category": "Anthropic",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日原始研究与政策讨论文章；不是新模型、法规或新的统一行业标准。",
+          "status": "研究披露与政策建议",
+          "summary": "Anthropic首席科学家Jared Kaplan于12月4日公开公司预训练损失曲线，回应OpenAI此前以损失等指标约束前沿研发速度的倡议。文章认为，预训练损失无法覆盖强化学习带来的能力提升，单独限预训练还可能把研发转向更多强化学习；建议结合训练后能力、规避监控能力、AI加速研发程度及独立评估。两家损失是在不同数据和代码基准上测得，纵轴不能直接比高低；文中AECI对Claude使用最佳内部配置、对OpenAI使用公开配置，也不是公平的独立排行榜。",
+          "analysis": "对使用者和开发者的启示是，选择模型或设置上线门槛不能只看一个训练或评测数字，需覆盖真实任务与风险行为。文中安全性判断主要来自厂商内部经验和初步证据，属于讨论与建议，不能当成已验证的通用规律。",
+          "importance": 3,
+          "importanceReason": "重要厂商增加训练透明度并具体讨论安全评价边界，结论仍需独立验证。",
+          "tags": [
+            "Anthropic",
+            "Claude",
+            "Jared Kaplan",
+            "预训练",
+            "强化学习",
+            "损失曲线",
+            "AECI",
+            "AI安全",
+            "研究"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic原文：Measuring model capabilities for pacing the frontier",
+              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+              "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+              "alt": "Anthropic原文的两家公司预训练损失时间曲线",
+              "caption": "两侧数据集和单位不同，曲线高度不可直接比较；包含内部模型，非产品开放清单。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-05-openai-california-government-access",
+          "title": "OpenAI与加州达成全州政府采购安排，符合条件机构获用量折扣",
+          "category": "OpenAI",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日正式宣布；实际采用仍须机构采购与资格流程。",
+          "status": "合作与采购渠道已公布",
+          "summary": "OpenAI于12月4日宣布与加州合作，将工具通过全州协议提供给州及地方政府机构。公告写明，符合条件机构使用ChatGPT Enterprise免每用户月度平台费、用量享50%折扣，无最低席位数或最低消费承诺，采购说明链接至加州CDT的SITES门户。该安排针对加州政府机构，不是面向公众的免费Enterprise，也不是所有地区API统一降价；公告提出文档、预算和行政服务用途，但没有公布加州实际部署效果的独立评测。",
+          "analysis": "这体现企业AI采购从固定席位向用量和小规模试用进一步延伸，可能降低小型政府部门启动试点的门槛。服务效率能否提高仍取决于数据接入、人员复核与实际流程，应把合同可用性与已经实现的成效分开判断。",
+          "importance": 3,
+          "importanceReason": "重要公共部门采购与计费渠道变化，实际影响限定于符合资格的加州机构。",
+          "tags": [
+            "OpenAI",
+            "ChatGPT Enterprise",
+            "OpenAI for Government",
+            "加州",
+            "政府采购",
+            "计费",
+            "企业AI"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI12月4日原始公告：适用机构与50%用量折扣",
+              "url": "https://openai.com/index/expanding-ai-access-california-government/"
+            },
+            {
+              "title": "加州CDT SITES采购门户，公告所链接入口",
+              "url": "https://ostp.cdt.ca.gov/ostp?id=sites_statewide"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+              "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government/",
+              "alt": "OpenAI扩大加州公共部门AI使用的官方公告封面",
+              "caption": "公告封面，非政府部门实际部署或成效现场照片。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-12-04",
       "collectionId": "llm",
