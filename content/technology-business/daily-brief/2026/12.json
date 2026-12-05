@@ -2,8 +2,202 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-04T01:05:58.527803Z",
+  "updatedAt": "2026-12-05T01:06:27.708065Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-05",
+      "collectionId": "daily-brief",
+      "date": "2026-12-05",
+      "title": "最新资讯｜2026-12-05",
+      "summary": "今天重点关注Qwen4开放发布、美国11月就业报告与Copilot开发工具进展；另补充Google游戏原型实验和Ai2空间视觉研究。五条信息覆盖本地模型、开发实践、游戏技术、科技产品与宏观市场。",
+      "analysis": "AI工具正把能力推进到本地执行、浏览器验证和三维理解；部署成本、预览限制及研究许可仍须逐项核实。市场判断应兼顾就业修订与不同统计口径，避免用单月变化推导确定结论。",
+      "rawText": "# 最新资讯｜2026-12-05\n\n## 今日重点\n\n今天重点关注Qwen4开放发布、美国11月就业报告与Copilot开发工具进展；另补充Google游戏原型实验和Ai2空间视觉研究。五条信息覆盖本地模型、开发实践、游戏技术、科技产品与宏观市场。\n\n优先检索最近24小时新增并与近期归档去重；以12月4日发布为主，明确补充12月3日未收录的重要进展。综合核对中英文报道、官方产品文档、GitHub项目、研究报告及官方统计。重要性4=影响较广的新发布或核心宏观数据；3=重要实践进展，仍有预览、汇总或研究边界。\n\n## 1. Qwen4开源发布：长上下文多模态走向本地，部署成本仍要细算\n\n**日期：2026-12-04。**12月4日正式公布并开放权重。 重要性：4/5。\n\n![Qwen4-35B-A3B在Hugging Face发布的官方封面](https://huggingface.co/blog/assets/qwen4/thumbnail.png)\n\n[图片出处](https://huggingface.co/blog/qwen4)\n\nQwen团队与Hugging Face于12月4日发布Qwen4-35B-A3B，原生接收文本、图像和视频，提供百万token上下文，并以Apache 2.0许可开放权重。官方同时公布Transformers、llama.cpp、vLLM、SGLang和MLX等首日支持，可从Hugging Face及ModelScope获取。名称中的35B对应主模型规模，另有逐层N-gram嵌入参数；每token约3.8B激活参数不等于整机只需容纳这些权重。\n\n**为什么值得关注／可能影响什么：**对本地助手和私有化应用，这是值得实测的新选择，但完整权重、量化方式、上下文缓存及推理框架都影响内存与速度。官方能力宣传不能替代相同硬件和任务条件下的独立测试。\n\n**重要性依据：**开放模型及多个主流运行框架同步支持，影响本地部署与应用选型。\n\n来源：[Hugging Face与Qwen联合发布说明](https://huggingface.co/blog/qwen4)；[Qwen官方仓库与12月4日发布记录](https://github.com/QwenLM/Qwen4)；[IT之家中文交叉报道（12月4日）](https://www.ithome.com/1/036/777.htm)。\n\n## 2. 美国11月非农近乎持平，前两个月合计下修7.8万\n\n**日期：2026-12-04。**12月4日08:30美国东部时间发布，即北京时间21:30；统计月份为2026年11月。 重要性：4/5。\n\n配图说明：本次官方发布页主要为文字和统计表，未取得与本月结果对应且已验证的HTTPS配图；不以机构标识代替数据图。\n\n美国劳工统计局12月4日公布，11月经季调非农就业减少6000人，官方表述为“基本不变”，失业率为4.0%、变化不大。9月新增就业由6万人修订至3000人，10月由16.5万人修订至14.4万人，两月合计下修7.8万人。私营非农平均时薪环比增加0.2%、同比增加3.0%；失业率来自家庭调查，与非农就业的机构调查口径不同。\n\n**为什么值得关注／可能影响什么：**新增就业停滞叠加下修，使招聘强度和企业盈利前景值得继续观察；失业率暂稳又提示不宜只看一个数字。单月数据不能独自确定衰退或降息路径，也不宜与周度初请失业金或ADP样本直接拼接为同一序列。\n\n**重要性依据：**重要月度官方宏观数据，影响利率预期和企业需求判断。\n\n来源：[美国劳工统计局：2026年11月就业报告（12月4日发布）](https://www.bls.gov/news.release/empsit.nr0.htm)；[BLS就业报告PDF及统计表](https://www.bls.gov/news.release/pdf/empsit.pdf)。\n\n## 3. Copilot汇总VS Code 11月更新：浏览器操作与智能体待办更完整\n\n**日期：2026-12-04。**12月4日发布汇总，覆盖11月的VS Code 1.145—1.148更新；并非全部功能在当天首次上线。 重要性：3/5。\n\n![GitHub官方展示的VS Code智能体Inbox模式界面](https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/inbox-mode-newsletter-image.png)\n\n[图片出处](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/)\n\nGitHub于12月4日汇总VS Code 11月四个版本中的Copilot进展：Browser Use预览可通过扩展操作Chrome或Edge，并使用现有浏览器会话。远程集成浏览器预览覆盖SSH、WSL及Dev Containers场景；实验性Inbox模式把需要输入或检查的智能体会话集中展示。相关能力仍需对应版本、扩展和设置，预览及实验功能不能视为对所有安装默认开放。\n\n**为什么值得关注／可能影响什么：**浏览器验证和人工检查队列逐渐进入编辑器，会影响Web应用调试以及多任务智能体界面的设计。采用前应测试本地与远程环境的差异，并保留网站授权、登录和人工确认边界。\n\n**重要性依据：**与开发和调试直接相关，但本条是既有版本的月度汇总，部分能力仍属预览。\n\n来源：[GitHub官方：VS Code November 2026 releases](https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/)。\n\n## 4. Google推出Pillowfort游戏原型实验，可用画布反馈并导出项目\n\n**日期：2026-12-03。**12月3日公布；近7天未收录的重要补充，非今日首发。 重要性：3/5。\n\n![Google Labs的Pillowfort游戏原型实验官方封面](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png)\n\n[图片出处](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/)\n\nGoogle Labs于12月3日公布Pillowfort，可从文字或草图生成可玩的2D、3D游戏原型，并在暂停画面上圈选、画图和标注修改意见。实验支持链接分享和完整项目ZIP导出；直接发布到Playground仍是未来计划。当前限美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的18岁以上个人Google账号，免费预览有用量限制，中国大陆不在公布的开放地区。\n\n**为什么值得关注／可能影响什么：**画布反馈和可导出的项目让AI辅助玩法验证更容易接入迭代流程，值得游戏策划及原型开发者观察。生成结果仍可能有控制和逻辑问题，能够试玩并不代表达到正式发行所需的完整度。\n\n**重要性依据：**游戏原型交互方式有实用价值，地区和实验状态限制了即时适用范围。\n\n来源：[Google官方：Pillowfort介绍（12月3日）](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/)；[Pillowfort官方帮助：地区、账号与限制](https://labs.google.com/pillowfort/help)。\n\n## 5. Ai2开放Molmo3：视觉模型进一步理解空间与三维定位\n\n**日期：2026-12-03。**12月3日公布；近7天未收录的重要补充，与此前MolmoWeb 2为不同项目。 重要性：3/5。\n\n![Ai2 Molmo3官方空间视觉模型示意封面](https://www.datocms-assets.com/64837/1796287726-image4.png)\n\n[图片出处](https://allenai.org/blog/molmo3)\n\nAi2于12月3日发布Molmo3的4B、8B模型及配套代码和数据，重点包括深度、表面方向、多视角对应关系，以及点、分割掩码和三维框等空间输出。技术报告展示多项空间任务的作者评测，但不能据此推断所有视频理解任务都全面改善。模型卡标注权重为Apache 2.0，同时提醒部分第三方训练数据附有学术或非商业使用条件，不能把所有配套资产统一理解为无条件商用。\n\n**为什么值得关注／可能影响什么：**空间定位能力为机器人、AR和三维内容理解提供了可复现实验基础，对游戏资产标注等用途也值得做小规模验证。任务效果和许可均应按具体模型、数据与应用复核，作者自测不能替代独立评估。\n\n**重要性依据：**开放空间视觉研究资源有复用价值，但仍需独立验证且存在数据许可边界。\n\n来源：[Ai2官方：Molmo3（12月3日）](https://allenai.org/blog/molmo3)；[Molmo3-4B官方模型卡及许可说明](https://huggingface.co/allenai/Molmo3-4B)；[Molmo3原始技术报告](https://allenai.org/papers/molmo3)。\n\n## 继续观察\n\nAI工具正把能力推进到本地执行、浏览器验证和三维理解；部署成本、预览限制及研究许可仍须逐项核实。市场判断应兼顾就业修订与不同统计口径，避免用单月变化推导确定结论。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间：2026-12-05T01:06:27.708065Z；日期采用Asia/Shanghai。优先检索最近24小时，补充最近7天未收录事件；覆盖中英文科技商业报道、Hugging Face、GitHub、Google Labs、Ai2原始论文与美国BLS官方数据；已读取本栏目近期月档去重。4张图片均从对应官方页面实际提取、HTTP 200验证并人工检查内容，1条缺少合适配图已说明。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-05-qwen4-open-release",
+          "title": "Qwen4开源发布：长上下文多模态走向本地，部署成本仍要细算",
+          "category": "AI与开源",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日正式公布并开放权重。",
+          "summary": "Qwen团队与Hugging Face于12月4日发布Qwen4-35B-A3B，原生接收文本、图像和视频，提供百万token上下文，并以Apache 2.0许可开放权重。官方同时公布Transformers、llama.cpp、vLLM、SGLang和MLX等首日支持，可从Hugging Face及ModelScope获取。名称中的35B对应主模型规模，另有逐层N-gram嵌入参数；每token约3.8B激活参数不等于整机只需容纳这些权重。",
+          "analysis": "对本地助手和私有化应用，这是值得实测的新选择，但完整权重、量化方式、上下文缓存及推理框架都影响内存与速度。官方能力宣传不能替代相同硬件和任务条件下的独立测试。",
+          "importance": 4,
+          "importanceReason": "开放模型及多个主流运行框架同步支持，影响本地部署与应用选型。",
+          "tags": [
+            "AI",
+            "Qwen",
+            "Qwen4-35B-A3B",
+            "开源",
+            "本地模型"
+          ],
+          "sources": [
+            {
+              "title": "Hugging Face与Qwen联合发布说明",
+              "url": "https://huggingface.co/blog/qwen4"
+            },
+            {
+              "title": "Qwen官方仓库与12月4日发布记录",
+              "url": "https://github.com/QwenLM/Qwen4"
+            },
+            {
+              "title": "IT之家中文交叉报道（12月4日）",
+              "url": "https://www.ithome.com/1/036/777.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+              "alt": "Qwen4-35B-A3B在Hugging Face发布的官方封面",
+              "sourceUrl": "https://huggingface.co/blog/qwen4"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-05-us-november-employment",
+          "title": "美国11月非农近乎持平，前两个月合计下修7.8万",
+          "category": "财经与市场",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日08:30美国东部时间发布，即北京时间21:30；统计月份为2026年11月。",
+          "summary": "美国劳工统计局12月4日公布，11月经季调非农就业减少6000人，官方表述为“基本不变”，失业率为4.0%、变化不大。9月新增就业由6万人修订至3000人，10月由16.5万人修订至14.4万人，两月合计下修7.8万人。私营非农平均时薪环比增加0.2%、同比增加3.0%；失业率来自家庭调查，与非农就业的机构调查口径不同。",
+          "analysis": "新增就业停滞叠加下修，使招聘强度和企业盈利前景值得继续观察；失业率暂稳又提示不宜只看一个数字。单月数据不能独自确定衰退或降息路径，也不宜与周度初请失业金或ADP样本直接拼接为同一序列。",
+          "importance": 4,
+          "importanceReason": "重要月度官方宏观数据，影响利率预期和企业需求判断。",
+          "tags": [
+            "美国",
+            "非农就业",
+            "失业率",
+            "宏观经济",
+            "市场"
+          ],
+          "sources": [
+            {
+              "title": "美国劳工统计局：2026年11月就业报告（12月4日发布）",
+              "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+            },
+            {
+              "title": "BLS就业报告PDF及统计表",
+              "url": "https://www.bls.gov/news.release/pdf/empsit.pdf"
+            }
+          ],
+          "images": [],
+          "imageNote": "本次官方发布页主要为文字和统计表，未取得与本月结果对应且已验证的HTTPS配图；不以机构标识代替数据图。"
+        },
+        {
+          "id": "daily-brief-2026-12-05-vscode-copilot-november-roundup",
+          "title": "Copilot汇总VS Code 11月更新：浏览器操作与智能体待办更完整",
+          "category": "软件工程",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日发布汇总，覆盖11月的VS Code 1.145—1.148更新；并非全部功能在当天首次上线。",
+          "summary": "GitHub于12月4日汇总VS Code 11月四个版本中的Copilot进展：Browser Use预览可通过扩展操作Chrome或Edge，并使用现有浏览器会话。远程集成浏览器预览覆盖SSH、WSL及Dev Containers场景；实验性Inbox模式把需要输入或检查的智能体会话集中展示。相关能力仍需对应版本、扩展和设置，预览及实验功能不能视为对所有安装默认开放。",
+          "analysis": "浏览器验证和人工检查队列逐渐进入编辑器，会影响Web应用调试以及多任务智能体界面的设计。采用前应测试本地与远程环境的差异，并保留网站授权、登录和人工确认边界。",
+          "importance": 3,
+          "importanceReason": "与开发和调试直接相关，但本条是既有版本的月度汇总，部分能力仍属预览。",
+          "tags": [
+            "GitHub",
+            "Copilot",
+            "VS Code",
+            "Browser Use",
+            "智能体",
+            "Web"
+          ],
+          "sources": [
+            {
+              "title": "GitHub官方：VS Code November 2026 releases",
+              "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/inbox-mode-newsletter-image.png",
+              "alt": "GitHub官方展示的VS Code智能体Inbox模式界面",
+              "sourceUrl": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-05-google-pillowfort-preview",
+          "title": "Google推出Pillowfort游戏原型实验，可用画布反馈并导出项目",
+          "category": "游戏开发",
+          "eventDate": "2026-12-03",
+          "dateNote": "12月3日公布；近7天未收录的重要补充，非今日首发。",
+          "summary": "Google Labs于12月3日公布Pillowfort，可从文字或草图生成可玩的2D、3D游戏原型，并在暂停画面上圈选、画图和标注修改意见。实验支持链接分享和完整项目ZIP导出；直接发布到Playground仍是未来计划。当前限美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的18岁以上个人Google账号，免费预览有用量限制，中国大陆不在公布的开放地区。",
+          "analysis": "画布反馈和可导出的项目让AI辅助玩法验证更容易接入迭代流程，值得游戏策划及原型开发者观察。生成结果仍可能有控制和逻辑问题，能够试玩并不代表达到正式发行所需的完整度。",
+          "importance": 3,
+          "importanceReason": "游戏原型交互方式有实用价值，地区和实验状态限制了即时适用范围。",
+          "tags": [
+            "Google",
+            "Pillowfort",
+            "游戏开发",
+            "Gemini",
+            "原型",
+            "2D",
+            "3D"
+          ],
+          "sources": [
+            {
+              "title": "Google官方：Pillowfort介绍（12月3日）",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+            },
+            {
+              "title": "Pillowfort官方帮助：地区、账号与限制",
+              "url": "https://labs.google.com/pillowfort/help"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.png",
+              "alt": "Google Labs的Pillowfort游戏原型实验官方封面",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-05-ai2-molmo3-spatial",
+          "title": "Ai2开放Molmo3：视觉模型进一步理解空间与三维定位",
+          "category": "研究与开源",
+          "eventDate": "2026-12-03",
+          "dateNote": "12月3日公布；近7天未收录的重要补充，与此前MolmoWeb 2为不同项目。",
+          "summary": "Ai2于12月3日发布Molmo3的4B、8B模型及配套代码和数据，重点包括深度、表面方向、多视角对应关系，以及点、分割掩码和三维框等空间输出。技术报告展示多项空间任务的作者评测，但不能据此推断所有视频理解任务都全面改善。模型卡标注权重为Apache 2.0，同时提醒部分第三方训练数据附有学术或非商业使用条件，不能把所有配套资产统一理解为无条件商用。",
+          "analysis": "空间定位能力为机器人、AR和三维内容理解提供了可复现实验基础，对游戏资产标注等用途也值得做小规模验证。任务效果和许可均应按具体模型、数据与应用复核，作者自测不能替代独立评估。",
+          "importance": 3,
+          "importanceReason": "开放空间视觉研究资源有复用价值，但仍需独立验证且存在数据许可边界。",
+          "tags": [
+            "Ai2",
+            "Molmo3",
+            "视觉语言模型",
+            "空间智能",
+            "三维",
+            "开源",
+            "研究"
+          ],
+          "sources": [
+            {
+              "title": "Ai2官方：Molmo3（12月3日）",
+              "url": "https://allenai.org/blog/molmo3"
+            },
+            {
+              "title": "Molmo3-4B官方模型卡及许可说明",
+              "url": "https://huggingface.co/allenai/Molmo3-4B"
+            },
+            {
+              "title": "Molmo3原始技术报告",
+              "url": "https://allenai.org/papers/molmo3"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+              "alt": "Ai2 Molmo3官方空间视觉模型示意封面",
+              "sourceUrl": "https://allenai.org/blog/molmo3"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-04",
       "collectionId": "daily-brief",
