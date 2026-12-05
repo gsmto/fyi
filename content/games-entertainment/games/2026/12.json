@@ -2,8 +2,303 @@
   "schemaVersion": 1,
   "collectionId": "games",
   "month": "2026-12",
-  "updatedAt": "2026-12-04T01:19:24.124282Z",
+  "updatedAt": "2026-12-05T01:14:42.731831Z",
   "briefs": [
+    {
+      "id": "games-2026-12-05",
+      "collectionId": "games",
+      "date": "2026-12-05",
+      "title": "游戏｜2026-12-05",
+      "summary": "共6条。优先关注《Dispatch》第二季官宣与《漫威金刚狼》已上线的实质更新；《幻兽帕鲁》1.1和《Fate/EXTRA Record》试玩有明确日期。国内补充《定海》正式上市，国外另有《异形三部曲》现代重制公布；均区分真实事件日期与报道日期。",
+      "analysis": "下一步看《Dispatch》实机和平台、12月15日帕鲁补丁日志以及12月18日Fate试玩。已上线更新可以检验玩法变化，早期官宣和年份窗口则仍有较大不确定性，不应混成近期可玩的清单。",
+      "rawText": "# 游戏｜2026-12-05\n\n## 今日重点\n\n共6条。优先关注《Dispatch》第二季官宣与《漫威金刚狼》已上线的实质更新；《幻兽帕鲁》1.1和《Fate/EXTRA Record》试玩有明确日期。国内补充《定海》正式上市，国外另有《异形三部曲》现代重制公布；均区分真实事件日期与报道日期。\n\n优先检索最近24小时；同时补充最近7天内尚未收录的重要状态变化，并注明日期。国内外按主要团队或发行主体所在地分类；台湾Justdan归入国内并注明所在地。重要性4=受关注续作官宣或内容广泛的实质更新，3=明确档期、试玩、正式上市与重要重制。此前《钢铁侠》等已归档内容不重复。\n\n## 国内\n\n### 《定海》正式登陆PC：从发售计划变为已上市，试玩存档有继承条件\n\n**事件／公告：2026-12-03。**发行方中文公告为12月3日正式上市；Steam本次英文页列12月2日，日期标示存在差异。近7天补充，非今日首发；11月26日已报道的是发售计划。\n\n**重要性：3/5。**华语团队首款自研作品由计划转为正式上市，有可验证试玩与存档信息。\n\n![定海Dinghai The Ocean Pillar的Steam官方商店封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/9ec416f832510cdffe614cc3ea9dd4c059b859f7/capsule_616x353.jpg?t=1796286124)\n\n[图片出处](https://store.steampowered.com/app/4542740/)\n\n台湾Justdan杰仕登首款自研动作RPG Roguelike《定海》已在Steam正式销售，以《山海经》和大禹治水为背景，核心为双武器切换、随机流派与局外养成。发行方12月3日上市公告说明，试玩版v0.45.51.109及之后版本的通关存档可继承至正式版。商店仍提供试玩，支持简繁中文和单人游玩；本次核实的是正式上市状态，不把前期预告重新当新作公布。\n\n**为什么值得关注：**对关注华语动作独立作品的玩家，已有试玩可用于判断战斗手感，玩过早期版本者应先核存档条件。上市初期的少量用户评论不构成稳定评测共识，本期不据此给出质量定论。\n\n**平台：**PC、Steam。 **关键日期：**2026-12-03：发行方中文上市公告；Steam英文页列2026-12-02；未以单一日期推定各地区精确解锁时刻。\n\n[杰仕登发行新闻稿／台北国际电玩展（12月3日）](https://tgs.tca.org.tw/news.php?a=2&b=2c_c&n=ca7be8306ecc3f5fa30ff2c41e64fa7b)｜[Steam官方商店：发售状态、试玩与语言](https://store.steampowered.com/app/4542740/)\n\n## 国外\n\n### 《Dispatch》第二季正式官宣，前作选择将影响续作\n\n**事件／公告：2026-12-03。**洛杉矶12月3日周年活动公布，12月4日全球媒体跟进；开发早期，无发售窗口。\n\n**重要性：4/5。**受关注叙事作品的实质续作官宣，但尚无实机或档期。\n\n![AdHoc公布的Dispatch第二季剧本封面，非实机画面](https://adhoc-studios-website-assets.lon1.digitaloceanspaces.com/1414dcdee6d6610d484459314e7d71d9.png)\n\n[图片出处](https://adhocstudio.com/news/dispatch-season-2-confirmed)\n\n美国AdHoc Studio确认自行开发、发行《Dispatch》第二季，前作玩家选择会影响后续故事，Aaron Paul将继续饰演Robert Robertson III。官方FAQ明确，游戏尚处开发早期，发售日期、窗口、首发平台及是否仍分集推出均未公布。现有短片展示的是剧本封面，不是实机演示；不能从第一季平台推定第二季平台。\n\n**为什么值得关注：**叙事冒险的一次重要续作确认，也让前作选择如何跨季承接成为后续看点。目前可确认的是项目成立与故事延续，具体玩法规模和交付时间仍需等待正式展示。\n\n**平台：**未公布。 **关键日期：**2026-12-03：洛杉矶活动公布；北京时间12月4日媒体报道；发售日期／窗口未公布。\n\n[AdHoc官方公告及FAQ](https://adhocstudio.com/news/dispatch-season-2-confirmed)｜[Gematsu：12月4日官宣交叉报道](https://www.gematsu.com/2026/12/dispatch-season-2-announced)\n\n### 《漫威金刚狼》12月更新上线：永久死亡、无尽挑战与战斗调整\n\n**事件／公告：2026-12-04。**12月4日官方公布并称更新已推出。\n\n**重要性：4/5。**已上线的大型单机后续内容，包含新挑战、战斗机制和体验设置。\n\n![漫威金刚狼12月更新的PlayStation官方宣传画面](https://blog.playstation.com/tachyon/2026/12/587949dba444d75dd5ce9d42a2b69988c1359edf.png)\n\n[图片出处](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)\n\n美国Insomniac在PlayStation官方博客确认，《漫威金刚狼》PS5版12月更新已上线，新增四项Nightmare Trials，包括无尽波次、Boss连战等挑战。“The Death of Wolverine”永久死亡挑战中，失败会重置故事进度；战斗还加入新招式和适应能力，闪避不再打断连段。更新同时提供战斗镜头、环境引导标记等设置，并加入可通过挑战解锁的服装，内容不止外观追加。\n\n**为什么值得关注：**对已通关玩家，这是能改变重玩方式的实质更新；永久死亡机制尤其需要先了解重置规则。公告确认的平台为PS5，没有在本次更新中宣布PC移植。\n\n**平台：**PS5。 **关键日期：**2026-12-04：12月实质更新推出。\n\n[Insomniac／PlayStation官方：12月更新内容](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)\n\n### 《幻兽帕鲁》1.1“Side by Side”定于12月15日推出\n\n**事件／公告：2026-12-03。**北美12月3日发布预告，北京时间12月4日有报道；这是未来更新档期，尚未上线。\n\n**重要性：3/5。**重要玩法更新且日期明确，完整内容及渠道时刻仍待后续确认。\n\n![幻兽帕鲁Side by Side官方更新封面，标明2026年12月15日](https://clan.akamai.steamstatic.com/images/40671762/e399a0588db21c9a3747f74084838845cda572c6.png)\n\n[图片出处](https://store.steampowered.com/news/app/1623730/view/677391039676285467)\n\n日本Pocketpair宣布《幻兽帕鲁》1.1更新“Side by Side”将于12月15日推出，官方预告确认可以招募高塔首领作为盟友。本作现有平台包括PC（Steam、Microsoft Store）、PS5、Xbox Series X|S和Xbox One；公告没有在本条提供各渠道精确解锁时刻。该消息是1.1的实质更新预告，不应写成当天已更新，也不等于重新宣布正式版发售。\n\n**为什么值得关注：**招募首领会扩展同伴组合与战斗玩法，值得回归玩家等待完整更新日志。不同主机和商店应以各自补丁实际可用状态为准。\n\n**平台：**PC、Steam、Microsoft Store、PS5、Xbox Series X|S、Xbox One。 **关键日期：**2026-12-15：1.1 Side by Side计划推出。\n\n[Pocketpair官方Steam公告](https://store.steampowered.com/news/app/1623730/view/677391039676285467)｜[Gematsu：更新日期、玩法和现有平台](https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15)\n\n### 《异形三部曲：终极版》公布，2027年以KEX引擎重制回归\n\n**事件／公告：2026-12-03。**厂商新闻稿12月3日，12月4日媒体跟进；近7天未收录补充，无具体发售日。\n\n**重要性：3/5。**经典单机现代多平台回归，内容与改造范围已明确，日期仍为年份窗口。\n\n![Alien Trilogy Definitive Edition的Steam官方商店封面](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/0a0adb2a0648f7b77742806db4ddd4f8fb1c9879/capsule_616x353.jpg?t=1796328943)\n\n[图片出处](https://store.steampowered.com/app/5023310/Alien_Trilogy_Definitive_Edition/)\n\n美国Nightdive与Atari联合20th Century Games公布《Alien Trilogy: Definitive Edition》，计划2027年登陆PC（Steam）、PS4／PS5、Xbox One／Series X|S、Switch和Switch 2。该作以KEX引擎重制1996年射击游戏，保留30个关卡，支持新旧画面切换，并加入任务进度跟踪、自由存读档及增强难度。当前是产品公布和年份窗口，没有具体日期或地区错峰安排，不能与系列其他“异形”新作混为一谈。\n\n**为什么值得关注：**它让长期缺少现代获取渠道的经典FPS重新进入多平台，也适合观察旧作保存与操作体验改造。画质、帧率和各主机版本差异仍需实际版本与测试，不能按引擎宣传预先作结论。\n\n**平台：**PC、Steam、PS4、PS5、Xbox One、Xbox Series X|S、Switch、Switch 2。 **关键日期：**2026-12-03：厂商公布；2027年：计划发售，具体日未定。\n\n[Nightdive／Atari官方新闻稿，经Games Press发布](https://www.gamespress.com/en-US/Spine-chiling-Dread-Returns-Alien-Trilogy-Definitive-Edition-Revives-T)｜[Steam官方商店：2027窗口与产品内容](https://store.steampowered.com/app/5023310/Alien_Trilogy_Definitive_Edition/)\n\n### 《Fate/EXTRA Record》试玩12月18日上线，进度可接正式版\n\n**事件／公告：2026-12-04。**12月4日Aniplex官方公告；试玩尚未推出。\n\n**重要性：3/5。**有明确日期和可继承的实质试玩内容，直接影响玩家体验安排。\n\n![Fate EXTRA Record试玩日期预告中的角色画面](https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Demo_12-03-26.jpg)\n\n[图片出处](https://www.gematsu.com/2026/12/fate-extra-record-demo-launches-december-18-digital-pre-orders-open-december-4)\n\n日本Aniplex宣布《Fate/EXTRA Record》试玩版将于12月18日推出，可从开场玩至第一回战结束，存档可以继承到后续正式版。由Meteorise与TYPE-MOON开发的正式版仍定于2027年1月28日，已确认PC（Steam）、PS4／PS5、Switch和Switch 2；Steam页列有简繁中文。试玩不是抢先体验或完整游戏，各地区商店上架时刻及具体存档规则仍应以对应版本说明为准。\n\n**为什么值得关注：**可继承进度的长段试玩降低尝试重制战斗系统和故事节奏的成本。计划先玩试玩再购买者，应确认试玩与正式版使用兼容的平台、账号及版本。\n\n**平台：**PC、Steam、PS4、PS5、Switch、Switch 2。 **关键日期：**2026-12-18：计划推出试玩；2027-01-28：正式版计划发售。\n\n[Aniplex官方：12月18日试玩与继承说明](https://www.aniplex.co.jp/lineup/fate-ex-record/news/detail/?id=71843)｜[Steam官方商店：1月28日、开发商与语言](https://store.steampowered.com/app/2155070/FateEXTRA_Record/)｜[Gematsu：正式版平台交叉核对](https://www.gematsu.com/2026/12/fate-extra-record-demo-launches-december-18-digital-pre-orders-open-december-4)\n\n## 后续关注\n\n下一步看《Dispatch》实机和平台、12月15日帕鲁补丁日志以及12月18日Fate试玩。已上线更新可以检验玩法变化，早期官宣和年份窗口则仍有较大不确定性，不应混成近期可玩的清单。\n",
+      "completeness": "full",
+      "sourceConversation": "游戏",
+      "provenance": "真实生成时间：2026-12-05T01:14:42.731831Z；报告日期采用Asia/Shanghai。检索最近24小时并补充最近7天未收录事件；国内与国外均检索，范围含PC／主机单机、独立游戏、更新和试玩。已读取12月及11月近期报告去重；核对AdHoc官方FAQ、Insomniac／PlayStation公告、Pocketpair Steam公告、Justdan发行新闻稿、Aniplex公告、Nightdive／Atari新闻稿及Steam商店，参考中英文游戏媒体。6张配图均实际发现并经公开HTTP 200、图片解码与目视对应验证；使用厂商原图或对应报道预告图片，不含临时签名URL。",
+      "score": 4,
+      "items": [
+        {
+          "id": "games-2026-12-05-dispatch-season-two",
+          "title": "《Dispatch》第二季正式官宣，前作选择将影响续作",
+          "category": "国外",
+          "eventDate": "2026-12-03",
+          "dateNote": "洛杉矶12月3日周年活动公布，12月4日全球媒体跟进；开发早期，无发售窗口。",
+          "summary": "美国AdHoc Studio确认自行开发、发行《Dispatch》第二季，前作玩家选择会影响后续故事，Aaron Paul将继续饰演Robert Robertson III。官方FAQ明确，游戏尚处开发早期，发售日期、窗口、首发平台及是否仍分集推出均未公布。现有短片展示的是剧本封面，不是实机演示；不能从第一季平台推定第二季平台。",
+          "analysis": "叙事冒险的一次重要续作确认，也让前作选择如何跨季承接成为后续看点。目前可确认的是项目成立与故事延续，具体玩法规模和交付时间仍需等待正式展示。",
+          "platforms": [
+            "未公布"
+          ],
+          "keyDates": [
+            "2026-12-03：洛杉矶活动公布；北京时间12月4日媒体报道",
+            "发售日期／窗口未公布"
+          ],
+          "importance": 4,
+          "importanceReason": "受关注叙事作品的实质续作官宣，但尚无实机或档期。",
+          "tags": [
+            "Dispatch Season 2",
+            "AdHoc Studio",
+            "叙事冒险",
+            "平台待公布"
+          ],
+          "sources": [
+            {
+              "title": "AdHoc官方公告及FAQ",
+              "url": "https://adhocstudio.com/news/dispatch-season-2-confirmed"
+            },
+            {
+              "title": "Gematsu：12月4日官宣交叉报道",
+              "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://adhoc-studios-website-assets.lon1.digitaloceanspaces.com/1414dcdee6d6610d484459314e7d71d9.png",
+              "alt": "AdHoc公布的Dispatch第二季剧本封面，非实机画面",
+              "sourceUrl": "https://adhocstudio.com/news/dispatch-season-2-confirmed"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-05-wolverine-december-update",
+          "title": "《漫威金刚狼》12月更新上线：永久死亡、无尽挑战与战斗调整",
+          "category": "国外",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日官方公布并称更新已推出。",
+          "summary": "美国Insomniac在PlayStation官方博客确认，《漫威金刚狼》PS5版12月更新已上线，新增四项Nightmare Trials，包括无尽波次、Boss连战等挑战。“The Death of Wolverine”永久死亡挑战中，失败会重置故事进度；战斗还加入新招式和适应能力，闪避不再打断连段。更新同时提供战斗镜头、环境引导标记等设置，并加入可通过挑战解锁的服装，内容不止外观追加。",
+          "analysis": "对已通关玩家，这是能改变重玩方式的实质更新；永久死亡机制尤其需要先了解重置规则。公告确认的平台为PS5，没有在本次更新中宣布PC移植。",
+          "platforms": [
+            "PS5"
+          ],
+          "keyDates": [
+            "2026-12-04：12月实质更新推出"
+          ],
+          "importance": 4,
+          "importanceReason": "已上线的大型单机后续内容，包含新挑战、战斗机制和体验设置。",
+          "tags": [
+            "漫威金刚狼",
+            "Marvel’s Wolverine",
+            "PS5",
+            "动作冒险",
+            "更新",
+            "永久死亡"
+          ],
+          "sources": [
+            {
+              "title": "Insomniac／PlayStation官方：12月更新内容",
+              "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://blog.playstation.com/tachyon/2026/12/587949dba444d75dd5ce9d42a2b69988c1359edf.png",
+              "alt": "漫威金刚狼12月更新的PlayStation官方宣传画面",
+              "sourceUrl": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-05-palworld-side-by-side",
+          "title": "《幻兽帕鲁》1.1“Side by Side”定于12月15日推出",
+          "category": "国外",
+          "eventDate": "2026-12-03",
+          "dateNote": "北美12月3日发布预告，北京时间12月4日有报道；这是未来更新档期，尚未上线。",
+          "summary": "日本Pocketpair宣布《幻兽帕鲁》1.1更新“Side by Side”将于12月15日推出，官方预告确认可以招募高塔首领作为盟友。本作现有平台包括PC（Steam、Microsoft Store）、PS5、Xbox Series X|S和Xbox One；公告没有在本条提供各渠道精确解锁时刻。该消息是1.1的实质更新预告，不应写成当天已更新，也不等于重新宣布正式版发售。",
+          "analysis": "招募首领会扩展同伴组合与战斗玩法，值得回归玩家等待完整更新日志。不同主机和商店应以各自补丁实际可用状态为准。",
+          "platforms": [
+            "PC",
+            "Steam",
+            "Microsoft Store",
+            "PS5",
+            "Xbox Series X|S",
+            "Xbox One"
+          ],
+          "keyDates": [
+            "2026-12-15：1.1 Side by Side计划推出"
+          ],
+          "importance": 3,
+          "importanceReason": "重要玩法更新且日期明确，完整内容及渠道时刻仍待后续确认。",
+          "tags": [
+            "幻兽帕鲁",
+            "Palworld",
+            "PC",
+            "PS5",
+            "Xbox",
+            "开放世界",
+            "生存",
+            "更新"
+          ],
+          "sources": [
+            {
+              "title": "Pocketpair官方Steam公告",
+              "url": "https://store.steampowered.com/news/app/1623730/view/677391039676285467"
+            },
+            {
+              "title": "Gematsu：更新日期、玩法和现有平台",
+              "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://clan.akamai.steamstatic.com/images/40671762/e399a0588db21c9a3747f74084838845cda572c6.png",
+              "alt": "幻兽帕鲁Side by Side官方更新封面，标明2026年12月15日",
+              "sourceUrl": "https://store.steampowered.com/news/app/1623730/view/677391039676285467"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-05-dinghai-full-launch",
+          "title": "《定海》正式登陆PC：从发售计划变为已上市，试玩存档有继承条件",
+          "category": "国内",
+          "eventDate": "2026-12-03",
+          "dateNote": "发行方中文公告为12月3日正式上市；Steam本次英文页列12月2日，日期标示存在差异。近7天补充，非今日首发；11月26日已报道的是发售计划。",
+          "summary": "台湾Justdan杰仕登首款自研动作RPG Roguelike《定海》已在Steam正式销售，以《山海经》和大禹治水为背景，核心为双武器切换、随机流派与局外养成。发行方12月3日上市公告说明，试玩版v0.45.51.109及之后版本的通关存档可继承至正式版。商店仍提供试玩，支持简繁中文和单人游玩；本次核实的是正式上市状态，不把前期预告重新当新作公布。",
+          "analysis": "对关注华语动作独立作品的玩家，已有试玩可用于判断战斗手感，玩过早期版本者应先核存档条件。上市初期的少量用户评论不构成稳定评测共识，本期不据此给出质量定论。",
+          "platforms": [
+            "PC",
+            "Steam"
+          ],
+          "keyDates": [
+            "2026-12-03：发行方中文上市公告",
+            "Steam英文页列2026-12-02；未以单一日期推定各地区精确解锁时刻"
+          ],
+          "importance": 3,
+          "importanceReason": "华语团队首款自研作品由计划转为正式上市，有可验证试玩与存档信息。",
+          "tags": [
+            "定海",
+            "Dinghai: The Ocean Pillar",
+            "Justdan",
+            "PC",
+            "Steam",
+            "动作RPG",
+            "Roguelike"
+          ],
+          "sources": [
+            {
+              "title": "杰仕登发行新闻稿／台北国际电玩展（12月3日）",
+              "url": "https://tgs.tca.org.tw/news.php?a=2&b=2c_c&n=ca7be8306ecc3f5fa30ff2c41e64fa7b"
+            },
+            {
+              "title": "Steam官方商店：发售状态、试玩与语言",
+              "url": "https://store.steampowered.com/app/4542740/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4542740/9ec416f832510cdffe614cc3ea9dd4c059b859f7/capsule_616x353.jpg?t=1796286124",
+              "alt": "定海Dinghai The Ocean Pillar的Steam官方商店封面",
+              "sourceUrl": "https://store.steampowered.com/app/4542740/"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-05-alien-trilogy-definitive",
+          "title": "《异形三部曲：终极版》公布，2027年以KEX引擎重制回归",
+          "category": "国外",
+          "eventDate": "2026-12-03",
+          "dateNote": "厂商新闻稿12月3日，12月4日媒体跟进；近7天未收录补充，无具体发售日。",
+          "summary": "美国Nightdive与Atari联合20th Century Games公布《Alien Trilogy: Definitive Edition》，计划2027年登陆PC（Steam）、PS4／PS5、Xbox One／Series X|S、Switch和Switch 2。该作以KEX引擎重制1996年射击游戏，保留30个关卡，支持新旧画面切换，并加入任务进度跟踪、自由存读档及增强难度。当前是产品公布和年份窗口，没有具体日期或地区错峰安排，不能与系列其他“异形”新作混为一谈。",
+          "analysis": "它让长期缺少现代获取渠道的经典FPS重新进入多平台，也适合观察旧作保存与操作体验改造。画质、帧率和各主机版本差异仍需实际版本与测试，不能按引擎宣传预先作结论。",
+          "platforms": [
+            "PC",
+            "Steam",
+            "PS4",
+            "PS5",
+            "Xbox One",
+            "Xbox Series X|S",
+            "Switch",
+            "Switch 2"
+          ],
+          "keyDates": [
+            "2026-12-03：厂商公布",
+            "2027年：计划发售，具体日未定"
+          ],
+          "importance": 3,
+          "importanceReason": "经典单机现代多平台回归，内容与改造范围已明确，日期仍为年份窗口。",
+          "tags": [
+            "Alien Trilogy: Definitive Edition",
+            "异形三部曲",
+            "PC",
+            "PS5",
+            "Xbox",
+            "Switch",
+            "Switch 2",
+            "FPS",
+            "重制"
+          ],
+          "sources": [
+            {
+              "title": "Nightdive／Atari官方新闻稿，经Games Press发布",
+              "url": "https://www.gamespress.com/en-US/Spine-chiling-Dread-Returns-Alien-Trilogy-Definitive-Edition-Revives-T"
+            },
+            {
+              "title": "Steam官方商店：2027窗口与产品内容",
+              "url": "https://store.steampowered.com/app/5023310/Alien_Trilogy_Definitive_Edition/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023310/0a0adb2a0648f7b77742806db4ddd4f8fb1c9879/capsule_616x353.jpg?t=1796328943",
+              "alt": "Alien Trilogy Definitive Edition的Steam官方商店封面",
+              "sourceUrl": "https://store.steampowered.com/app/5023310/Alien_Trilogy_Definitive_Edition/"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-05-fate-extra-demo-date",
+          "title": "《Fate/EXTRA Record》试玩12月18日上线，进度可接正式版",
+          "category": "国外",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日Aniplex官方公告；试玩尚未推出。",
+          "summary": "日本Aniplex宣布《Fate/EXTRA Record》试玩版将于12月18日推出，可从开场玩至第一回战结束，存档可以继承到后续正式版。由Meteorise与TYPE-MOON开发的正式版仍定于2027年1月28日，已确认PC（Steam）、PS4／PS5、Switch和Switch 2；Steam页列有简繁中文。试玩不是抢先体验或完整游戏，各地区商店上架时刻及具体存档规则仍应以对应版本说明为准。",
+          "analysis": "可继承进度的长段试玩降低尝试重制战斗系统和故事节奏的成本。计划先玩试玩再购买者，应确认试玩与正式版使用兼容的平台、账号及版本。",
+          "platforms": [
+            "PC",
+            "Steam",
+            "PS4",
+            "PS5",
+            "Switch",
+            "Switch 2"
+          ],
+          "keyDates": [
+            "2026-12-18：计划推出试玩",
+            "2027-01-28：正式版计划发售"
+          ],
+          "importance": 3,
+          "importanceReason": "有明确日期和可继承的实质试玩内容，直接影响玩家体验安排。",
+          "tags": [
+            "Fate/EXTRA Record",
+            "PC",
+            "PS5",
+            "PS4",
+            "Switch",
+            "Switch 2",
+            "JRPG",
+            "试玩"
+          ],
+          "sources": [
+            {
+              "title": "Aniplex官方：12月18日试玩与继承说明",
+              "url": "https://www.aniplex.co.jp/lineup/fate-ex-record/news/detail/?id=71843"
+            },
+            {
+              "title": "Steam官方商店：1月28日、开发商与语言",
+              "url": "https://store.steampowered.com/app/2155070/FateEXTRA_Record/"
+            },
+            {
+              "title": "Gematsu：正式版平台交叉核对",
+              "url": "https://www.gematsu.com/2026/12/fate-extra-record-demo-launches-december-18-digital-pre-orders-open-december-4"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Demo_12-03-26.jpg",
+              "alt": "Fate EXTRA Record试玩日期预告中的角色画面",
+              "sourceUrl": "https://www.gematsu.com/2026/12/fate-extra-record-demo-launches-december-18-digital-pre-orders-open-december-4"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "games-2026-12-04",
       "collectionId": "games",
