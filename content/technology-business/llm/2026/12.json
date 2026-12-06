@@ -2,8 +2,136 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-12",
-  "updatedAt": "2026-12-05T01:24:10.896339Z",
+  "updatedAt": "2026-12-06T01:25:43.474883Z",
   "briefs": [
+    {
+      "id": "llm-2026-12-06",
+      "collectionId": "llm",
+      "date": "2026-12-06",
+      "title": "大模型｜2026-12-06",
+      "summary": "本期3条：12月5日OpenAI／Anthropic联合声明和MiniMax金融智能体评测为主要新增；补充本栏目近7天未收录的M4技术与可用状态。不重复Gemini搜索、MedGemma或Anthropic损失曲线旧闻。",
+      "analysis": "本期同时出现安全迁移期限与更接近工作交付的评测方向。选择模型仍需分清已可调用、权重待开放、厂商自测与独立验证，不能仅靠榜单或活跃参数估算生产成本。",
+      "rawText": "# 大模型｜2026-12-06\n\n## 今日重点\n\n本期3条：12月5日OpenAI／Anthropic联合声明和MiniMax金融智能体评测为主要新增；补充本栏目近7天未收录的M4技术与可用状态。不重复Gemini搜索、MedGemma或Anthropic损失曲线旧闻。\n\n优先检索最近24小时，补充近7天尚未收录事件；已检索OpenAI、Anthropic、Google／DeepMind／Gemini、xAI、Meta等重点公司，不强行分配公司名额。重要性5=跨行业重大安全变化；4=重要模型与可用渠道；3=有启发但受限的新评测。\n\n## 1. OpenAI与Anthropic确认密码学发现，自身迁移目标提前至2027年上半年\n\n**事件／发布日期：2026-12-05｜重要性：5/5。** \n\n两家公司12月5日联合声明：在测试未发布模型时分别发现部分互联网密码体系底层数学的既有弱点，已向美国政府报告。声明强调，这不影响NIST后量子标准，也不是对公众的即时威胁；相关发现与Anthropic近期格密码论文无关。两家将自身系统的后量子迁移从原定数年提前到2027年上半年，关键系统更早，并收紧研究访问和模型防护。\n\n**为什么值得关注／对使用者和开发者的影响：**这是12月2日多公司迁移倡议之后的新确认与明确期限，不是又一次泛泛呼吁。企业可据此检查长期敏感数据、证书与供应商迁移计划；具体攻击方法未公布，不能推导为常用加密已普遍失效。\n\n重要性依据：两家前沿实验室给出明确迁移时限，可能推动云服务、软件供应链和金融机构重新安排安全预算。\n\n![OpenAI与Anthropic密码学联合声明官方配图](https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill)\n\n[图片出处](https://openai.com/index/joint-statement-recent-advances-cryptography/)\n\n来源：[OpenAI：12月5日联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)；[Anthropic同文声明](https://www.anthropic.com/news/joint-statement-cryptography)。\n\n## 2. MiniMax M4已开放API与技术报告，权重仍待安全评估后发布\n\n**事件／发布日期：2026-12-03｜重要性：4/5。** 补充近7天未收录事件：12月3日推出，官方博客在投资者关系列表标为12月4日；本次核查至12月6日晨。\n\nMiniMax公布M4原生多模态MoE：总参数2.74万亿、每token激活660亿，支持百万token上下文，技术报告已放入官方GitHub仓库。官方博客列出API、M Plan及MiniMax Code渠道；美元API牌价为每百万token输入0.80、输出3.10、缓存输入0.05美元。仓库仍写明权重将随后发布，博客称待内部及第三方安全评估完成，目标为数周内，不能把它当成现在就能下载的开放权重模型。\n\n**为什么值得关注／对使用者和开发者的影响：**研究重点是稀疏注意力与把大部分KV缓存卸载至SSD的系统设计，适合关注长任务及异构硬件效率的开发者。能力和跨芯片吞吐均为厂商报告，硬件、任务与输出长度不同不能直接比较成本；激活参数少也不代表完整权重内存需求低。\n\n重要性依据：新旗舰、系统论文与可用API同时出现，对智能体选型有实际价值，但权重许可和部署仍须等待。\n\n![MiniMax M4官方模型费用比较图，按厂商自选基准与口径绘制](https://file.cdn.minimax.io/public/m4-price-usd-1796313607523.jpg?x-oss-process=image/format,webp)\n\n[图片出处](https://www.minimax.io/blog/m4)\n\n来源：[MiniMax：M4技术、价格与权重开放计划](https://www.minimax.io/blog/m4)；[MiniMax官方GitHub：README及技术报告](https://github.com/MiniMax-AI/MiniMax-M4)；[MiniMax中文投资者关系发布索引](https://ir.minimax.cn/news-events/new-releases)。\n\n## 3. MiniMax发布FLE金融智能体评测：把多文件交付与硬性错误纳入考核\n\n**事件／发布日期：2026-12-05｜重要性：3/5。** 12月5日发布；公开方法、任务简介和榜单，完整可执行评测包仍受控。\n\nMiniMax Financial Research团队公布Finance Last Exam v1.0，围绕5类机构金融业务设计28个长周期工作流，设置1335个二元检查项及89个硬性门槛，并评测8个前沿模型。任务关注资料版本冲突、会计口径、跨表公式和报告一致性；厂商报告显示，加入硬性门槛后，得分显著低于传统部分计分。项目公开方法和脱敏任务概况，原始可执行包并未全面开放，不能视为人人可复现的开放基准。\n\n**为什么值得关注／对使用者和开发者的影响：**对金融或办公智能体开发者，启发是验证完整交付物的来源、公式与跨文档一致性，不能只评最终答案或表面格式。它仍是厂商组织的有限任务评测，使用外部模型裁判不等于独立机构评测；成绩也不能直接证明真实投资可靠性。\n\n重要性依据：提供与真实工作流相关的评测方法，但受控数据和厂商组织限制了外部验证。\n\n![MiniMax Finance Last Exam官方评测框架图](https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796443505053.png?x-oss-process=image/format,webp)\n\n[图片出处](https://www.minimax.io/blog/finance-last-exam)\n\n来源：[MiniMax：12月5日FLE方法说明](https://www.minimax.io/blog/finance-last-exam)；[FLE官方项目：任务、评测方法及开放边界](https://financelastexam.ai/)。\n\n本期同时出现安全迁移期限与更接近工作交付的评测方向。选择模型仍需分清已可调用、权重待开放、厂商自测与独立验证，不能仅靠榜单或活跃参数估算生产成本。\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "真实生成时间：2026-12-06T01:25:43.474883Z；报告日期Asia/Shanghai。优先检索最近24小时，补充近7天未收录事件；读取本栏目12月及11月底近期归档去重，综合中英文消息线索。关键结论核对OpenAI官方联合声明、MiniMax官方研究与价格说明、官方GitHub技术报告及FLE项目方法；未把预告、内部检查点或计划开源当成可用发行版。3张图均实际提取并再次验证公开HTTPS响应、图片类型和内容对应。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-12-06-joint-cryptography",
+          "title": "OpenAI与Anthropic确认密码学发现，自身迁移目标提前至2027年上半年",
+          "category": "OpenAI",
+          "eventDate": "2026-12-05",
+          "summary": "两家公司12月5日联合声明：在测试未发布模型时分别发现部分互联网密码体系底层数学的既有弱点，已向美国政府报告。声明强调，这不影响NIST后量子标准，也不是对公众的即时威胁；相关发现与Anthropic近期格密码论文无关。两家将自身系统的后量子迁移从原定数年提前到2027年上半年，关键系统更早，并收紧研究访问和模型防护。",
+          "analysis": "这是12月2日多公司迁移倡议之后的新确认与明确期限，不是又一次泛泛呼吁。企业可据此检查长期敏感数据、证书与供应商迁移计划；具体攻击方法未公布，不能推导为常用加密已普遍失效。",
+          "importance": 5,
+          "importanceReason": "两家前沿实验室给出明确迁移时限，可能推动云服务、软件供应链和金融机构重新安排安全预算。",
+          "tags": [
+            "OpenAI",
+            "Anthropic",
+            "密码学",
+            "后量子密码",
+            "安全"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI：12月5日联合声明",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "title": "Anthropic同文声明",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+              "alt": "OpenAI与Anthropic密码学联合声明官方配图",
+              "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            }
+          ],
+          "score": 5
+        },
+        {
+          "id": "llm-2026-12-06-minimax-m4",
+          "title": "MiniMax M4已开放API与技术报告，权重仍待安全评估后发布",
+          "category": "MiniMax",
+          "eventDate": "2026-12-03",
+          "dateNote": "补充近7天未收录事件：12月3日推出，官方博客在投资者关系列表标为12月4日；本次核查至12月6日晨。",
+          "summary": "MiniMax公布M4原生多模态MoE：总参数2.74万亿、每token激活660亿，支持百万token上下文，技术报告已放入官方GitHub仓库。官方博客列出API、M Plan及MiniMax Code渠道；美元API牌价为每百万token输入0.80、输出3.10、缓存输入0.05美元。仓库仍写明权重将随后发布，博客称待内部及第三方安全评估完成，目标为数周内，不能把它当成现在就能下载的开放权重模型。",
+          "analysis": "研究重点是稀疏注意力与把大部分KV缓存卸载至SSD的系统设计，适合关注长任务及异构硬件效率的开发者。能力和跨芯片吞吐均为厂商报告，硬件、任务与输出长度不同不能直接比较成本；激活参数少也不代表完整权重内存需求低。",
+          "importance": 4,
+          "importanceReason": "新旗舰、系统论文与可用API同时出现，对智能体选型有实际价值，但权重许可和部署仍须等待。",
+          "tags": [
+            "MiniMax",
+            "MiniMax-M4",
+            "MoE",
+            "长上下文",
+            "开源状态",
+            "API"
+          ],
+          "sources": [
+            {
+              "title": "MiniMax：M4技术、价格与权重开放计划",
+              "url": "https://www.minimax.io/blog/m4"
+            },
+            {
+              "title": "MiniMax官方GitHub：README及技术报告",
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+            },
+            {
+              "title": "MiniMax中文投资者关系发布索引",
+              "url": "https://ir.minimax.cn/news-events/new-releases"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://file.cdn.minimax.io/public/m4-price-usd-1796313607523.jpg?x-oss-process=image/format,webp",
+              "alt": "MiniMax M4官方模型费用比较图，按厂商自选基准与口径绘制",
+              "sourceUrl": "https://www.minimax.io/blog/m4"
+            }
+          ],
+          "score": 4
+        },
+        {
+          "id": "llm-2026-12-06-finance-last-exam",
+          "title": "MiniMax发布FLE金融智能体评测：把多文件交付与硬性错误纳入考核",
+          "category": "MiniMax",
+          "eventDate": "2026-12-05",
+          "dateNote": "12月5日发布；公开方法、任务简介和榜单，完整可执行评测包仍受控。",
+          "summary": "MiniMax Financial Research团队公布Finance Last Exam v1.0，围绕5类机构金融业务设计28个长周期工作流，设置1335个二元检查项及89个硬性门槛，并评测8个前沿模型。任务关注资料版本冲突、会计口径、跨表公式和报告一致性；厂商报告显示，加入硬性门槛后，得分显著低于传统部分计分。项目公开方法和脱敏任务概况，原始可执行包并未全面开放，不能视为人人可复现的开放基准。",
+          "analysis": "对金融或办公智能体开发者，启发是验证完整交付物的来源、公式与跨文档一致性，不能只评最终答案或表面格式。它仍是厂商组织的有限任务评测，使用外部模型裁判不等于独立机构评测；成绩也不能直接证明真实投资可靠性。",
+          "importance": 3,
+          "score": 3,
+          "importanceReason": "提供与真实工作流相关的评测方法，但受控数据和厂商组织限制了外部验证。",
+          "tags": [
+            "MiniMax",
+            "Finance Last Exam",
+            "FLE",
+            "智能体",
+            "评测",
+            "金融"
+          ],
+          "sources": [
+            {
+              "title": "MiniMax：12月5日FLE方法说明",
+              "url": "https://www.minimax.io/blog/finance-last-exam"
+            },
+            {
+              "title": "FLE官方项目：任务、评测方法及开放边界",
+              "url": "https://financelastexam.ai/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796443505053.png?x-oss-process=image/format,webp",
+              "alt": "MiniMax Finance Last Exam官方评测框架图",
+              "sourceUrl": "https://www.minimax.io/blog/finance-last-exam"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-12-05",
       "collectionId": "llm",
