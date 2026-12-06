@@ -2,8 +2,194 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-05T01:06:27.708065Z",
+  "updatedAt": "2026-12-06T01:07:46.733600Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-06",
+      "collectionId": "daily-brief",
+      "date": "2026-12-06",
+      "title": "最新资讯｜2026-12-06",
+      "summary": "今日重点是两家前沿AI公司的密码学声明与迁移期限、MiniMax M4的技术和开放边界、GitHub认证及仓库格式变更，以及Wholesome Snack独立游戏进展。",
+      "analysis": "工程上的共同信号是安全与兼容性要求前移：模型宣传、可用API和开放权重应分开，令牌与Git对象格式也须纳入测试。本期未找到足够重要且未重复的最新宏观市场发布，以开发实践和游戏信息补足五条，不作资产涨跌判断。",
+      "rawText": "# 最新资讯｜2026-12-06\n\n## 今日重点\n\n今日重点是两家前沿AI公司的密码学声明与迁移期限、MiniMax M4的技术和开放边界、GitHub认证及仓库格式变更，以及Wholesome Snack独立游戏进展。\n\n以最近24小时新增为优先，并补充12月3—4日未归档的重要事件，逐条标明时间。重要性5=跨行业重大变化；4=影响广泛且可执行的产品或规则变更；3=重要但仍需验证的预览或行业进展。\n\n## 1. OpenAI与Anthropic确认密码学弱点，将自身迁移目标提前至2027年上半年\n\n**事件／发布日期：2026-12-05；重要性：5/5。** \n\n两家公司12月5日联合声明：在测试未发布模型时分别发现部分互联网密码体系底层数学的既有弱点，已向美国政府报告。声明强调，这不影响NIST后量子标准，也不是对公众的即时威胁；相关发现与Anthropic近期格密码论文无关。两家将自身系统的后量子迁移从原定数年提前到2027年上半年，关键系统更早，并收紧研究访问和模型防护。\n\n![OpenAI与Anthropic密码学联合声明官方配图](https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill)\n\n[图片出处](https://openai.com/index/joint-statement-recent-advances-cryptography/)\n\n**为什么值得关注／可能影响什么：**这是12月2日多公司迁移倡议之后的新确认与明确期限，不是又一次泛泛呼吁。企业可据此检查长期敏感数据、证书与供应商迁移计划；具体攻击方法未公布，不能推导为常用加密已普遍失效。\n\n重要性依据：两家前沿实验室给出明确迁移时限，可能推动云服务、软件供应链和金融机构重新安排安全预算。\n\n来源：[OpenAI：12月5日联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)；[Anthropic同文声明](https://www.anthropic.com/news/joint-statement-cryptography)。\n\n## 2. MiniMax M4已提供API，权重仍待开放：先分清模型发布与可本地部署\n\n**事件／发布日期：2026-12-03；重要性：4/5。** 补充近7天未收录事件：12月3日推出，官方博客在投资者关系列表标为12月4日；本次核查至12月6日晨。\n\nMiniMax公布M4原生多模态MoE：总参数2.74万亿、每token激活660亿，支持百万token上下文，技术报告已放入官方GitHub仓库。官方博客列出API、M Plan及MiniMax Code渠道；美元API牌价为每百万token输入0.80、输出3.10、缓存输入0.05美元。仓库仍写明权重将随后发布，博客称待内部及第三方安全评估完成，目标为数周内，不能把它当成现在就能下载的开放权重模型。\n\n![MiniMax M4官方模型费用比较图，按厂商自选基准与口径绘制](https://file.cdn.minimax.io/public/m4-price-usd-1796313607523.jpg?x-oss-process=image/format,webp)\n\n[图片出处](https://www.minimax.io/blog/m4)\n\n**为什么值得关注／可能影响什么：**研究重点是稀疏注意力与把大部分KV缓存卸载至SSD的系统设计，适合关注长任务及异构硬件效率的开发者。能力和跨芯片吞吐均为厂商报告，硬件、任务与输出长度不同不能直接比较成本；激活参数少也不代表完整权重内存需求低。\n\n重要性依据：新旗舰、系统论文与可用API同时出现，对智能体选型有实际价值，但权重许可和部署仍须等待。\n\n来源：[MiniMax：M4技术、价格与权重开放计划](https://www.minimax.io/blog/m4)；[MiniMax官方GitHub：README及技术报告](https://github.com/MiniMax-AI/MiniMax-M4)；[MiniMax中文投资者关系发布索引](https://ir.minimax.cn/news-events/new-releases)。\n\n## 3. GitHub新应用用户令牌将强制过期，OAuth集成需实现刷新\n\n**事件／发布日期：2026-12-04；重要性：4/5。** 12月4日公告，2027年1月5日起执行；补充未收录的重要变更。\n\nGitHub宣布，2027年1月5日起新注册的GitHub Apps和OAuth应用只能使用会过期的用户访问令牌，注册时不再允许关闭过期设置。新应用的用户令牌8小时过期，需以refresh token续取，无须反复要求用户登录；此前已签发的令牌不受此项变更影响。适用GitHub.com及GHE.com，不应把它误写成所有旧令牌立即失效或安装令牌的新规则。\n\n配图说明：官方页只有通用更新横幅，未找到展示此次令牌变更的专用图或界面直链；不以无关品牌图凑数。\n\n**为什么值得关注／可能影响什么：**准备上线Web或Electron GitHub集成的团队，应提前检查SDK是否支持刷新，并验证并发刷新、续期失败和重新授权流程。令牌生命周期会成为稳定性要求，而不只是一次登录后的存储问题。\n\n重要性依据：有明确生效日期和兼容性影响，可能直接造成新应用后台授权中断。\n\n来源：[GitHub官方：新应用须使用会过期的用户令牌](https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/)。\n\n## 4. GitHub公测SHA-256仓库，40位提交ID假设需要检查\n\n**事件／发布日期：2026-12-03；重要性：3/5。** 补充近7天未收录事件；已公开预览，尚非所有仓库默认切换。\n\nGitHub在github.com及带数据驻留的Enterprise Cloud公开预览SHA-256 Git仓库，新建时可在网页或API选择哈希算法，已有仓库继续使用SHA-1，创建后不能直接更换算法。SHA-256对象ID为64位十六进制，而SHA-1为40位；官方要求Git 2.30或更新版，并核查其他Git实现和集成工具的兼容性。\n\n![GitHub官方SHA-256新仓库算法选择界面](https://blog.github.com/media/changelog/sha-256-git-repositories-are-now-in-public-preview/image-1.png)\n\n[图片出处](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/)\n\n**为什么值得关注／可能影响什么：**CI脚本、Webhook解析、数据库字段和桌面Git客户端若写死40位ID，可能在新仓库上失效。可先用独立测试仓库验证端到端支持；这是Git对象标识的升级，与上条互联网加密迁移不是同一个改造项目。\n\n重要性依据：已可测试的新仓库格式，对开发工具兼容有长期影响，当前仍是预览。\n\n来源：[GitHub：SHA-256仓库公开预览与兼容性说明](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/)。\n\n## 5. Wholesome Snack带来独立游戏集中更新，《The Regreening》已正式发售\n\n**事件／发布日期：2026-12-05；重要性：3/5。** 展示发生于12月5日美国时间；北京时间12月6日晨已可回看，个别商店显示日期随地区而异。\n\nWholesome Games官网已开放2026年Snack回看，现场涵盖新作预告、试玩及既有游戏更新。生态修复模拟《The Regreening》由Positive Impact Games开发，Steam页确认12月5日正式发售，支持简体中文；主要玩法是恢复植被、动物栖息地和生态系统，并非抢先体验。报道提到《Dressmaker》免费更新及若干新试玩，须与完整游戏发售分别看待。\n\n![Wholesome Snack 2026展示海报](https://somanygames.co.uk/wp-content/uploads/2026/12/wholesome_snack_2026_1080.jpg)\n\n[图片出处](https://somanygames.co.uk/articles/wholesome-snack-2026/)\n\n**为什么值得关注／可能影响什么：**对独立开发者，这批作品展示了生态修复、叙事和轻经营如何形成差异化，而不必都走传统农场生产循环。刚上线的用户评测样本很少，尚不足以给出有共识的质量结论；后续值得跟进试玩转化和持续更新。\n\n重要性依据：已发生的独立游戏展示与可购买新作，具有产品设计与发行观察价值。\n\n来源：[Wholesome Games官网与展示回看入口](https://wholesomegames.com/)；[Steam官方商店：The Regreening](https://store.steampowered.com/app/3419080/The_Regreening/)；[So Many Games：12月5日展示内容与更新](https://somanygames.co.uk/articles/wholesome-snack-2026/)。\n\n## 继续观察\n\n工程上的共同信号是安全与兼容性要求前移：模型宣传、可用API和开放权重应分开，令牌与Git对象格式也须纳入测试。本期未找到足够重要且未重复的最新宏观市场发布，以开发实践和游戏信息补足五条，不作资产涨跌判断。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "真实生成时间：2026-12-06T01:07:46.733600Z；日期Asia/Shanghai。检索最近24小时，补充最近7天未收录事件；读取本栏目12月及11月底报告去重。综合核对中英文消息线索、公司官方公告、GitHub仓库与技术报告、开发者发布日志、Steam官方商店及游戏媒体；所有关键参数与规则以一手来源为准。4张配图从实际页面提取并验证公开HTTPS响应和图片内容；1条无合适专用图，已说明。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-06-joint-crypto-migration",
+          "title": "OpenAI与Anthropic确认密码学弱点，将自身迁移目标提前至2027年上半年",
+          "category": "AI与科技安全",
+          "eventDate": "2026-12-05",
+          "summary": "两家公司12月5日联合声明：在测试未发布模型时分别发现部分互联网密码体系底层数学的既有弱点，已向美国政府报告。声明强调，这不影响NIST后量子标准，也不是对公众的即时威胁；相关发现与Anthropic近期格密码论文无关。两家将自身系统的后量子迁移从原定数年提前到2027年上半年，关键系统更早，并收紧研究访问和模型防护。",
+          "analysis": "这是12月2日多公司迁移倡议之后的新确认与明确期限，不是又一次泛泛呼吁。企业可据此检查长期敏感数据、证书与供应商迁移计划；具体攻击方法未公布，不能推导为常用加密已普遍失效。",
+          "importance": 5,
+          "importanceReason": "两家前沿实验室给出明确迁移时限，可能推动云服务、软件供应链和金融机构重新安排安全预算。",
+          "tags": [
+            "OpenAI",
+            "Anthropic",
+            "密码学",
+            "后量子密码",
+            "安全"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI：12月5日联合声明",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "title": "Anthropic同文声明",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+              "alt": "OpenAI与Anthropic密码学联合声明官方配图",
+              "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-06-minimax-m4-availability",
+          "title": "MiniMax M4已提供API，权重仍待开放：先分清模型发布与可本地部署",
+          "category": "AI与研究",
+          "eventDate": "2026-12-03",
+          "dateNote": "补充近7天未收录事件：12月3日推出，官方博客在投资者关系列表标为12月4日；本次核查至12月6日晨。",
+          "summary": "MiniMax公布M4原生多模态MoE：总参数2.74万亿、每token激活660亿，支持百万token上下文，技术报告已放入官方GitHub仓库。官方博客列出API、M Plan及MiniMax Code渠道；美元API牌价为每百万token输入0.80、输出3.10、缓存输入0.05美元。仓库仍写明权重将随后发布，博客称待内部及第三方安全评估完成，目标为数周内，不能把它当成现在就能下载的开放权重模型。",
+          "analysis": "研究重点是稀疏注意力与把大部分KV缓存卸载至SSD的系统设计，适合关注长任务及异构硬件效率的开发者。能力和跨芯片吞吐均为厂商报告，硬件、任务与输出长度不同不能直接比较成本；激活参数少也不代表完整权重内存需求低。",
+          "importance": 4,
+          "importanceReason": "新旗舰、系统论文与可用API同时出现，对智能体选型有实际价值，但权重许可和部署仍须等待。",
+          "tags": [
+            "MiniMax",
+            "MiniMax-M4",
+            "MoE",
+            "长上下文",
+            "开源状态",
+            "API"
+          ],
+          "sources": [
+            {
+              "title": "MiniMax：M4技术、价格与权重开放计划",
+              "url": "https://www.minimax.io/blog/m4"
+            },
+            {
+              "title": "MiniMax官方GitHub：README及技术报告",
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+            },
+            {
+              "title": "MiniMax中文投资者关系发布索引",
+              "url": "https://ir.minimax.cn/news-events/new-releases"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://file.cdn.minimax.io/public/m4-price-usd-1796313607523.jpg?x-oss-process=image/format,webp",
+              "alt": "MiniMax M4官方模型费用比较图，按厂商自选基准与口径绘制",
+              "sourceUrl": "https://www.minimax.io/blog/m4"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-06-github-expiring-user-tokens",
+          "title": "GitHub新应用用户令牌将强制过期，OAuth集成需实现刷新",
+          "category": "软件工程",
+          "eventDate": "2026-12-04",
+          "dateNote": "12月4日公告，2027年1月5日起执行；补充未收录的重要变更。",
+          "summary": "GitHub宣布，2027年1月5日起新注册的GitHub Apps和OAuth应用只能使用会过期的用户访问令牌，注册时不再允许关闭过期设置。新应用的用户令牌8小时过期，需以refresh token续取，无须反复要求用户登录；此前已签发的令牌不受此项变更影响。适用GitHub.com及GHE.com，不应把它误写成所有旧令牌立即失效或安装令牌的新规则。",
+          "analysis": "准备上线Web或Electron GitHub集成的团队，应提前检查SDK是否支持刷新，并验证并发刷新、续期失败和重新授权流程。令牌生命周期会成为稳定性要求，而不只是一次登录后的存储问题。",
+          "importance": 4,
+          "importanceReason": "有明确生效日期和兼容性影响，可能直接造成新应用后台授权中断。",
+          "tags": [
+            "GitHub",
+            "OAuth",
+            "GitHub Apps",
+            "Electron",
+            "认证"
+          ],
+          "sources": [
+            {
+              "title": "GitHub官方：新应用须使用会过期的用户令牌",
+              "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+            }
+          ],
+          "images": [],
+          "imageNote": "官方页只有通用更新横幅，未找到展示此次令牌变更的专用图或界面直链；不以无关品牌图凑数。"
+        },
+        {
+          "id": "daily-brief-2026-12-06-github-sha256-preview",
+          "title": "GitHub公测SHA-256仓库，40位提交ID假设需要检查",
+          "category": "开发工具与开源",
+          "eventDate": "2026-12-03",
+          "dateNote": "补充近7天未收录事件；已公开预览，尚非所有仓库默认切换。",
+          "summary": "GitHub在github.com及带数据驻留的Enterprise Cloud公开预览SHA-256 Git仓库，新建时可在网页或API选择哈希算法，已有仓库继续使用SHA-1，创建后不能直接更换算法。SHA-256对象ID为64位十六进制，而SHA-1为40位；官方要求Git 2.30或更新版，并核查其他Git实现和集成工具的兼容性。",
+          "analysis": "CI脚本、Webhook解析、数据库字段和桌面Git客户端若写死40位ID，可能在新仓库上失效。可先用独立测试仓库验证端到端支持；这是Git对象标识的升级，与上条互联网加密迁移不是同一个改造项目。",
+          "importance": 3,
+          "importanceReason": "已可测试的新仓库格式，对开发工具兼容有长期影响，当前仍是预览。",
+          "tags": [
+            "GitHub",
+            "Git",
+            "SHA-256",
+            "CI/CD",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "GitHub：SHA-256仓库公开预览与兼容性说明",
+              "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://blog.github.com/media/changelog/sha-256-git-repositories-are-now-in-public-preview/image-1.png",
+              "alt": "GitHub官方SHA-256新仓库算法选择界面",
+              "sourceUrl": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-06-wholesome-snack-regreening",
+          "title": "Wholesome Snack带来独立游戏集中更新，《The Regreening》已正式发售",
+          "category": "游戏与行业",
+          "eventDate": "2026-12-05",
+          "dateNote": "展示发生于12月5日美国时间；北京时间12月6日晨已可回看，个别商店显示日期随地区而异。",
+          "summary": "Wholesome Games官网已开放2026年Snack回看，现场涵盖新作预告、试玩及既有游戏更新。生态修复模拟《The Regreening》由Positive Impact Games开发，Steam页确认12月5日正式发售，支持简体中文；主要玩法是恢复植被、动物栖息地和生态系统，并非抢先体验。报道提到《Dressmaker》免费更新及若干新试玩，须与完整游戏发售分别看待。",
+          "analysis": "对独立开发者，这批作品展示了生态修复、叙事和轻经营如何形成差异化，而不必都走传统农场生产循环。刚上线的用户评测样本很少，尚不足以给出有共识的质量结论；后续值得跟进试玩转化和持续更新。",
+          "importance": 3,
+          "importanceReason": "已发生的独立游戏展示与可购买新作，具有产品设计与发行观察价值。",
+          "tags": [
+            "Wholesome Snack",
+            "The Regreening",
+            "PC",
+            "Steam",
+            "独立游戏",
+            "模拟"
+          ],
+          "sources": [
+            {
+              "title": "Wholesome Games官网与展示回看入口",
+              "url": "https://wholesomegames.com/"
+            },
+            {
+              "title": "Steam官方商店：The Regreening",
+              "url": "https://store.steampowered.com/app/3419080/The_Regreening/"
+            },
+            {
+              "title": "So Many Games：12月5日展示内容与更新",
+              "url": "https://somanygames.co.uk/articles/wholesome-snack-2026/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://somanygames.co.uk/wp-content/uploads/2026/12/wholesome_snack_2026_1080.jpg",
+              "alt": "Wholesome Snack 2026展示海报",
+              "sourceUrl": "https://somanygames.co.uk/articles/wholesome-snack-2026/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-05",
       "collectionId": "daily-brief",
