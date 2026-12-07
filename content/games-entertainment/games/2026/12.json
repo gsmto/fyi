@@ -2,8 +2,202 @@
   "schemaVersion": 1,
   "collectionId": "games",
   "month": "2026-12",
-  "updatedAt": "2026-12-06T01:19:36.281860Z",
+  "updatedAt": "2026-12-07T01:13:51.017035Z",
   "briefs": [
+    {
+      "id": "games-2026-12-07",
+      "collectionId": "games",
+      "date": "2026-12-07",
+      "title": "游戏｜2026-12-07",
+      "summary": "近24小时无足够重要新增；补收战争黎明4正式发售、烽火十四12分钟实机、Sanitarium增强版定档、柯南封测及North Shore发行合作。",
+      "analysis": "国内按深圳开发团队归类；国外包含海外开发及发行合作。严格区分开发中展示、已正式发售、封测和未定档，保留地区日期差异。",
+      "rawText": "# 游戏｜2026-12-07\n\n## 今日重点\n\n最近24小时未核实到足够重要且未归档的国内外新增，本期补收近7日内5项事件，均明确原始日期，并已核对11月末及12月1—6日归档。重要性依次为《战争黎明4》正式发售、《烽火十四》实机、增强版定档、封测开放和独立新作发行合作；以下按国内、国外展示，各部分内按重要程度排序。\n\n## 国内\n\n### 《烽火十四》公开12分钟实机，PC与主机计划仍未定档\n\n**事件日期：2026-12-04｜重要性：4/5**\n\n![《烽火十四》Steam官方宣传图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228810/ec5e27f6d3a252dbfa4733475a1b51bdce69c6d5/capsule_616x353.jpg?t=1796372039)\n\n*图片出处：[Steam官方商店](https://store.steampowered.com/app/4228810/?l=english)，宣传图。*\n\n深圳烽火工作室与2P Games公开《烽火十四／Fourteen Years of Flames》约12分钟实机及截图，展示线性叙事、潜行与近距离战斗等内容。Steam官方介绍列出7位主要角色、16场历史战役，商店仍标“即将宣布”；发行资料提及主机，但具体机种未公布。该内容属于开发中展示，不能等同于试玩开放或最终画质承诺。\n\n为什么值得关注：国产单机FPS有了较长篇幅的可观察素材，下一步应看连续关卡演示、敌人行为与实际可玩版本。事件日期按北京时间12月4日记录，对应Gematsu美国东部时间12月3日晚，12月6日中文转载不作为新官宣。\n\n来源：[Steam官方中文商店](https://store.steampowered.com/app/4228810/?l=schinese)；[Gematsu：转述发行商资料与完整预告](https://www.gematsu.com/2026/12/fourteen-years-of-flames-reveal-trailer-screenshots)。\n\n## 国外\n\n### 《战锤40K：战争黎明4》已正式发售，回归基地建设与大规模RTS\n\n**事件日期：2026-12-03｜重要性：4/5**\n\n![《战锤40K：战争黎明4》Steam官方宣传图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796418993)\n\n*图片出处：[Steam官方商店](https://store.steampowered.com/app/2272360/?l=english)，宣传图。*\n\n德国KING Art开发、Deep Silver／PLAION发行的《Warhammer 40,000: Dawn of War IV》已在PC Steam正式上市，官方全球发售日期为12月3日，区别于11月30日指挥官版提前解锁。商店确认四个阵营、70余个战役任务，以及Last Stand、遭遇战和多人模式；简体中文界面与字幕已列入支持。后续第一年免费更新与付费扩展仍须按各自推出进度区分，不能当作全部首发内容。\n\n为什么值得关注：这是以单人战役与经典基地建设为核心的系列正统回归，适合关注传统即时战略的玩家。本条补收已发生的正式发售，尚不将早期用户评价和单篇媒体好评称作稳定评测共识；官方全球日期与亚洲报道日期可能跨日，未据此判定延期。\n\n来源：[Steam官方商店：正式上市与语言](https://store.steampowered.com/app/2272360/?l=english)；[PLAION官方：发售与提前解锁区别](https://press.plaion.com/en-US/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW)。\n\n### 《Sanitarium Enhanced》定于12月15日推出，Switch稍后跟进\n\n**事件日期：2026-12-04｜重要性：3/5**\n\n![《Sanitarium Enhanced》Steam官方宣传图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/fece8f3b80b0c8124f57a79ef9f89efa5729b58b/capsule_616x353.jpg?t=1796417720)\n\n*图片出处：[Steam官方商店](https://store.steampowered.com/app/4980620/?l=english)，宣传图。*\n\nZiggurat Interactive于12月4日确认，1998年心理恐怖点击冒险的增强版12月15日登陆PS5、PS4、Xbox Series及PC（Steam、Epic、GOG）；Switch版仅称随后推出，暂无同日承诺。Steam列出的增强内容包括宽屏、可选提示和移动速度切换、手柄支持、Steam Deck优化及原团队额外资料。其开发者列为QUByte Interactive与DreamForge Intertainment，属海外合作重制项目。\n\n为什么值得关注：经典点击冒险首次扩展至主机，并增加现代操作与显示适配，改善可接触性比单纯再包装更有实质内容。目前Steam语言表仅列英、法、德文，未确认中文；尚未发售，画质、操控与稳定性仍待实际测试。\n\n来源：[Steam官方：日期、改进与语言](https://store.steampowered.com/app/4980620/?l=english)；[Gematsu：发行商定档及平台差异](https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch)。\n\n### 《Conan: The Black Pyramid》首轮封闭测试开启，当前仅单人\n\n**事件日期：2026-12-04｜重要性：3/5**\n\n![《Conan: The Black Pyramid》Steam官方宣传图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367670/41e2307a93c512a92dca1643f15fb1ab60bfc761/capsule_616x353.jpg?t=1796575644)\n\n*图片出处：[Steam官方商店](https://store.steampowered.com/app/5367670/?l=english)，宣传图。*\n\n斯洛伐克Games Farm与Grindstone于12月4日启动PC Steam首轮封闭测试，玩家可申请访问，邀请分批发放，不保证申请即获得资格。测试版包含柯南、三种Veils构筑及战斗、局外成长和故事开头，官方明确本轮仅单人；联机合作测试计划在2027年初另行进行。正式版仍仅给出2027年窗口，没有确认具体发售日。\n\n为什么值得关注：这是已可申请体验的玩法验证节点，适合观察近战节奏、构筑与重复游玩的基础循环。封测是未完成的早期版本，不能把正式商店的双人合作介绍写成本轮已开放，也不把它称为抢先体验发售。\n\n来源：[开发团队Steam公告：首轮测试](https://store.steampowered.com/news/app/5367670/view/694279538276827937)；[Steam社区官方公告全文](https://steamcommunity.com/app/5367670/allnews/)；[Steam商店：访问申请与正式窗口](https://store.steampowered.com/app/5367670/?l=english)。\n\n### Devolver将发行《North Shore》，以滑冰动量驱动探索与冒险\n\n**事件日期：2026-12-04｜重要性：3/5**\n\n![Devolver将发行《North Shore》Steam官方宣传图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/b4409ff14cb955a18d6e37de139ba6b1c8c39183/capsule_616x353.jpg?t=1796337334)\n\n*图片出处：[Steam官方商店](https://store.steampowered.com/app/3810210/?l=english)，宣传图。*\n\nRavine Studios与Devolver Digital在12月3日美国时间的发布活动中确认合作，对应北京时间12月4日。《North Shore》以孩子穿越冰冻水域为主线，围绕动量、摩擦、跳跃和滑行动作展开探索、谜题与战斗；Steam标注单人并列出简体中文支持。确认平台为PC Steam，发售日期仍为待公布，未宣布本轮公开试玩。\n\n为什么值得关注：滑冰物理直接参与路径探索与叙事，是值得跟进的独立游戏机制，而不只是美术预告。当前信息来自预告与商店设计说明，操控手感和完整流程质量仍须等可玩版本验证。\n\n来源：[Steam官方：作品及平台状态](https://store.steampowered.com/app/3810210/?l=english)；[Gematsu：发行合作与预告时间](https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital)。\n\n值得跟进：把发售日期、邀请制测试与预告展示分开看，特别留意《烽火十四》的具体主机平台、柯南合作测试，以及Switch版《Sanitarium Enhanced》的后续日期。周末转载较多，不能用转载日制造新的发售或公布事件。\n",
+      "completeness": "full",
+      "sourceConversation": "游戏",
+      "provenance": "生成于2026-12-07T01:13:51.017035Z；Asia/Shanghai日期。先读归档协议、catalog、games索引及11月末和12月近期报告去重。分别检索中英文国内外单机PC主机新闻，以过去24小时为主，因无足够重要新增补收2026-12-03至12-04事件。实际打开发行商PLAION、Steam官方商店和开发团队测试公告，交叉核对Gematsu及中文报道。5张图从实际商店HTML提取，逐张HTTPS请求200、MIME与图像解码检查并视觉核对，不用临时签名链接。",
+      "score": 3,
+      "items": [
+        {
+          "id": "games-2026-12-07-dawn",
+          "title": "《战锤40K：战争黎明4》已正式发售，回归基地建设与大规模RTS",
+          "category": "国外",
+          "eventDate": "2026-12-03",
+          "summary": "德国KING Art开发、Deep Silver／PLAION发行的《Warhammer 40,000: Dawn of War IV》已在PC Steam正式上市，官方全球发售日期为12月3日，区别于11月30日指挥官版提前解锁。商店确认四个阵营、70余个战役任务，以及Last Stand、遭遇战和多人模式；简体中文界面与字幕已列入支持。后续第一年免费更新与付费扩展仍须按各自推出进度区分，不能当作全部首发内容。",
+          "analysis": "为什么值得关注：这是以单人战役与经典基地建设为核心的系列正统回归，适合关注传统即时战略的玩家。本条补收已发生的正式发售，尚不将早期用户评价和单篇媒体好评称作稳定评测共识；官方全球日期与亚洲报道日期可能跨日，未据此判定延期。",
+          "importance": 4,
+          "importanceReason": "正统新作正式发售或较长实机公布，影响较大。",
+          "tags": [
+            "PC",
+            "RTS",
+            "战争黎明4",
+            "正式发售"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方商店：正式上市与语言",
+              "url": "https://store.steampowered.com/app/2272360/?l=english"
+            },
+            {
+              "title": "PLAION官方：发售与提前解锁区别",
+              "url": "https://press.plaion.com/en-US/DAWN-OF-WAR-IV-THE-BATTLE-STARTS-NOW"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/56e19a45e893e5a16a07b7a59570ce20d4a9ebfe/capsule_616x353.jpg?t=1796418993",
+              "alt": "《战锤40K：战争黎明4》Steam官方宣传图",
+              "sourceUrl": "https://store.steampowered.com/app/2272360/?l=english",
+              "caption": "Steam官方商店宣传图，非独立实测截图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-07-flames",
+          "title": "《烽火十四》公开12分钟实机，PC与主机计划仍未定档",
+          "category": "国内",
+          "eventDate": "2026-12-04",
+          "summary": "深圳烽火工作室与2P Games公开《烽火十四／Fourteen Years of Flames》约12分钟实机及截图，展示线性叙事、潜行与近距离战斗等内容。Steam官方介绍列出7位主要角色、16场历史战役，商店仍标“即将宣布”；发行资料提及主机，但具体机种未公布。该内容属于开发中展示，不能等同于试玩开放或最终画质承诺。",
+          "analysis": "为什么值得关注：国产单机FPS有了较长篇幅的可观察素材，下一步应看连续关卡演示、敌人行为与实际可玩版本。事件日期按北京时间12月4日记录，对应Gematsu美国东部时间12月3日晚，12月6日中文转载不作为新官宣。",
+          "importance": 4,
+          "importanceReason": "正统新作正式发售或较长实机公布，影响较大。",
+          "tags": [
+            "PC",
+            "主机待公布",
+            "FPS",
+            "单人",
+            "烽火十四"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方中文商店",
+              "url": "https://store.steampowered.com/app/4228810/?l=schinese"
+            },
+            {
+              "title": "Gematsu：转述发行商资料与完整预告",
+              "url": "https://www.gematsu.com/2026/12/fourteen-years-of-flames-reveal-trailer-screenshots"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4228810/ec5e27f6d3a252dbfa4733475a1b51bdce69c6d5/capsule_616x353.jpg?t=1796372039",
+              "alt": "《烽火十四》Steam官方宣传图",
+              "sourceUrl": "https://store.steampowered.com/app/4228810/?l=english",
+              "caption": "Steam官方商店宣传图，非独立实测截图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-07-sanitarium",
+          "title": "《Sanitarium Enhanced》定于12月15日推出，Switch稍后跟进",
+          "category": "国外",
+          "eventDate": "2026-12-04",
+          "summary": "Ziggurat Interactive于12月4日确认，1998年心理恐怖点击冒险的增强版12月15日登陆PS5、PS4、Xbox Series及PC（Steam、Epic、GOG）；Switch版仅称随后推出，暂无同日承诺。Steam列出的增强内容包括宽屏、可选提示和移动速度切换、手柄支持、Steam Deck优化及原团队额外资料。其开发者列为QUByte Interactive与DreamForge Intertainment，属海外合作重制项目。",
+          "analysis": "为什么值得关注：经典点击冒险首次扩展至主机，并增加现代操作与显示适配，改善可接触性比单纯再包装更有实质内容。目前Steam语言表仅列英、法、德文，未确认中文；尚未发售，画质、操控与稳定性仍待实际测试。",
+          "importance": 3,
+          "importanceReason": "明确发售、实际测试或有独特机制的独立游戏进展。",
+          "tags": [
+            "PC",
+            "PS5",
+            "PS4",
+            "Xbox Series",
+            "Switch",
+            "点击冒险",
+            "Sanitarium Enhanced"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方：日期、改进与语言",
+              "url": "https://store.steampowered.com/app/4980620/?l=english"
+            },
+            {
+              "title": "Gematsu：发行商定档及平台差异",
+              "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/fece8f3b80b0c8124f57a79ef9f89efa5729b58b/capsule_616x353.jpg?t=1796417720",
+              "alt": "《Sanitarium Enhanced》Steam官方宣传图",
+              "sourceUrl": "https://store.steampowered.com/app/4980620/?l=english",
+              "caption": "Steam官方商店宣传图，非独立实测截图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-07-conan",
+          "title": "《Conan: The Black Pyramid》首轮封闭测试开启，当前仅单人",
+          "category": "国外",
+          "eventDate": "2026-12-04",
+          "summary": "斯洛伐克Games Farm与Grindstone于12月4日启动PC Steam首轮封闭测试，玩家可申请访问，邀请分批发放，不保证申请即获得资格。测试版包含柯南、三种Veils构筑及战斗、局外成长和故事开头，官方明确本轮仅单人；联机合作测试计划在2027年初另行进行。正式版仍仅给出2027年窗口，没有确认具体发售日。",
+          "analysis": "为什么值得关注：这是已可申请体验的玩法验证节点，适合观察近战节奏、构筑与重复游玩的基础循环。封测是未完成的早期版本，不能把正式商店的双人合作介绍写成本轮已开放，也不把它称为抢先体验发售。",
+          "importance": 3,
+          "importanceReason": "明确发售、实际测试或有独特机制的独立游戏进展。",
+          "tags": [
+            "PC",
+            "Steam Playtest",
+            "动作Roguelite",
+            "Conan: The Black Pyramid"
+          ],
+          "sources": [
+            {
+              "title": "开发团队Steam公告：首轮测试",
+              "url": "https://store.steampowered.com/news/app/5367670/view/694279538276827937"
+            },
+            {
+              "title": "Steam社区官方公告全文",
+              "url": "https://steamcommunity.com/app/5367670/allnews/"
+            },
+            {
+              "title": "Steam商店：访问申请与正式窗口",
+              "url": "https://store.steampowered.com/app/5367670/?l=english"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367670/41e2307a93c512a92dca1643f15fb1ab60bfc761/capsule_616x353.jpg?t=1796575644",
+              "alt": "《Conan: The Black Pyramid》Steam官方宣传图",
+              "sourceUrl": "https://store.steampowered.com/app/5367670/?l=english",
+              "caption": "Steam官方商店宣传图，非独立实测截图。"
+            }
+          ]
+        },
+        {
+          "id": "games-2026-12-07-north",
+          "title": "Devolver将发行《North Shore》，以滑冰动量驱动探索与冒险",
+          "category": "国外",
+          "eventDate": "2026-12-04",
+          "summary": "Ravine Studios与Devolver Digital在12月3日美国时间的发布活动中确认合作，对应北京时间12月4日。《North Shore》以孩子穿越冰冻水域为主线，围绕动量、摩擦、跳跃和滑行动作展开探索、谜题与战斗；Steam标注单人并列出简体中文支持。确认平台为PC Steam，发售日期仍为待公布，未宣布本轮公开试玩。",
+          "analysis": "为什么值得关注：滑冰物理直接参与路径探索与叙事，是值得跟进的独立游戏机制，而不只是美术预告。当前信息来自预告与商店设计说明，操控手感和完整流程质量仍须等可玩版本验证。",
+          "importance": 3,
+          "importanceReason": "明确发售、实际测试或有独特机制的独立游戏进展。",
+          "tags": [
+            "PC",
+            "独立游戏",
+            "动作冒险",
+            "滑冰",
+            "North Shore"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方：作品及平台状态",
+              "url": "https://store.steampowered.com/app/3810210/?l=english"
+            },
+            {
+              "title": "Gematsu：发行合作与预告时间",
+              "url": "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3810210/b4409ff14cb955a18d6e37de139ba6b1c8c39183/capsule_616x353.jpg?t=1796337334",
+              "alt": "Devolver将发行《North Shore》Steam官方宣传图",
+              "sourceUrl": "https://store.steampowered.com/app/3810210/?l=english",
+              "caption": "Steam官方商店宣传图，非独立实测截图。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "games-2026-12-06",
       "collectionId": "games",
