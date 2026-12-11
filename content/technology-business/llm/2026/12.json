@@ -2,8 +2,162 @@
   "schemaVersion": 1,
   "collectionId": "llm",
   "month": "2026-12",
-  "updatedAt": "2026-12-06T01:25:43.474883Z",
+  "updatedAt": "2026-12-11T01:27:17.889453Z",
   "briefs": [
+    {
+      "id": "llm-2026-12-11",
+      "collectionId": "llm",
+      "date": "2026-12-11",
+      "title": "大模型｜2026-12-11",
+      "summary": "Gemini企业智能体分批扩展，Meta Ember 1.1降低执行成本，Nano Banana 3加强精细编辑；Anthropic新工作论文讨论AI研发加速与局限。",
+      "analysis": "严格区分可用、预览与未来计划，价格限定Meta直连标价；厂商测试、生成样例和情景模拟均非普遍效果承诺。",
+      "rawText": "# 大模型｜2026-12-11\n\n本期精选4条，已与近期归档去重：12月10日研究为最新新增；12月8—9日产品更新为近7日补充，按实际影响排序。未以传闻或重复发布凑足公司名额。\n\n## 1. Gemini企业智能体扩大开放：minis与第三方模型须分阶段看\n\n事件／发布日期：2026-12-09。\n\n近7日补充：Google于12月9日宣布扩大Gemini企业智能体的全球访问，连接Workspace和外部业务系统；个人及团队minis仍为预览，并在随后10天逐步开放。管理员可选择接入Claude Opus 5.5与Sonnet 5.5，OpenAI模型则计划下一周进入预览，不能写成已经上线。Workspace新自助客户从Business Standard／Plus开始分批获得应用内及独立入口，Starter仅有独立入口；既有合资格客户后续数周逐步开放，初期不含Enterprise Starter、教育版和个人Google One账号。\n\n为什么值得关注：企业智能体开始围绕身份、权限和跨系统执行整合；团队minis默认无权访问私人邮件或文件，敏感动作设审批。开发与采购应先核对具体账号、预览边界及地区合规要求，不能把“全球扩展”理解为每个租户立刻可用。\n\n![Google官方展示的Gemini企业管理控制台界面](https://storage.googleapis.com/gweb-cloudblog-publish/images/Admin_console_for_Gemini.max-2200x2200.png)\n\n[图片出处](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)。官方产品示意截图；不代表所有组织已获得该功能。\n\n来源：[Google 12月9日原始公告](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)｜[Google Cloud：minis预览、身份、权限及第三方模型](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)｜[Workspace：分批开放与不适用账号](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)\n\n## 2. Meta发布Muse Ember 1.1：面向高频子任务，公布更低API标价\n\n事件／发布日期：2026-12-08。\n\n近7日补充：Meta于12月8日发布Muse Ember 1.1，定位高频编程子任务、工具调用及多模态处理，已在Muse Code与Meta Model API提供，API标识为muse-ember-1.1。官方公告称免费体验至12月15日，其后每百万输入／输出token标价分别为0.07／0.35美元，缓存输入为0.002美元，1M上下文且无长提示附加费；这是Meta直连标价，不替其他分发商报价。官方同时列出第三方评测来源与内部评测，具体推理档位及工具框架不同，不能据表格直接断言对所有工作负载更优。\n\n为什么值得关注：低价执行模型适合与大型规划模型分工，可用真实任务测每次成功交付成本。接入仍需按所在地区、账户和渠道的实际可用性确认；此次是API／产品发布，不等同开放权重。\n\n缺图：原始技术页主要是交互图表；开发者页图片经动态媒体地址分发，本次未确认稳定公开的相关直链，不用通用品牌图凑数。\n\n来源：[Meta 12月8日原始发布：日期、渠道与定价](https://research.meta.ai/blog/muse-ember-1-1)｜[Meta官方模型页：上下文和价格表](https://dev.meta.ai/models/muse-ember)\n\n## 3. Nano Banana 3转向精细编辑：透明背景、分层与多轮一致性\n\n事件／发布日期：2026-12-08。\n\n近7日补充：Google于12月8日发布Nano Banana 3，公告12月9日更新，强调对象局部编辑、图层拆分、透明背景及多轮主体一致性。模型原生输出为1K／2K，可再放大至4K／8K，不能把8K放大写成原生8K生成；API走Gemini API付费层，AI Studio需付费API key或符合要求的Pro／Ultra订阅，消费者及企业产品分批开放且功能各异。能力描述与样例均来自厂商，未作为独立质量评测结论。\n\n为什么值得关注：局部编辑与可复用图层更贴近设计、游戏素材和品牌内容的迭代流程。开发者应先验证透明通道、文字可编辑性及多轮改图的实际稳定性，并按具体产品核对地区、年龄和账号限制。\n\n![Google发布的Nano Banana 3透明背景贴纸样例](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp)\n\n[图片出处](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)。厂商生成样例，棋盘格用于展示透明背景；非独立效果测试。\n\n来源：[Google DeepMind原始发布：功能、输出与访问条件](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)\n\n## 4. Anthropic新工作论文分析AI研发加速，情景结果不等于发生概率\n\n事件／发布日期：2026-12-10。\n\n12月10日，Anthropic研究人员等发布工作论文，用经济模型讨论研发投入、研究难度、AI自动化反馈和“最弱环节”如何共同影响能力进步。作者以Anthropic版本的Epoch能力指数（AECI）校准并进行多组参数情景推演；多数所选情景显示未来加速，但这不是随机抽样得到的真实发生概率，也不证明递归自我改进已经实现。论文未经本次核实为同行评审成果，作者明确承认指标、跨领域外推和现实瓶颈可能使结论失准，能力指数也不等于经济生产率。\n\n为什么值得关注：研究给出了可检验的假设，有助于区分“编程更快”与“整个研发链更快”。对开发者和使用者的启示是持续评测长期任务及瓶颈，不能据情景曲线承诺某年的模型能力、产品发布日期或商业回报。\n\n![Anthropic论文不同参数假设下的AECI情景模拟图](https://assets.claude.com/b9bcaedd0e0a655489624f3f243895a122663926.png?fit=max&fm=webp&q=70&w=2560)\n\n[图片出处](https://www.anthropic.com/research/acceleration-in-ai-capabilities)。2026年之后的曲线为情景模拟，不是已测能力或预测置信区间。\n\n来源：[Anthropic 12月10日原始研究说明](https://www.anthropic.com/research/acceleration-in-ai-capabilities)｜[原始工作论文：Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)\n\n继续跟进企业智能体的实际租户开放、低价模型的真实任务成本，以及可编辑图像输出的工程稳定性；厂商样例和研究推演均需自行复核。\n",
+      "completeness": "full",
+      "sourceConversation": "大模型",
+      "provenance": "生成于2026-12-11T01:27:17.889453Z；Asia/Shanghai日期2026-12-11。先读归档协议、catalog、月schema、栏目索引和11—12月归档去重。覆盖过去24小时头部AI公司中英文消息，补查12月4—10日；检索OpenAI、Anthropic、Google／DeepMind、xAI、Meta，优先原公告及文档。实际打开Google企业与Workspace开放说明、Nano Banana 3发布、Meta研究与模型定价页、Anthropic研究；原始PDF经HTTP读取并抽取全文。排除旧科学使用研究、未核实模型日期及传闻。三张配图均由对应官方页面实际链接取得，HTTPS返回200并解码、目视核对；Meta缺稳定相关图片注明原因。完整受影响月文件通过JSON Schema及archive.py校验。",
+      "score": 4,
+      "items": [
+        {
+          "id": "llm-2026-12-11-gemini-agent-expansion",
+          "title": "Gemini企业智能体扩大开放：minis与第三方模型须分阶段看",
+          "category": "Google",
+          "eventDate": "2026-12-09",
+          "summary": "近7日补充：Google于12月9日宣布扩大Gemini企业智能体的全球访问，连接Workspace和外部业务系统；个人及团队minis仍为预览，并在随后10天逐步开放。管理员可选择接入Claude Opus 5.5与Sonnet 5.5，OpenAI模型则计划下一周进入预览，不能写成已经上线。Workspace新自助客户从Business Standard／Plus开始分批获得应用内及独立入口，Starter仅有独立入口；既有合资格客户后续数周逐步开放，初期不含Enterprise Starter、教育版和个人Google One账号。",
+          "analysis": "为什么值得关注：企业智能体开始围绕身份、权限和跨系统执行整合；团队minis默认无权访问私人邮件或文件，敏感动作设审批。开发与采购应先核对具体账号、预览边界及地区合规要求，不能把“全球扩展”理解为每个租户立刻可用。",
+          "importance": 4,
+          "importanceReason": "直接改变企业智能体的渠道、模型选择和权限治理，开放边界具有实际影响。",
+          "tags": [
+            "Google",
+            "Gemini",
+            "智能体",
+            "minis",
+            "Workspace",
+            "多模型",
+            "权限"
+          ],
+          "sources": [
+            {
+              "title": "Google 12月9日原始公告",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            },
+            {
+              "title": "Google Cloud：minis预览、身份、权限及第三方模型",
+              "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+            },
+            {
+              "title": "Workspace：分批开放与不适用账号",
+              "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Admin_console_for_Gemini.max-2200x2200.png",
+              "alt": "Google官方展示的Gemini企业管理控制台界面",
+              "sourceUrl": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+              "caption": "官方产品示意截图；不代表所有组织已获得该功能。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-11-muse-ember11",
+          "title": "Meta发布Muse Ember 1.1：面向高频子任务，公布更低API标价",
+          "category": "Meta",
+          "eventDate": "2026-12-08",
+          "summary": "近7日补充：Meta于12月8日发布Muse Ember 1.1，定位高频编程子任务、工具调用及多模态处理，已在Muse Code与Meta Model API提供，API标识为muse-ember-1.1。官方公告称免费体验至12月15日，其后每百万输入／输出token标价分别为0.07／0.35美元，缓存输入为0.002美元，1M上下文且无长提示附加费；这是Meta直连标价，不替其他分发商报价。官方同时列出第三方评测来源与内部评测，具体推理档位及工具框架不同，不能据表格直接断言对所有工作负载更优。",
+          "analysis": "为什么值得关注：低价执行模型适合与大型规划模型分工，可用真实任务测每次成功交付成本。接入仍需按所在地区、账户和渠道的实际可用性确认；此次是API／产品发布，不等同开放权重。",
+          "importance": 4,
+          "importanceReason": "明确的新模型、访问渠道及价格变化，可影响智能体执行成本。",
+          "tags": [
+            "Meta",
+            "Muse Ember 1.1",
+            "API",
+            "价格",
+            "子智能体",
+            "多模态"
+          ],
+          "sources": [
+            {
+              "title": "Meta 12月8日原始发布：日期、渠道与定价",
+              "url": "https://research.meta.ai/blog/muse-ember-1-1"
+            },
+            {
+              "title": "Meta官方模型页：上下文和价格表",
+              "url": "https://dev.meta.ai/models/muse-ember"
+            }
+          ],
+          "images": [],
+          "imageNote": "原始技术页主要是交互图表；开发者页图片经动态媒体地址分发，本次未确认稳定公开的相关直链，不用通用品牌图凑数。"
+        },
+        {
+          "id": "llm-2026-12-11-nano-banana3",
+          "title": "Nano Banana 3转向精细编辑：透明背景、分层与多轮一致性",
+          "category": "Google",
+          "eventDate": "2026-12-08",
+          "summary": "近7日补充：Google于12月8日发布Nano Banana 3，公告12月9日更新，强调对象局部编辑、图层拆分、透明背景及多轮主体一致性。模型原生输出为1K／2K，可再放大至4K／8K，不能把8K放大写成原生8K生成；API走Gemini API付费层，AI Studio需付费API key或符合要求的Pro／Ultra订阅，消费者及企业产品分批开放且功能各异。能力描述与样例均来自厂商，未作为独立质量评测结论。",
+          "analysis": "为什么值得关注：局部编辑与可复用图层更贴近设计、游戏素材和品牌内容的迭代流程。开发者应先验证透明通道、文字可编辑性及多轮改图的实际稳定性，并按具体产品核对地区、年龄和账号限制。",
+          "importance": 4,
+          "importanceReason": "图像模型与创作API发生实质功能变化，影响素材制作和编辑工作流。",
+          "tags": [
+            "Google",
+            "Nano Banana 3",
+            "Gemini API",
+            "图像编辑",
+            "透明背景",
+            "图层"
+          ],
+          "sources": [
+            {
+              "title": "Google DeepMind原始发布：功能、输出与访问条件",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+              "alt": "Google发布的Nano Banana 3透明背景贴纸样例",
+              "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+              "caption": "厂商生成样例，棋盘格用于展示透明背景；非独立效果测试。"
+            }
+          ]
+        },
+        {
+          "id": "llm-2026-12-11-anthropic-rsi-workingpaper",
+          "title": "Anthropic新工作论文分析AI研发加速，情景结果不等于发生概率",
+          "category": "Anthropic",
+          "eventDate": "2026-12-10",
+          "summary": "12月10日，Anthropic研究人员等发布工作论文，用经济模型讨论研发投入、研究难度、AI自动化反馈和“最弱环节”如何共同影响能力进步。作者以Anthropic版本的Epoch能力指数（AECI）校准并进行多组参数情景推演；多数所选情景显示未来加速，但这不是随机抽样得到的真实发生概率，也不证明递归自我改进已经实现。论文未经本次核实为同行评审成果，作者明确承认指标、跨领域外推和现实瓶颈可能使结论失准，能力指数也不等于经济生产率。",
+          "analysis": "为什么值得关注：研究给出了可检验的假设，有助于区分“编程更快”与“整个研发链更快”。对开发者和使用者的启示是持续评测长期任务及瓶颈，不能据情景曲线承诺某年的模型能力、产品发布日期或商业回报。",
+          "importance": 3,
+          "importanceReason": "当天新增的系统性研究，但结论依赖模型和参数，低于可直接使用的产品变更。",
+          "tags": [
+            "Anthropic",
+            "递归自我改进",
+            "AECI",
+            "工作论文",
+            "AI研发",
+            "情景分析"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic 12月10日原始研究说明",
+              "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+            },
+            {
+              "title": "原始工作论文：Recursive Self-Improvement and the Pace of AI Progress",
+              "url": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/b9bcaedd0e0a655489624f3f243895a122663926.png?fit=max&fm=webp&q=70&w=2560",
+              "alt": "Anthropic论文不同参数假设下的AECI情景模拟图",
+              "sourceUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+              "caption": "2026年之后的曲线为情景模拟，不是已测能力或预测置信区间。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "llm-2026-12-06",
       "collectionId": "llm",
