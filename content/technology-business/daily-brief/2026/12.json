@@ -2,8 +2,205 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-07T01:09:36.273643Z",
+  "updatedAt": "2026-12-11T01:04:20.262545Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-11",
+      "collectionId": "daily-brief",
+      "date": "2026-12-11",
+      "title": "最新资讯｜2026-12-11",
+      "summary": "美联储加息；Cloudflare开源安全审计；英国前沿AI技术草案；ADK决策模型路由指南；Meta脑信号基础模型。",
+      "analysis": "关注资金成本、可审计的开发流程和可验证的模型边界；区分自愿草案与法律、实验接口与稳定功能、作者评测与临床证据。",
+      "rawText": "# 最新资讯｜2026-12-11\n\n精选5条，按重要程度排序。优先检索12月10日至今新增；补收12月9日尚未归档的重大政策、开源与研究事件，逐条注明原始日期。已读取本栏目近期归档去重，未将转载日或技术指南日期包装为旧产品的新发售日。游戏发布会消息仍在发展，尚无足够已核实且更重要的项目纳入本期，以其他关注领域补足。\n\n## 1. 美联储加息25个基点至4%—4.25%，资金成本继续约束科技估值\n\n**事件／发布日期：2026-12-09｜重要性：5/5**\n\n![美联储公告分享图中的官方徽记](https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg)\n\n*图片出处：[官方标识插图，非本次会议现场。](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)*\n\n美国联邦公开市场委员会12月9日以12比0通过加息25个基点，将联邦基金利率目标区间提高至4%—4.25%；公告对应北京时间12月10日凌晨。实施说明明确新操作指令自美国时间12月10日生效，准备金余额利率升至4.15%。声明称经济增长、生产率和资本投资强劲，通胀仍高于目标；这是一项已作出的政策决定，不能把后续利率预测当作承诺。\n\n为什么值得关注：美元融资成本与折现率直接影响科技企业资本开支、融资和资产估值。市场反应还取决于此前预期及后续通胀、就业数据，不能由一次加息推断股票、汇率的单向走势。\n\n来源：[美联储：12月9日政策声明](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)；[美联储：实施说明](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm)；[新华社：12月10日中文报道](https://www.xinhuanet.com/20261210/8fabfc2f22c64e428ff825dd6ebd250f/c.html)。\n\n## 2. Cloudflare开源新版代码安全审计工具，把编排从提示词移到代码\n\n**事件／发布日期：2026-12-09｜重要性：4/5**\n\n![Cloudflare新版security-audit-skill官方公告插图](https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png)\n\n*图片出处：[官方文章题图，非实测结果截图。](https://blog.cloudflare.com/new-security-audit-skill/)*\n\nCloudflare于12月9日发布新版security-audit-skill，使用脚本规划、拆分、合并审计任务，让模型负责代码审查及独立检查，并支持逐次变更的CI审查。团队将10个仓库回退到真实漏洞修复之前进行自述盲测，一次运行完整找出7个漏洞及第8个漏洞的关键部分，漏掉的2个在未读取的第三方代码中。该次10仓库合计模型花费190美元，是特定实验成本而非固定服务价格；结果和稳定性均属于厂商测试。\n\n为什么值得关注：它提供了可检查覆盖范围、证据与漏洞链的开源工程实践，适合评估如何把智能体审计接入开发流程。发现仍需人工验证，未报出问题不等于代码安全，也不能以自测命中率代替独立评估。\n\n来源：[Cloudflare官方：设计、自测及局限](https://blog.cloudflare.com/new-security-audit-skill/)；[官方代码仓库](https://github.com/cloudflare/security-audit-skill)。\n\n## 3. 英国AISI公布三项前沿AI技术实践初稿，聚焦监控与责任可追溯\n\n**事件／发布日期：2026-12-10｜重要性：4/5**\n\n![英国政府公告配发的内阁办公厅Whitehall门牌资料照片](https://assets.publishing.service.gov.uk/media/5a37da9d40f0b649cfaf7b27/s960_cabinet-office.jpg)\n\n*图片出处：[官方公告资料图，非草案发布活动现场。](https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice)*\n\n英国政府12月10日宣布，AI Security Institute发布首批三项前沿AI技术最佳实践初稿，围绕识别异常并干预、提高研发进展透明度、检查和记录风险。政府称制定过程与Anthropic、Google DeepMind、Meta及OpenAI等机构进行了交流，现面向开发者、政府和专家征求反馈。官方明确这些是自愿讨论文本，不具约束力、不产生新法律义务，不能写成英国已强制执行的新监管规则。\n\n为什么值得关注：治理讨论开始落实到可观察、可记录和可干预的技术做法，可能影响前沿实验室的审计与企业采购要求。实际影响仍取决于后续修订、采纳范围和执行证据；本次技术草案与此前Dumfries House价值原则是不同事件。\n\n来源：[英国政府正式公告](https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice)；[AISI：首批技术最佳实践](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)。\n\n## 4. Google发布ADK决策模型指南，用分类接口缩短智能体路由\n\n**事件／发布日期：2026-12-10｜重要性：3/5**\n\n![Google Cloud ADK决策模型官方示意图](https://storage.googleapis.com/gweb-cloudblog-publish/images/decision-models-in-adk-hero.max-2500x2500.jpg)\n\n*图片出处：[官方机制示意图，不是独立性能评测。](https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk)*\n\nGoogle Cloud在12月10日的技术指南中介绍ADK决策模型分类接口，支持为工单分流、紧急性判定等固定选项任务返回选择与概率，而不必每一步生成长文本。示例使用google.adk.labs.classifiers中的Binary、Choice、ClassifierNode与GeminiDecisionsClassifier；它属于labs实验模块，本条是新指南与测试说明，不将其误写为ADK框架当天首次发布。Google在265个人工标注案例中报告决策模型的准确率与三种LLM近似，中位延迟205毫秒、快14—35倍；这是特定任务和配置下的厂商比较。\n\n为什么值得关注：把确定选项的判断从自由文本推理中拆出，有机会降低多步骤工作流延迟。概率输出仍须针对自身数据校准，实验接口和端到端性能需要另行验证，不能把这组倍数泛化到整条智能体任务。\n\n来源：[Google Cloud：Decision models in ADK](https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk)。\n\n## 5. Meta公开Universal Brain Model，统一五类脑记录，权重限非商业使用\n\n**事件／发布日期：2026-12-09｜重要性：3/5**\n\n![Meta Universal Brain Model官方流程与NeuralBench研究结果概览](https://raw.githubusercontent.com/facebookresearch/universal-brain/main/assets/hero_paper.webp)\n\n*图片出处：[作者研究示意与自测结果；非临床诊断验证。](https://github.com/facebookresearch/universal-brain)*\n\nMeta FAIR于12月9日公开Universal Brain Model代码仓库：以共享编码器处理EEG、MEG、颅内脑电、fMRI和fNIRS，研究使用约11.3万小时公开记录。团队在自己的NeuralBench（74项任务、60个对比模型）报告五类设备分榜领先；这是作者评测，不能等同于临床有效性验证。代码采用MIT许可，权重采用CC BY-NC 4.0；已发布v0.1检查点仅用预训练研究集合的一个子集训练，更新权重与large版仍待推出。\n\n为什么值得关注：跨设备的统一表征及开放教程有助于脑信号研究复现，展示基础模型方法向科研数据扩展。模型卡将临床诊断、个体健康或心理状态判断排除在预定用途之外，商业开发也须先核对权重许可。\n\n来源：[Meta FAIR官方研究介绍](https://aidemos.atmeta.com/universal-brain/blog/)；[官方仓库、版本说明与许可](https://github.com/facebookresearch/universal-brain)；[官方模型卡与使用局限](https://huggingface.co/facebook/universal-brain-base)；[官方首次提交时间核对](https://api.github.com/repos/facebookresearch/universal-brain/commits?per_page=1)。\n\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-11T01:04:20.262545Z，日期Asia/Shanghai。通过GitHub读取协议、catalog、索引与12月近期完整归档去重。综合检索全球英文官方及科技来源、新华社中文报道、开源仓库和研究模型卡，重点覆盖2026-12-10至今，补收12月9日未归档重要事件。实际打开美联储声明与实施说明、新华社、Cloudflare博客、英国政府公告、Meta研究介绍／仓库／模型卡；Google正文访问403，采用搜索引擎已抓取的官方文章片段核对接口与自测数字。图片均来自实际页面或仓库，逐张HTTPS请求200、解码并视觉核对；未包含私人会话或凭据。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-11-fed",
+          "title": "美联储加息25个基点至4%—4.25%，资金成本继续约束科技估值",
+          "category": "财经 / 市场",
+          "eventDate": "2026-12-09",
+          "summary": "美国联邦公开市场委员会12月9日以12比0通过加息25个基点，将联邦基金利率目标区间提高至4%—4.25%；公告对应北京时间12月10日凌晨。实施说明明确新操作指令自美国时间12月10日生效，准备金余额利率升至4.15%。声明称经济增长、生产率和资本投资强劲，通胀仍高于目标；这是一项已作出的政策决定，不能把后续利率预测当作承诺。",
+          "analysis": "为什么值得关注：美元融资成本与折现率直接影响科技企业资本开支、融资和资产估值。市场反应还取决于此前预期及后续通胀、就业数据，不能由一次加息推断股票、汇率的单向走势。",
+          "importance": 5,
+          "importanceReason": "全球融资成本与资产定价的重要政策变化。",
+          "tags": [
+            "美联储",
+            "FOMC",
+            "利率",
+            "科技投资"
+          ],
+          "sources": [
+            {
+              "title": "美联储：12月9日政策声明",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "title": "美联储：实施说明",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            },
+            {
+              "title": "新华社：12月10日中文报道",
+              "url": "https://www.xinhuanet.com/20261210/8fabfc2f22c64e428ff825dd6ebd250f/c.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+              "alt": "美联储公告分享图中的官方徽记",
+              "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+              "caption": "官方标识插图，非本次会议现场。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-11-cloudflare",
+          "title": "Cloudflare开源新版代码安全审计工具，把编排从提示词移到代码",
+          "category": "软件工程 / 安全",
+          "eventDate": "2026-12-09",
+          "summary": "Cloudflare于12月9日发布新版security-audit-skill，使用脚本规划、拆分、合并审计任务，让模型负责代码审查及独立检查，并支持逐次变更的CI审查。团队将10个仓库回退到真实漏洞修复之前进行自述盲测，一次运行完整找出7个漏洞及第8个漏洞的关键部分，漏掉的2个在未读取的第三方代码中。该次10仓库合计模型花费190美元，是特定实验成本而非固定服务价格；结果和稳定性均属于厂商测试。",
+          "analysis": "为什么值得关注：它提供了可检查覆盖范围、证据与漏洞链的开源工程实践，适合评估如何把智能体审计接入开发流程。发现仍需人工验证，未报出问题不等于代码安全，也不能以自测命中率代替独立评估。",
+          "importance": 4,
+          "importanceReason": "直接影响安全开发流程或前沿AI治理框架。",
+          "tags": [
+            "Cloudflare",
+            "security-audit-skill",
+            "开源",
+            "CI",
+            "智能体"
+          ],
+          "sources": [
+            {
+              "title": "Cloudflare官方：设计、自测及局限",
+              "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+            },
+            {
+              "title": "官方代码仓库",
+              "url": "https://github.com/cloudflare/security-audit-skill"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png",
+              "alt": "Cloudflare新版security-audit-skill官方公告插图",
+              "sourceUrl": "https://blog.cloudflare.com/new-security-audit-skill/",
+              "caption": "官方文章题图，非实测结果截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-11-aisi",
+          "title": "英国AISI公布三项前沿AI技术实践初稿，聚焦监控与责任可追溯",
+          "category": "AI / 产业治理",
+          "eventDate": "2026-12-10",
+          "summary": "英国政府12月10日宣布，AI Security Institute发布首批三项前沿AI技术最佳实践初稿，围绕识别异常并干预、提高研发进展透明度、检查和记录风险。政府称制定过程与Anthropic、Google DeepMind、Meta及OpenAI等机构进行了交流，现面向开发者、政府和专家征求反馈。官方明确这些是自愿讨论文本，不具约束力、不产生新法律义务，不能写成英国已强制执行的新监管规则。",
+          "analysis": "为什么值得关注：治理讨论开始落实到可观察、可记录和可干预的技术做法，可能影响前沿实验室的审计与企业采购要求。实际影响仍取决于后续修订、采纳范围和执行证据；本次技术草案与此前Dumfries House价值原则是不同事件。",
+          "importance": 4,
+          "importanceReason": "直接影响安全开发流程或前沿AI治理框架。",
+          "tags": [
+            "AISI",
+            "前沿AI",
+            "风险管理",
+            "透明度",
+            "英国"
+          ],
+          "sources": [
+            {
+              "title": "英国政府正式公告",
+              "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+            },
+            {
+              "title": "AISI：首批技术最佳实践",
+              "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.publishing.service.gov.uk/media/5a37da9d40f0b649cfaf7b27/s960_cabinet-office.jpg",
+              "alt": "英国政府公告配发的内阁办公厅Whitehall门牌资料照片",
+              "sourceUrl": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+              "caption": "官方公告资料图，非草案发布活动现场。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-11-google",
+          "title": "Google发布ADK决策模型指南，用分类接口缩短智能体路由",
+          "category": "AI / 开发工具",
+          "eventDate": "2026-12-10",
+          "summary": "Google Cloud在12月10日的技术指南中介绍ADK决策模型分类接口，支持为工单分流、紧急性判定等固定选项任务返回选择与概率，而不必每一步生成长文本。示例使用google.adk.labs.classifiers中的Binary、Choice、ClassifierNode与GeminiDecisionsClassifier；它属于labs实验模块，本条是新指南与测试说明，不将其误写为ADK框架当天首次发布。Google在265个人工标注案例中报告决策模型的准确率与三种LLM近似，中位延迟205毫秒、快14—35倍；这是特定任务和配置下的厂商比较。",
+          "analysis": "为什么值得关注：把确定选项的判断从自由文本推理中拆出，有机会降低多步骤工作流延迟。概率输出仍须针对自身数据校准，实验接口和端到端性能需要另行验证，不能把这组倍数泛化到整条智能体任务。",
+          "importance": 3,
+          "importanceReason": "可核查的新技术说明或开放研究，对特定开发与研究任务有用。",
+          "tags": [
+            "Google",
+            "ADK",
+            "Gemini Decision 1",
+            "智能体路由",
+            "实验功能"
+          ],
+          "sources": [
+            {
+              "title": "Google Cloud：Decision models in ADK",
+              "url": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/decision-models-in-adk-hero.max-2500x2500.jpg",
+              "alt": "Google Cloud ADK决策模型官方示意图",
+              "sourceUrl": "https://cloud.google.com/blog/topics/developers-practitioners/decision-models-in-adk",
+              "caption": "官方机制示意图，不是独立性能评测。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-11-meta",
+          "title": "Meta公开Universal Brain Model，统一五类脑记录，权重限非商业使用",
+          "category": "AI / 研究与开源",
+          "eventDate": "2026-12-09",
+          "summary": "Meta FAIR于12月9日公开Universal Brain Model代码仓库：以共享编码器处理EEG、MEG、颅内脑电、fMRI和fNIRS，研究使用约11.3万小时公开记录。团队在自己的NeuralBench（74项任务、60个对比模型）报告五类设备分榜领先；这是作者评测，不能等同于临床有效性验证。代码采用MIT许可，权重采用CC BY-NC 4.0；已发布v0.1检查点仅用预训练研究集合的一个子集训练，更新权重与large版仍待推出。",
+          "analysis": "为什么值得关注：跨设备的统一表征及开放教程有助于脑信号研究复现，展示基础模型方法向科研数据扩展。模型卡将临床诊断、个体健康或心理状态判断排除在预定用途之外，商业开发也须先核对权重许可。",
+          "importance": 3,
+          "importanceReason": "可核查的新技术说明或开放研究，对特定开发与研究任务有用。",
+          "tags": [
+            "Meta",
+            "Universal Brain Model",
+            "NeuralBench",
+            "脑信号",
+            "开放权重"
+          ],
+          "sources": [
+            {
+              "title": "Meta FAIR官方研究介绍",
+              "url": "https://aidemos.atmeta.com/universal-brain/blog/"
+            },
+            {
+              "title": "官方仓库、版本说明与许可",
+              "url": "https://github.com/facebookresearch/universal-brain"
+            },
+            {
+              "title": "官方模型卡与使用局限",
+              "url": "https://huggingface.co/facebook/universal-brain-base"
+            },
+            {
+              "title": "官方首次提交时间核对",
+              "url": "https://api.github.com/repos/facebookresearch/universal-brain/commits?per_page=1"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/facebookresearch/universal-brain/main/assets/hero_paper.webp",
+              "alt": "Meta Universal Brain Model官方流程与NeuralBench研究结果概览",
+              "sourceUrl": "https://github.com/facebookresearch/universal-brain",
+              "caption": "作者研究示意与自测结果；非临床诊断验证。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-07",
       "collectionId": "daily-brief",
