@@ -2,8 +2,120 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-12",
-  "updatedAt": "2026-12-06T01:23:06.682574Z",
+  "updatedAt": "2026-12-11T01:21:42.123297Z",
   "briefs": [
+    {
+      "id": "health-2026-12-11",
+      "collectionId": "health",
+      "date": "2026-12-11",
+      "title": "健康｜2026-12-11",
+      "summary": "流感第49周监测继续上升；在研retatrutide头对头Ⅲ期减重结果与停药风险并看；WHO年度疟疾报告提示耐药和持续防控压力。",
+      "analysis": "区分医院哨点比例、厂商顶线随机试验与全球负担估算。疗效、长期维持与安全性须共同考虑，不将研究进展转成用药建议。",
+      "rawText": "# 健康｜2026-12-11\n\n## 今日 Top 3\n\n已与近期归档去重。本期包含12月10日新增监测，以及12月7日、9日尚未归档的重要补充；后两条不包装成过去24小时的新研究。\n\n### 1. 第49周流感样病例占比升至7.0%，哨点流感阳性率继续上升\n\n发布时间：2026-12-10。\n\n中国疾控12月10日公布第49周监测（截至12月6日）：全国哨点医院流感样病例占门急诊总数7.0%；216家多病原监测哨点医院的门急诊流感样病例样本中，流感阳性率39.9%，较上周增加6.6个百分点。住院严重急性呼吸道感染样本的流感阳性率为17.0%；全国流感活动仍被评为中流行水平，以甲型H1N1为主。证据为医院哨点监测，受就诊、采样及地区构成影响，不能把39.9%解释为居民感染率或个人患病概率。\n\n值得关注：这是相较上期第48周的实质新增，冬季呼吸道防护仍有必要；按官方提示做好疫苗接种、通风、手卫生及在人群密集场所的防护。适用于一般公众的风险了解，具体症状不能单凭流行趋势判断病原。\n\n![中国疾控第49周公告中的全国哨点医院流感样病例百分比趋势图](https://www.chinacdc.cn/jksj/jksj04_14275/202612/W020261210449045031836.png)\n\n[图片出处](https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261210_1843521.html)。纵轴为流感样病例占门急诊就诊比例，非人群感染率。\n\n来源：[中国疾控原始第49周监测公告（12月10日）](https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261210_1843521.html)\n\n### 2. retatrutide头对头Ⅲ期减重更大，但不良事件停药也更多\n\n发布时间：2026-12-07。\n\n近7日补充：礼来12月7日公布TRIUMPH-5顶线结果，863名BMI≥35、部分合并2型糖尿病的成人接受随机双盲比较，80周时retatrutide与替尔泊肽组平均体重降幅分别为25.7%和20.3%（总体基线体重120.8公斤）。这是“持续接受治疗且未加用禁止的减重疗法”的疗效估计量，不等于所有患者实际坚持治疗后的效果；因不良事件停药分别为7.9%和3.9%，胃肠道反应常见。证据为厂商披露的人体Ⅲ期随机试验摘要，完整结果尚待医学会议及同行评审，不能由体重降幅直接推断长期心血管获益或停药后维持效果。\n\n值得关注：同一试验中的直接比较比跨研究比较更有参考价值，但可持续治疗、营养运动支持和安全性同样重要。retatrutide仍属在研药，未获FDA批准，厂商亦称未获任何地区监管批准；这不是自行购买或换药依据，也不能外推至普通体重人群。\n\n缺图：公告未提供本试验结果图或受试者实景；网站实验室通用横幅不能代表该试验，不作配图。\n\n来源：[礼来12月7日原始公告：设计、估计量、疗效及不良事件](https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs)｜[FDA：未获批GLP-1类产品及retatrutide监管状态（背景核验）](https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss)\n\n### 3. WHO新疟疾报告：2025年负担仍重，耐药与资金缺口阻碍进展\n\n发布时间：2026-12-09。\n\n近7日补充：WHO于12月9日发布《2026年世界疟疾报告》，以80个疟疾流行国家和地区上报的2025年资料等作评估，估计全球当年有2.87亿病例、63.4万死亡，死亡者约73%为5岁以下儿童。WHO同时指出，非洲已有10国确认或疑似出现青蒿素部分耐药，较上期8国增加；这不是所有治疗均失效。证据为全球监测和负担估算报告，受漏报及模型假设影响，不是2026年实时确诊总数，也不能据此推定中国本地传播。\n\n值得关注：疟疾防控需持续监测、因地制宜配置蚊帐、疫苗和诊疗资源；药物与杀虫剂耐药使单一措施更难奏效。对普通读者主要是公共卫生背景，对前往流行地区者则提示提前获取旅行医学防护信息，不能按报告自行选药。\n\n![WHO《2026年世界疟疾报告》官方封面](https://cdn.who.int/media/images/default-source/products/global-reports/world-malaria-report/2026/wmr2026-cover.tmb-144v.png?sfvrsn=65701f2b_1)\n\n[图片出处](https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026)。报告发布于2026年12月9日，主要反映2025年数据。\n\n来源：[WHO原始报告入口：资料范围和发布时间](https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026)｜[WHO原始新闻稿：负担、儿童死亡及耐药变化](https://www.who.int/singapore/news/detail-global/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows)\n\n以上为新闻与一般健康科普，不提供个人诊断、处方或个性化治疗。\n",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "生成于2026-12-11T01:21:42.123297Z；Asia/Shanghai日期2026-12-11。先读取归档协议、catalog、健康索引及近期月文件，核对12月1—6日和11月相关主题去重。检索过去24小时国内外医学、健康、减重消息，补充12月4—10日窗口。原始核验：中国疾控12月10日第49周全文（公开HTTP实际读取）、礼来12月7日TRIUMPH-5公告、FDA现行药物安全页、WHO12月9日报告及新闻稿。12月7日头对头试验与11月已收录的其他retatrutide试验不同；排除仅在12月10日再报道的旧限时进食试验。两张图片从对应官方页面提取，HTTPS请求200、图片类型及内容核验；缺图条目明确原因。不读取或写入个人健康资料。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-12-11-respiratory-week49",
+          "title": "第49周流感样病例占比升至7.0%，哨点流感阳性率继续上升",
+          "category": "健康",
+          "eventDate": "2026-12-10",
+          "summary": "中国疾控12月10日公布第49周监测（截至12月6日）：全国哨点医院流感样病例占门急诊总数7.0%；216家多病原监测哨点医院的门急诊流感样病例样本中，流感阳性率39.9%，较上周增加6.6个百分点。住院严重急性呼吸道感染样本的流感阳性率为17.0%；全国流感活动仍被评为中流行水平，以甲型H1N1为主。证据为医院哨点监测，受就诊、采样及地区构成影响，不能把39.9%解释为居民感染率或个人患病概率。",
+          "analysis": "值得关注：这是相较上期第48周的实质新增，冬季呼吸道防护仍有必要；按官方提示做好疫苗接种、通风、手卫生及在人群密集场所的防护。适用于一般公众的风险了解，具体症状不能单凭流行趋势判断病原。",
+          "importance": 4,
+          "importanceReason": "官方连续监测且与日常感染风险直接相关。",
+          "tags": [
+            "流感",
+            "H1N1",
+            "呼吸道感染",
+            "哨点监测",
+            "中国疾控"
+          ],
+          "sources": [
+            {
+              "title": "中国疾控原始第49周监测公告（12月10日）",
+              "url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261210_1843521.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/W020261210449045031836.png",
+              "alt": "中国疾控第49周公告中的全国哨点医院流感样病例百分比趋势图",
+              "sourceUrl": "https://www.chinacdc.cn/jksj/jksj04_14275/202612/t20261210_1843521.html",
+              "caption": "纵轴为流感样病例占门急诊就诊比例，非人群感染率。"
+            }
+          ]
+        },
+        {
+          "id": "health-2026-12-11-retatrutide-triumph5",
+          "title": "retatrutide头对头Ⅲ期减重更大，但不良事件停药也更多",
+          "category": "减重",
+          "eventDate": "2026-12-07",
+          "summary": "近7日补充：礼来12月7日公布TRIUMPH-5顶线结果，863名BMI≥35、部分合并2型糖尿病的成人接受随机双盲比较，80周时retatrutide与替尔泊肽组平均体重降幅分别为25.7%和20.3%（总体基线体重120.8公斤）。这是“持续接受治疗且未加用禁止的减重疗法”的疗效估计量，不等于所有患者实际坚持治疗后的效果；因不良事件停药分别为7.9%和3.9%，胃肠道反应常见。证据为厂商披露的人体Ⅲ期随机试验摘要，完整结果尚待医学会议及同行评审，不能由体重降幅直接推断长期心血管获益或停药后维持效果。",
+          "analysis": "值得关注：同一试验中的直接比较比跨研究比较更有参考价值，但可持续治疗、营养运动支持和安全性同样重要。retatrutide仍属在研药，未获FDA批准，厂商亦称未获任何地区监管批准；这不是自行购买或换药依据，也不能外推至普通体重人群。",
+          "importance": 4,
+          "importanceReason": "较大规模直接比较提供重要减重开发信号，但尚无完整同行评审结果。",
+          "tags": [
+            "肥胖",
+            "retatrutide",
+            "替尔泊肽",
+            "TRIUMPH-5",
+            "随机试验",
+            "药物安全"
+          ],
+          "sources": [
+            {
+              "title": "礼来12月7日原始公告：设计、估计量、疗效及不良事件",
+              "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+            },
+            {
+              "title": "FDA：未获批GLP-1类产品及retatrutide监管状态（背景核验）",
+              "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+            }
+          ],
+          "images": [],
+          "imageNote": "公告未提供本试验结果图或受试者实景；网站实验室通用横幅不能代表该试验，不作配图。"
+        },
+        {
+          "id": "health-2026-12-11-who-malaria-report2026",
+          "title": "WHO新疟疾报告：2025年负担仍重，耐药与资金缺口阻碍进展",
+          "category": "医学",
+          "eventDate": "2026-12-09",
+          "summary": "近7日补充：WHO于12月9日发布《2026年世界疟疾报告》，以80个疟疾流行国家和地区上报的2025年资料等作评估，估计全球当年有2.87亿病例、63.4万死亡，死亡者约73%为5岁以下儿童。WHO同时指出，非洲已有10国确认或疑似出现青蒿素部分耐药，较上期8国增加；这不是所有治疗均失效。证据为全球监测和负担估算报告，受漏报及模型假设影响，不是2026年实时确诊总数，也不能据此推定中国本地传播。",
+          "analysis": "值得关注：疟疾防控需持续监测、因地制宜配置蚊帐、疫苗和诊疗资源；药物与杀虫剂耐药使单一措施更难奏效。对普通读者主要是公共卫生背景，对前往流行地区者则提示提前获取旅行医学防护信息，不能按报告自行选药。",
+          "importance": 4,
+          "importanceReason": "权威全球年度评估揭示重要疾病负担及耐药变化，需注明估算局限。",
+          "tags": [
+            "WHO",
+            "疟疾",
+            "耐药",
+            "公共卫生",
+            "儿童健康",
+            "全球健康"
+          ],
+          "sources": [
+            {
+              "title": "WHO原始报告入口：资料范围和发布时间",
+              "url": "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026"
+            },
+            {
+              "title": "WHO原始新闻稿：负担、儿童死亡及耐药变化",
+              "url": "https://www.who.int/singapore/news/detail-global/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cdn.who.int/media/images/default-source/products/global-reports/world-malaria-report/2026/wmr2026-cover.tmb-144v.png?sfvrsn=65701f2b_1",
+              "alt": "WHO《2026年世界疟疾报告》官方封面",
+              "sourceUrl": "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026",
+              "caption": "报告发布于2026年12月9日，主要反映2025年数据。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "health-2026-12-06",
       "collectionId": "health",
