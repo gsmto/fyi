@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "collectionId": "daily-brief",
-  "updatedAt": "2026-12-11T01:04:20.262545Z",
+  "updatedAt": "2026-12-12T01:04:55.090229Z",
   "shards": [
     {
       "month": "2026-12",
       "path": "2026/12.json",
-      "briefCount": 8,
-      "itemCount": 40,
-      "updatedAt": "2026-12-11T01:04:20.262545Z"
+      "briefCount": 9,
+      "itemCount": 45,
+      "updatedAt": "2026-12-12T01:04:55.090229Z"
     },
     {
       "month": "2026-11",
