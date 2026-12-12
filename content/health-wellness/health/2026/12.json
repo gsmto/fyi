@@ -2,8 +2,125 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-12",
-  "updatedAt": "2026-12-11T01:21:42.123297Z",
+  "updatedAt": "2026-12-12T01:21:41.872214Z",
   "briefs": [
+    {
+      "id": "health-2026-12-12",
+      "collectionId": "health",
+      "date": "2026-12-12",
+      "title": "健康｜2026-12-12",
+      "summary": "本期精选3条：WHO卫生筹资新报告、中国成人肥胖框架研究，以及司美格鲁肽长新冠试验登记更新；后两者分别是观察性研究和尚无结果的试验计划。",
+      "analysis": "统计差异不是个人诊断，观察性分类研究不是减重方案，试验启动更不是药物疗效已经证实。体重管理须同时考虑长期健康、营养、活动、可持续性与安全。",
+      "rawText": "# 健康｜2026-12-12\n\n## 今日 Top 3\n\n已读取近期归档去重。优先最近24小时新增，补充近7日未收录的12月7日原始研究；按重要性排序。\n\n### 1. WHO新报告：政府卫生筹资差距扩大，家庭自付压力仍重\n\n**发布时间／研究时间：** 2026-12-11；主要数据年份为2024年。\n\nWHO于12月11日发布全球卫生筹资报告摘要：按报告美元口径，2024年高收入国家政府人均卫生支出平均2814美元，低收入国家仅9美元，相差超过300倍。低收入国家家庭自付约占医疗费用的一半，高收入国家约为五分之一。证据为跨国卫生支出统计与政策评估，受数据完整性、核算可比性和时间滞后限制，不能把支出倍数当作疗效或服务质量倍数。\n\n为什么值得关注及适用范围：新技术能否转化为健康收益，还取决于基层服务、公共筹资与费用保护。适用于理解全球公共卫生和就医负担的结构性风险，不能直接换算个人医疗账单或中国医保待遇。\n\n**证据类型：**WHO跨国卫生筹资统计与政策报告；非临床试验。**重要性：4/5。**权威新报告揭示服务可及性与家庭财务保护的重要缺口。\n\n![WHO《全球卫生筹资状况2026》执行摘要官方封面](https://www.who.int/images/default-source/departments/health-financing/es-sohf.tmb-479v.png?Culture=en&sfvrsn=c3511faa_1)\n\n[图片出处](https://www.who.int/publications/m/item/state-of-health-financing-globally-2026---executive-summary)。官方页面所载执行摘要封面，标注Conference copy；报告主要比较2024年及此前支出。\n\n来源：[WHO原始新闻稿：数据口径与结论](https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report)｜[WHO报告执行摘要及下载](https://www.who.int/publications/m/item/state-of-health-financing-globally-2026---executive-summary)。\n\n### 2. 中国成人新分析：肥胖评估不宜只看BMI，诊断阈值也很关键\n\n**发布时间／研究时间：** 2026-12-07发表；使用2018—2019年监测资料（近7日补充）。\n\n《Diabetology & Metabolic Syndrome》发表同行评审接收稿，分析全国慢性病及危险因素监测中166958名资料完整、年龄≥20岁的成人。研究对《柳叶刀》委员会框架作操作性适配：采用WHO体测阈值时，“临床肥胖”加权比例为13.0%，改用中国阈值为25.9%；这里还结合脂肪过多与相关器官功能或日常活动受限，不能与单纯BMI肥胖率直接比较。证据是横断面观察性分析，受缺失资料、定义适配及腰围指标重叠影响；这是旧资料的新分析，非2026年实时患病率，腰围筛查价值仍待前瞻验证。\n\n为什么值得关注及适用范围：体重管理应兼顾腰围、代谢与身体功能，长期健康、营养和可持续活动比单纯追求降秤更重要。研究提示评估维度值得完善，并非已经替代中国诊断规范，也不能用单个阈值自行确诊或决定用药。\n\n**证据类型：**同行评审接收稿；全国代表性调查的横断面二次分析，非随机试验。**重要性：4/5。**大样本中国资料直接关联肥胖评估，但结果高度依赖阈值与操作定义。\n\n缺图：当前接收稿网页未提供本研究可核实的图表图片直链；不以期刊封面、相关论文图或减重宣传图替代。\n\n来源：[原始论文：方法、样本、阈值与结果](https://link.springer.com/article/10.1186/s13098-026-02373-z)。\n\n### 3. 司美格鲁肽长新冠试验更新登记，尚无疗效结果\n\n**发布时间／研究时间：** 合作公告2026-12-10；ClinicalTrials.gov登记更新发布2026-12-11。\n\nNIAID的Tame-LC（NCT07958028）登记于12月11日更新：计划纳入774名12—70岁长新冠患者，随机接受司美格鲁肽或安慰剂治疗6个月，评估生活质量、疲劳及认知等结局。登记仍列为“尚未招募”，预计12月28日开始，未发布结果；这些均是计划人数和日期，不是已完成试验。证据类型为Ⅱb期随机盲法试验方案与合作公告，不能由机制推测或个案感受宣称有效；美国长新冠治疗适应证尚未获批。\n\n为什么值得关注及适用范围：它把GLP-1的潜在新用途交给对照试验检验，关键要等待症状获益和不良事件的共同结果。只适用于跟进研究，不构成自行使用减重药治疗长新冠、换药或停药的依据。\n\n**证据类型：**ClinicalTrials.gov前瞻性试验登记更新与厂商合作公告；尚无结果。**重要性：3/5。**较大规模对照试验对应未满足临床需求，但当前仅为方案进展。\n\n缺图：登记没有研究结果图，公告亦未提供该试验专属现场图；不用药企标识或无关药物照片暗示疗效。\n\n来源：[NIAID提交的ClinicalTrials.gov原始登记](https://clinicaltrials.gov/study/NCT07958028)｜[ClinicalTrials.gov官方API：状态、设计及更新日期](https://clinicaltrials.gov/api/v2/studies/NCT07958028)｜[Novo原始合作公告（PR Newswire发布）](https://www.prnewswire.com/news-releases/the-national-institutes-of-health-nih-to-study-novos-semaglutide-as-potential-treatment-for-long-covid-302962530.html)｜[美国CDC：长新冠与尚无获批治疗的背景核验](https://www.cdc.gov/long-covid/about/index.html)。\n\n以上为新闻与一般健康科普，不提供个人诊断、处方或个性化治疗。\n",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "真实生成时间：2026-12-12T01:21:41.872214Z；日期Asia/Shanghai。经GitHub连接读取归档协议、catalog、健康索引及2026年10—12月历史去重。检索重点覆盖2026-12-11至12-12，补充12-06至12-12未收录重要事件；综合国内外医学、营养、睡眠、体重管理与公共健康线索。实际核对WHO12月11日新闻稿及报告摘要、12月7日原始期刊接收稿、ClinicalTrials.gov官方API的12月11日登记更新、Novo原始合作公告与CDC背景说明。登记网页遇验证页，改用官方API实际读取状态、设计、预计招募774人和hasResults=false；未将方案写成结果。WHO配图从对应官方页提取，HTTPS GET为200，图片解码及封面内容已核验；另两条未获得合适可用专属图片并注明原因。不读取或写入个人健康信息。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-12-12-who-health-financing",
+          "title": "WHO新报告：政府卫生筹资差距扩大，家庭自付压力仍重",
+          "category": "健康",
+          "eventDate": "2026-12-11；主要数据年份为2024年",
+          "summary": "WHO于12月11日发布全球卫生筹资报告摘要：按报告美元口径，2024年高收入国家政府人均卫生支出平均2814美元，低收入国家仅9美元，相差超过300倍。低收入国家家庭自付约占医疗费用的一半，高收入国家约为五分之一。证据为跨国卫生支出统计与政策评估，受数据完整性、核算可比性和时间滞后限制，不能把支出倍数当作疗效或服务质量倍数。",
+          "analysis": "为什么值得关注及适用范围：新技术能否转化为健康收益，还取决于基层服务、公共筹资与费用保护。适用于理解全球公共卫生和就医负担的结构性风险，不能直接换算个人医疗账单或中国医保待遇。",
+          "evidenceType": "WHO跨国卫生筹资统计与政策报告；非临床试验",
+          "importance": 4,
+          "importanceReason": "权威新报告揭示服务可及性与家庭财务保护的重要缺口。",
+          "tags": [
+            "WHO",
+            "全民健康覆盖",
+            "卫生筹资",
+            "医疗自付",
+            "公共卫生"
+          ],
+          "sources": [
+            {
+              "title": "WHO原始新闻稿：数据口径与结论",
+              "url": "https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report"
+            },
+            {
+              "title": "WHO报告执行摘要及下载",
+              "url": "https://www.who.int/publications/m/item/state-of-health-financing-globally-2026---executive-summary"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.who.int/images/default-source/departments/health-financing/es-sohf.tmb-479v.png?Culture=en&sfvrsn=c3511faa_1",
+              "alt": "WHO《全球卫生筹资状况2026》执行摘要官方封面",
+              "sourceUrl": "https://www.who.int/publications/m/item/state-of-health-financing-globally-2026---executive-summary",
+              "caption": "官方页面所载执行摘要封面，标注Conference copy；报告主要比较2024年及此前支出。"
+            }
+          ]
+        },
+        {
+          "id": "health-2026-12-12-china-clinical-obesity",
+          "title": "中国成人新分析：肥胖评估不宜只看BMI，诊断阈值也很关键",
+          "category": "减重",
+          "eventDate": "2026-12-07发表；使用2018—2019年监测资料（近7日补充）",
+          "summary": "《Diabetology & Metabolic Syndrome》发表同行评审接收稿，分析全国慢性病及危险因素监测中166958名资料完整、年龄≥20岁的成人。研究对《柳叶刀》委员会框架作操作性适配：采用WHO体测阈值时，“临床肥胖”加权比例为13.0%，改用中国阈值为25.9%；这里还结合脂肪过多与相关器官功能或日常活动受限，不能与单纯BMI肥胖率直接比较。证据是横断面观察性分析，受缺失资料、定义适配及腰围指标重叠影响；这是旧资料的新分析，非2026年实时患病率，腰围筛查价值仍待前瞻验证。",
+          "analysis": "为什么值得关注及适用范围：体重管理应兼顾腰围、代谢与身体功能，长期健康、营养和可持续活动比单纯追求降秤更重要。研究提示评估维度值得完善，并非已经替代中国诊断规范，也不能用单个阈值自行确诊或决定用药。",
+          "evidenceType": "同行评审接收稿；全国代表性调查的横断面二次分析，非随机试验",
+          "importance": 4,
+          "importanceReason": "大样本中国资料直接关联肥胖评估，但结果高度依赖阈值与操作定义。",
+          "tags": [
+            "中国成人",
+            "肥胖",
+            "BMI",
+            "腰围",
+            "代谢健康",
+            "横断面研究"
+          ],
+          "sources": [
+            {
+              "title": "原始论文：方法、样本、阈值与结果",
+              "url": "https://link.springer.com/article/10.1186/s13098-026-02373-z"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：当前接收稿网页未提供本研究可核实的图表图片直链；不以期刊封面、相关论文图或减重宣传图替代。"
+        },
+        {
+          "id": "health-2026-12-12-tame-lc-trial-update",
+          "title": "司美格鲁肽长新冠试验更新登记，尚无疗效结果",
+          "category": "医学",
+          "eventDate": "合作公告2026-12-10；ClinicalTrials.gov登记更新发布2026-12-11",
+          "summary": "NIAID的Tame-LC（NCT07958028）登记于12月11日更新：计划纳入774名12—70岁长新冠患者，随机接受司美格鲁肽或安慰剂治疗6个月，评估生活质量、疲劳及认知等结局。登记仍列为“尚未招募”，预计12月28日开始，未发布结果；这些均是计划人数和日期，不是已完成试验。证据类型为Ⅱb期随机盲法试验方案与合作公告，不能由机制推测或个案感受宣称有效；美国长新冠治疗适应证尚未获批。",
+          "analysis": "为什么值得关注及适用范围：它把GLP-1的潜在新用途交给对照试验检验，关键要等待症状获益和不良事件的共同结果。只适用于跟进研究，不构成自行使用减重药治疗长新冠、换药或停药的依据。",
+          "evidenceType": "ClinicalTrials.gov前瞻性试验登记更新与厂商合作公告；尚无结果",
+          "importance": 3,
+          "importanceReason": "较大规模对照试验对应未满足临床需求，但当前仅为方案进展。",
+          "tags": [
+            "长新冠",
+            "司美格鲁肽",
+            "GLP-1",
+            "Tame-LC",
+            "试验登记",
+            "药物安全"
+          ],
+          "sources": [
+            {
+              "title": "NIAID提交的ClinicalTrials.gov原始登记",
+              "url": "https://clinicaltrials.gov/study/NCT07958028"
+            },
+            {
+              "title": "ClinicalTrials.gov官方API：状态、设计及更新日期",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07958028"
+            },
+            {
+              "title": "Novo原始合作公告（PR Newswire发布）",
+              "url": "https://www.prnewswire.com/news-releases/the-national-institutes-of-health-nih-to-study-novos-semaglutide-as-potential-treatment-for-long-covid-302962530.html"
+            },
+            {
+              "title": "美国CDC：长新冠与尚无获批治疗的背景核验",
+              "url": "https://www.cdc.gov/long-covid/about/index.html"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：登记没有研究结果图，公告亦未提供该试验专属现场图；不用药企标识或无关药物照片暗示疗效。"
+        }
+      ]
+    },
     {
       "id": "health-2026-12-11",
       "collectionId": "health",
