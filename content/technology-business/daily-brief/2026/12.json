@@ -2,8 +2,183 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-12T01:04:55.090229Z",
+  "updatedAt": "2026-12-13T01:09:20Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-13",
+      "collectionId": "daily-brief",
+      "date": "2026-12-13",
+      "title": "最新资讯｜2026-12-13",
+      "summary": "纳指100公布完整年度换仓；Copilot程序化调用公开预览；Claude Duet结束研究预览；Google Play扩展PC独立游戏；AI递归自改进工作论文讨论加速与瓶颈。",
+      "analysis": "智能体的主动执行与工具编排同时走向产品化，真正落地仍取决于权限、可靠性和成本。指数变化、商店授权与研究情景分别核对适用边界，不将预注册、未来开放和模型外推写成当前既成事实。",
+      "rawText": "# 最新资讯｜2026-12-13\n\n过去24小时可确认的重要新增有限。本期精选5条，收录12月11日美国时间公布的纳指年度名单，并补充12月10—11日尚未归档的产品、开发工具、游戏与研究进展；均明确事件日期，不把补充内容包装成今日发布。\n\n## 1．纳指100年度换仓：CoreWeave移出，12月21日生效\n\n事件／发布日期：2026-12-11。\n\n纳斯达克12月11日美国时间公布年度调整：Anthropic、通用汽车、希尔顿、金佰利和Medline加入；CoreWeave、Alnylam、DexCom、Microchip和Old Dominion移出，12月21日开盘前生效。Anthropic的快速纳入已在12月3日预告，本次新增信息是完整年度进出名单，不能当作今天首次官宣。\n\n为什么值得关注：跟踪纳指100的产品将调整持仓，科技与AI相关敞口也会变化，这是规则性配置变化的影响判断。纳入或移出本身不能证明企业基本面改善、恶化，也不保证短期股价方向。\n\n缺图：官方公告未提供与本次完整换仓名单对应的可用事件图，仅见标识等通用素材，不以无关行情图代替。\n\n来源：[Nasdaq：年度调整正式公告](https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr)。\n\n## 2．Copilot加入程序化工具调用，减少智能体往返\n\n事件／发布日期：2026-12-10。\n\n补充12月10日发布、尚未归档的重要更新：GitHub Copilot的程序化工具调用进入公开预览，默认关闭，覆盖CLI、应用、VS Code和SDK。模型可用短JavaScript程序串联依赖调用、循环和筛选，通过run_program只返回最终结果；运行环境不能绕过现有工具直接访问文件、网络或Shell，每次工具操作仍受既有权限、钩子和沙箱约束。所有Copilot套餐可选择启用，企业账号还受组织政策控制；SDK需2.0.11或以上。\n\n为什么值得关注：适合批量查仓库、聚合API结果等多步骤开发任务，可尝试减少上下文噪声和模型往返。实际节省多少延迟与token仍要按工作负载测量，不能据厂商描述承诺固定收益。\n\n缺图：该功能官方发布日志为文字说明，未检得展示run_program流程的可用官方配图，不用其他Copilot产品截图混代。\n\n来源：[GitHub官方发布日志](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/)｜[Microsoft Copilot SDK官方代码仓库](https://github.com/microsoft/copilot-sdk)。\n\n## 3．Claude Duet结束研究预览，Team默认开放仍需等到17日\n\n事件／发布日期：2026-12-10。\n\n补充12月10日官方发布、12月11日中文报道：主动式智能体Claude Duet取消等候名单，可检查连接的邮箱、日历并推进任务，支持iOS、Android、Mac和网页。Pro、Max、Ultra用户在支持地区可用；欧洲经济区、英国和瑞士暂不开放。Team计划12月17日默认开启，所有者可提前打开或保持关闭，不能把“订阅支持”理解成所有团队已自动开通。\n\n为什么值得关注：个人助手正从被动问答走向主动执行，团队采用时要审视连接权限和任务审阅方式。官方称重要操作通常会先询问，但已排程任务等存在例外，不能将其理解为每次操作都会再次确认。\n\n![Claude Duet手机晨间简报官方界面](https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png)\n\n[图片出处](https://claude.com/changelog/claude-duet-out-of-research-preview)。官方产品示意，非实际用户数据。\n\n来源：[Claude官方发布日志](https://claude.com/changelog/claude-duet-out-of-research-preview)｜[IT之家：12月11日中文报道](https://www.ithome.com/1/040/203.htm)。\n\n## 4．Dispatch与REPLACED登陆Google Play，PC独立游戏扩展跨屏渠道\n\n事件／发布日期：2026-12-11。\n\nGoogle 12月11日公告确认，Dispatch与REPLACED已在Play上线，可试玩和购买；OKU、Fabledom、over the hill等则只是开放2027年上线预注册，不能一并写成已发售。平台称这批作品面向Googlebook、Android手机和平板及Windows PC优化，支持云存档与Buy Once, Play Anywhere跨屏购买。具体地区与设备支持应以各自商店页面为准，这也不表示Steam等其他商店购买的授权互通。\n\n为什么值得关注：PC独立游戏获得新的多设备发行入口。对开发团队而言，跨屏输入适配、存档兼容和购买权益验证，可能比简单移植更值得提前测试；这是实践层面的推断。\n\n![Google Play本批独立游戏官方组合图](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-1440x810.png)\n\n[图片出处](https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/)。图中同时包含已上线及2027年预注册作品，发售状态以正文区分。\n\n来源：[Google官方：独立游戏与跨屏发行公告](https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/)｜[Dispatch官方Google Play页面](https://play.google.com/store/apps/details?id=com.adhoc.dispatch)。\n\n## 5．AI会否持续加速？新工作论文把研发反馈与瓶颈放进同一模型\n\n事件／发布日期：2026-12-10。\n\n补充12月10日Anthropic研究团队发布的工作论文：作者用经济模型讨论递归自我改进，将研究人力与算力、创意越来越难找、AI自动化研发及最难任务的瓶颈共同纳入分析。模型展示多组与历史能力数据相容、但未来路径差异显著的情景；这属于模型与情景研究，不能当作独立实证结论或已实现的自主自我升级。论文为工作论文，未见同行评审声明，指标、参数及从编码数学外推其他领域均有局限。\n\n为什么值得关注：为开发者和企业规划“AI能力快速变化”提供可检验的假设，而不是只看排行榜。图中情景占比并非事件发生概率，基准能力加速也不等于企业生产率会同步提升；长期投入应同时观察真实任务完成率和成本。\n\n![AI能力AECI在不同参数情景下的模拟路径](https://assets.claude.com/b9bcaedd0e0a655489624f3f243895a122663926.png?fit=max&fm=webp&q=70&w=2560)\n\n[图片出处](https://www.anthropic.com/research/acceleration-in-ai-capabilities)。未来曲线为情景模拟；色带为所选案例范围，不是概率置信区间。\n\n来源：[原始工作论文：Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04)｜[作者研究说明与局限](https://www.anthropic.com/research/acceleration-in-ai-capabilities)。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "真实生成时间：2026-12-13T01:09:20Z；报告日期采用Asia/Shanghai 2026-12-13。经GitHub读取ARCHIVING、catalog、index、月schema和2026年9—12月归档去重；检索近24小时并补充12月10—11日未收录事件。综合英文官方公告、中文IT之家、Microsoft Copilot SDK仓库及原始工作论文；关键状态以官方原文为准，特别区分Team 12月17日默认开启、游戏2027年预注册、Anthropic纳指纳入已在12月3日预告。三张图片实际HTTPS GET成功并解码、目视核对，另两条说明无合适事件图。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-13-nasdaq-reconstitution",
+          "title": "纳指100年度换仓：CoreWeave移出，12月21日生效",
+          "category": "财经与市场",
+          "eventDate": "2026-12-11",
+          "summary": "纳斯达克12月11日美国时间公布年度调整：Anthropic、通用汽车、希尔顿、金佰利和Medline加入；CoreWeave、Alnylam、DexCom、Microchip和Old Dominion移出，12月21日开盘前生效。Anthropic的快速纳入已在12月3日预告，本次新增信息是完整年度进出名单，不能当作今天首次官宣。",
+          "analysis": "为什么值得关注：跟踪纳指100的产品将调整持仓，科技与AI相关敞口也会变化，这是规则性配置变化的影响判断。纳入或移出本身不能证明企业基本面改善、恶化，也不保证短期股价方向。",
+          "importance": 4,
+          "importanceReason": "大型全球指数的正式成分调整，直接影响相关投资产品持仓。",
+          "tags": [
+            "纳斯达克100",
+            "指数调整",
+            "CoreWeave",
+            "Anthropic"
+          ],
+          "sources": [
+            {
+              "title": "Nasdaq：年度调整正式公告",
+              "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：官方公告未提供与本次完整换仓名单对应的可用事件图，仅见标识等通用素材，不以无关行情图代替。"
+        },
+        {
+          "id": "daily-brief-2026-12-13-copilot-programmatic-tools",
+          "title": "Copilot加入程序化工具调用，减少智能体往返",
+          "category": "软件工程与开发工具",
+          "eventDate": "2026-12-10",
+          "summary": "补充12月10日发布、尚未归档的重要更新：GitHub Copilot的程序化工具调用进入公开预览，默认关闭，覆盖CLI、应用、VS Code和SDK。模型可用短JavaScript程序串联依赖调用、循环和筛选，通过run_program只返回最终结果；运行环境不能绕过现有工具直接访问文件、网络或Shell，每次工具操作仍受既有权限、钩子和沙箱约束。所有Copilot套餐可选择启用，企业账号还受组织政策控制；SDK需2.0.11或以上。",
+          "analysis": "为什么值得关注：适合批量查仓库、聚合API结果等多步骤开发任务，可尝试减少上下文噪声和模型往返。实际节省多少延迟与token仍要按工作负载测量，不能据厂商描述承诺固定收益。",
+          "importance": 4,
+          "importanceReason": "直接改变工具编排方式，有明确版本、开关和开发实践价值。",
+          "tags": [
+            "GitHub Copilot",
+            "JavaScript",
+            "智能体",
+            "Copilot SDK",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "GitHub官方发布日志",
+              "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+            },
+            {
+              "title": "Microsoft Copilot SDK官方代码仓库",
+              "url": "https://github.com/microsoft/copilot-sdk"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：该功能官方发布日志为文字说明，未检得展示run_program流程的可用官方配图，不用其他Copilot产品截图混代。"
+        },
+        {
+          "id": "daily-brief-2026-12-13-claude-duet-release",
+          "title": "Claude Duet结束研究预览，Team默认开放仍需等到17日",
+          "category": "AI与智能体",
+          "eventDate": "2026-12-10",
+          "summary": "补充12月10日官方发布、12月11日中文报道：主动式智能体Claude Duet取消等候名单，可检查连接的邮箱、日历并推进任务，支持iOS、Android、Mac和网页。Pro、Max、Ultra用户在支持地区可用；欧洲经济区、英国和瑞士暂不开放。Team计划12月17日默认开启，所有者可提前打开或保持关闭，不能把“订阅支持”理解成所有团队已自动开通。",
+          "analysis": "为什么值得关注：个人助手正从被动问答走向主动执行，团队采用时要审视连接权限和任务审阅方式。官方称重要操作通常会先询问，但已排程任务等存在例外，不能将其理解为每次操作都会再次确认。",
+          "importance": 4,
+          "importanceReason": "主动智能体进入更广订阅可用阶段，账号和地区边界影响实际使用。",
+          "tags": [
+            "Anthropic",
+            "Claude Duet",
+            "主动智能体",
+            "团队协作"
+          ],
+          "sources": [
+            {
+              "title": "Claude官方发布日志",
+              "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+            },
+            {
+              "title": "IT之家：12月11日中文报道",
+              "url": "https://www.ithome.com/1/040/203.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png",
+              "alt": "Claude Duet手机晨间简报官方界面",
+              "sourceUrl": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+              "caption": "官方产品示意，非实际用户数据。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-13-google-play-indie",
+          "title": "Dispatch与REPLACED登陆Google Play，PC独立游戏扩展跨屏渠道",
+          "category": "游戏与平台",
+          "eventDate": "2026-12-11",
+          "summary": "Google 12月11日公告确认，Dispatch与REPLACED已在Play上线，可试玩和购买；OKU、Fabledom、over the hill等则只是开放2027年上线预注册，不能一并写成已发售。平台称这批作品面向Googlebook、Android手机和平板及Windows PC优化，支持云存档与Buy Once, Play Anywhere跨屏购买。具体地区与设备支持应以各自商店页面为准，这也不表示Steam等其他商店购买的授权互通。",
+          "analysis": "为什么值得关注：PC独立游戏获得新的多设备发行入口。对开发团队而言，跨屏输入适配、存档兼容和购买权益验证，可能比简单移植更值得提前测试；这是实践层面的推断。",
+          "importance": 3,
+          "importanceReason": "多款成熟独立作品扩大发行渠道，并有已上线与未来预注册的明确区别。",
+          "tags": [
+            "Google Play",
+            "Googlebook",
+            "PC",
+            "Android",
+            "Dispatch",
+            "REPLACED",
+            "独立游戏"
+          ],
+          "sources": [
+            {
+              "title": "Google官方：独立游戏与跨屏发行公告",
+              "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/"
+            },
+            {
+              "title": "Dispatch官方Google Play页面",
+              "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-1440x810.png",
+              "alt": "Google Play本批独立游戏官方组合图",
+              "sourceUrl": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+              "caption": "图中同时包含已上线及2027年预注册作品，发售状态以正文区分。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-13-rsi-working-paper",
+          "title": "AI会否持续加速？新工作论文把研发反馈与瓶颈放进同一模型",
+          "category": "研究与趋势",
+          "eventDate": "2026-12-10",
+          "summary": "补充12月10日Anthropic研究团队发布的工作论文：作者用经济模型讨论递归自我改进，将研究人力与算力、创意越来越难找、AI自动化研发及最难任务的瓶颈共同纳入分析。模型展示多组与历史能力数据相容、但未来路径差异显著的情景；这属于模型与情景研究，不能当作独立实证结论或已实现的自主自我升级。论文为工作论文，未见同行评审声明，指标、参数及从编码数学外推其他领域均有局限。",
+          "analysis": "为什么值得关注：为开发者和企业规划“AI能力快速变化”提供可检验的假设，而不是只看排行榜。图中情景占比并非事件发生概率，基准能力加速也不等于企业生产率会同步提升；长期投入应同时观察真实任务完成率和成本。",
+          "importance": 3,
+          "importanceReason": "提供研发自动化趋势的原始研究框架，但参数与指标不确定，证据等级有限。",
+          "tags": [
+            "Anthropic",
+            "递归自我改进",
+            "RSI",
+            "工作论文",
+            "研发自动化",
+            "AECI"
+          ],
+          "sources": [
+            {
+              "title": "原始工作论文：Recursive Self-Improvement and the Pace of AI Progress",
+              "url": "https://www.anthropic.com/research/working-papers/2026-04"
+            },
+            {
+              "title": "作者研究说明与局限",
+              "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/b9bcaedd0e0a655489624f3f243895a122663926.png?fit=max&fm=webp&q=70&w=2560",
+              "alt": "AI能力AECI在不同参数情景下的模拟路径",
+              "sourceUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+              "caption": "未来曲线为情景模拟；色带为所选案例范围，不是概率置信区间。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-12",
       "collectionId": "daily-brief",
