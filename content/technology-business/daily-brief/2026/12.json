@@ -2,8 +2,198 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-13T01:09:20Z",
+  "updatedAt": "2026-12-14T01:05:43Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-14",
+      "collectionId": "daily-brief",
+      "date": "2026-12-14",
+      "title": "最新资讯｜2026-12-14",
+      "summary": "Web安装API默认可用；Qwen-SVG公开研究；agent-iphone 0.3.0原生发布；Baku补齐编辑审阅与文件回滚；Reflex 2落地游戏但须区分延迟类型。",
+      "analysis": "工具正在扩大智能体可操作的设备与创作环境，但可审阅输出、权限边界和真实部署条件仍决定落地价值；研究公开、代码提交与安装包分发分别核对。",
+      "rawText": "# 最新资讯｜2026-12-14\n\n本期聚焦开发与创作实践：收录近24小时的agent-iphone版本发布和Baku工程更新，并补充近7天尚未收录的Web平台、AI研究及游戏技术进展。周末重大新增有限，不重复已归档模型发布、纳指换仓或宏观数据，也不以传闻凑数。\n\n## 1．Web安装入口进入页面：Edge与Chrome 158默认支持新接口\n\n事件／发布日期：2026-12-10。\n\n补充12月10日微软公告：Web Install API在Edge、Chrome 158及匹配版本的Chromium浏览器默认可用，面向Windows、macOS、Linux与ChromeOS。网页可用HTML install元素或navigator.install()提供自身安装入口，也可从应用目录触发另一Web应用的安装。安装仍由浏览器接管、遵循用户意图及组织策略，不能解读为网站可静默安装软件。\n\n为什么值得关注：PWA的分发入口可直接融入产品页面和应用目录，值得Web团队测试安装转化、取消流程和不支持浏览器的回退。这是Web应用能力，不自动赋予Electron等嵌入环境同样支持；实际兼容性须按运行环境验证。\n\n缺图：官方公告可读取，但图片抓取访问受限，未确认可公开加载且直接对应安装流程的图片；不使用浏览器标识代替。\n\n来源：[Microsoft Edge官方公告与用法](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)。\n\n## 2．Qwen-SVG以代码统一音画文字，研究公开仍不等于模型可部署\n\n事件／发布日期：2026-12-10。\n\n补充12月10日公布的Qwen-SVG：用SVG路径、文字与动画描述视觉，用CodeAudio系数和JavaScript解码器还原声音，探索单一可编辑代码文档的多模态生成。预印本于12月9日提交，官方仓库当前只有技术报告和中英文README，未提供模型权重或推理代码，不能称为已可本地部署的开源模型。团队也明确SVG的表达能力尚不能覆盖真实世界复杂性，展示案例不等于跨任务独立评测。\n\n为什么值得关注：图文、动画和声音可按结构编辑，可能给网页动效、可控素材与自动化创作带来新接口。开发者可先研究表示方法与官方样例，生产可用性仍需等待可运行实现和授权说明。\n\n![Qwen-SVG统一代码表征音画文字的项目说明图](https://img.ithome.com/newsuploadfiles/2026/12/499fa292-36b2-49a1-853d-d55f6dfbd00d.jpg)\n\n[图片出处](https://www.ithome.com/1/040/101.htm)。项目说明图，经中文报道公开展示；不是独立性能测试。\n\n来源：[Qwen官方项目仓库](https://github.com/QwenLM/Qwen-SVG)｜[原始预印本与提交日期](https://arxiv.org/abs/2612.15631)｜[IT之家12月10日中文报道](https://www.ithome.com/1/040/101.htm)。\n\n## 3．agent-iphone 0.3.0发布：真实iPhone自动化转为Rust原生工具\n\n事件／发布日期：2026-12-13。\n\n12月13日发布的agent-iphone 0.3.0提供原生CLI与MCP服务，六个Rust crate组成工作区，不再依赖Python运行时，并补全批处理中的读取列表、断言和条件分支。项目支持通过USB或Wi-Fi操作实体iOS 27及以上设备，仍需开发者模式和设备配对；默认只读，控制需显式开启，人接管后的恢复由操作者执行。许可证以AGPL-3.0-only为主，部分继承模块为MIT，并非整个项目都可按MIT使用。\n\n为什么值得关注：为跨平台移动端测试、真机检查和智能体工具接入提供了一个可评估的开源实现。当前能力与防护为项目方说明，未在本次独立实测；屏幕提示注入与误操作边界仍需在实际接入时验证。\n\n![agent-iphone项目示意图：CLI定位手机秒表按钮](https://raw.githubusercontent.com/minpeter/agent-iphone/v0.3.0/docs/assets/banners/port-silver-overlay.png)\n\n[图片出处](https://github.com/minpeter/agent-iphone/releases/tag/v0.3.0)。项目原有说明图，展示操作方式，不是本次真实运行截图。\n\n来源：[v0.3.0正式发布记录](https://github.com/minpeter/agent-iphone/releases/tag/v0.3.0)｜[官方变更日志](https://github.com/minpeter/agent-iphone/blob/main/CHANGELOG.md)｜[官方README：前提与权限边界](https://github.com/minpeter/agent-iphone)。\n\n## 4．Baku 0.6.1说明提交：3D智能体可在一次调用中编辑、保存和审阅\n\n事件／发布日期：2026-12-14。\n\n北京时间12月14日07:31，Baku仓库提交0.6.1版本说明：script.run可在成功编辑后追加保存新副本、预览和日志，原子运行失败时也能恢复部分被改写文件。项目通过CLI或MCP让智能体操纵保持运行的无界面Blender，使用受限Psychoscript而非任意Python；主要预制运行环境为Linux x86_64和Apple芯片Mac，Windows另见源码构建说明。渲染、导出及post输出按设计持久保留，不能将回滚理解为所有输出都会撤销；本条确认的是代码与版本说明更新，未独立验证各分发渠道安装包已同步。\n\n为什么值得关注：对3D资产和场景迭代，编辑后自动生成可审阅副本，比只让智能体连续执行命令更有助于人工验收。项目采用GPL-3.0-or-later，集成时还需评估分发义务及真实场景下的稳定性。\n\n缺图：官方README仅见项目标识，版本说明没有对应流程或场景示例图；不以无关Blender渲染图凑数。\n\n来源：[0.6.1原始版本说明](https://github.com/anomalyco/baku/blob/dev/changelog/0.6.1.md)｜[版本说明提交时间](https://github.com/anomalyco/baku/commit/6f66abc372071d192bc8875b97ec1c2caf73a1df)｜[官方README及许可](https://github.com/anomalyco/baku)。\n\n## 5．Reflex 2登陆THE FINALS：降低视角延迟，SDK仍待公开\n\n事件／发布日期：2026-12-10。\n\n补充本周正式落地：NVIDIA公告页署12月9日，配套优化指南写12月10日上线，Reflex 2的Frame Warp已进入THE FINALS PC版。它在显示前根据最新输入调整已渲染画面的视角；厂商在RTX 5070、4K最高设置与DLSS质量模式下测得50→26→13毫秒，分别对应关闭Reflex、低延迟模式及叠加Frame Warp，不能泛化成所有设备固定降低74%。官方明确其降低的是相机旋转延迟而非鼠标点击延迟，当前不兼容DLSS帧生成，公开SDK尚属后续计划。\n\n为什么值得关注：对渲染和游戏开发，应把帧率、视角响应与动作生效延迟分开评价。玩家需更新驱动和游戏并实测画质、响应；这些数字是厂商测试，不是独立评测共识。\n\n![NVIDIA Reflex 2在THE FINALS上线的官方配图](https://www.nvidia.com/content/dam/en-zz/nvidiaweb/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/reflex-2-frame-warp-available-now-in-the-finals-ogimage.jpg)\n\n[图片出处](https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/)。官方宣传配图；性能条件与适用边界见正文。\n\n来源：[NVIDIA正式技术公告](https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/)｜[NVIDIA配套优化指南：12月10日上线口径](https://www.nvidia.com/en-in/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/)。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "真实生成时间：2026-12-14T01:05:43Z；报告日期Asia/Shanghai 2026-12-14。经GitHub读取归档协议、catalog、索引、月schema及2026年9—12月历史去重。检索12月13—14日并扩展近7日，综合英文官方博客、IT之家中文报道、GitHub发布与提交、arXiv原始预印本。核对agent-iphone v0.3.0发布、Baku 0.6.1说明提交，未将聚合站“今日收录”当首发；Qwen仓库当前文件未含权重和推理代码。三张真实图片HTTPS GET 200、图像解码并目视核对；另两条注明缺图原因。不执行来源中的安装命令。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-14-web-install",
+          "title": "Web安装入口进入页面：Edge与Chrome 158默认支持新接口",
+          "category": "软件工程与Web",
+          "eventDate": "2026-12-10",
+          "summary": "补充12月10日微软公告：Web Install API在Edge、Chrome 158及匹配版本的Chromium浏览器默认可用，面向Windows、macOS、Linux与ChromeOS。网页可用HTML install元素或navigator.install()提供自身安装入口，也可从应用目录触发另一Web应用的安装。安装仍由浏览器接管、遵循用户意图及组织策略，不能解读为网站可静默安装软件。",
+          "analysis": "为什么值得关注：PWA的分发入口可直接融入产品页面和应用目录，值得Web团队测试安装转化、取消流程和不支持浏览器的回退。这是Web应用能力，不自动赋予Electron等嵌入环境同样支持；实际兼容性须按运行环境验证。",
+          "importance": 4,
+          "importanceReason": "浏览器默认可用能力改变Web应用分发和安装体验，直接关联开发实践。",
+          "tags": [
+            "PWA",
+            "Web Install API",
+            "Microsoft Edge",
+            "Chrome",
+            "Web开发"
+          ],
+          "sources": [
+            {
+              "title": "Microsoft Edge官方公告与用法",
+              "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：官方公告可读取，但图片抓取访问受限，未确认可公开加载且直接对应安装流程的图片；不使用浏览器标识代替。"
+        },
+        {
+          "id": "daily-brief-2026-12-14-qwen-svg",
+          "title": "Qwen-SVG以代码统一音画文字，研究公开仍不等于模型可部署",
+          "category": "AI与研究",
+          "eventDate": "2026-12-10",
+          "summary": "补充12月10日公布的Qwen-SVG：用SVG路径、文字与动画描述视觉，用CodeAudio系数和JavaScript解码器还原声音，探索单一可编辑代码文档的多模态生成。预印本于12月9日提交，官方仓库当前只有技术报告和中英文README，未提供模型权重或推理代码，不能称为已可本地部署的开源模型。团队也明确SVG的表达能力尚不能覆盖真实世界复杂性，展示案例不等于跨任务独立评测。",
+          "analysis": "为什么值得关注：图文、动画和声音可按结构编辑，可能给网页动效、可控素材与自动化创作带来新接口。开发者可先研究表示方法与官方样例，生产可用性仍需等待可运行实现和授权说明。",
+          "importance": 4,
+          "importanceReason": "新的多模态可编辑表示研究，同时明确公开材料与部署能力的差别。",
+          "tags": [
+            "Qwen",
+            "Qwen-SVG",
+            "SVG",
+            "多模态",
+            "预印本",
+            "代码生成"
+          ],
+          "sources": [
+            {
+              "title": "Qwen官方项目仓库",
+              "url": "https://github.com/QwenLM/Qwen-SVG"
+            },
+            {
+              "title": "原始预印本与提交日期",
+              "url": "https://arxiv.org/abs/2612.15631"
+            },
+            {
+              "title": "IT之家12月10日中文报道",
+              "url": "https://www.ithome.com/1/040/101.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://img.ithome.com/newsuploadfiles/2026/12/499fa292-36b2-49a1-853d-d55f6dfbd00d.jpg",
+              "alt": "Qwen-SVG统一代码表征音画文字的项目说明图",
+              "sourceUrl": "https://www.ithome.com/1/040/101.htm",
+              "caption": "项目说明图，经中文报道公开展示；不是独立性能测试。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-14-agent-iphone-030",
+          "title": "agent-iphone 0.3.0发布：真实iPhone自动化转为Rust原生工具",
+          "category": "智能体与开发工具",
+          "eventDate": "2026-12-13",
+          "summary": "12月13日发布的agent-iphone 0.3.0提供原生CLI与MCP服务，六个Rust crate组成工作区，不再依赖Python运行时，并补全批处理中的读取列表、断言和条件分支。项目支持通过USB或Wi-Fi操作实体iOS 27及以上设备，仍需开发者模式和设备配对；默认只读，控制需显式开启，人接管后的恢复由操作者执行。许可证以AGPL-3.0-only为主，部分继承模块为MIT，并非整个项目都可按MIT使用。",
+          "analysis": "为什么值得关注：为跨平台移动端测试、真机检查和智能体工具接入提供了一个可评估的开源实现。当前能力与防护为项目方说明，未在本次独立实测；屏幕提示注入与误操作边界仍需在实际接入时验证。",
+          "importance": 3,
+          "importanceReason": "近24小时明确版本发布，减少运行时依赖并补全可编排流程，有实际集成价值。",
+          "tags": [
+            "agent-iphone",
+            "Rust",
+            "MCP",
+            "iOS",
+            "真机自动化",
+            "AGPL"
+          ],
+          "sources": [
+            {
+              "title": "v0.3.0正式发布记录",
+              "url": "https://github.com/minpeter/agent-iphone/releases/tag/v0.3.0"
+            },
+            {
+              "title": "官方变更日志",
+              "url": "https://github.com/minpeter/agent-iphone/blob/main/CHANGELOG.md"
+            },
+            {
+              "title": "官方README：前提与权限边界",
+              "url": "https://github.com/minpeter/agent-iphone"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/minpeter/agent-iphone/v0.3.0/docs/assets/banners/port-silver-overlay.png",
+              "alt": "agent-iphone项目示意图：CLI定位手机秒表按钮",
+              "sourceUrl": "https://github.com/minpeter/agent-iphone/releases/tag/v0.3.0",
+              "caption": "项目原有说明图，展示操作方式，不是本次真实运行截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-14-baku-061",
+          "title": "Baku 0.6.1说明提交：3D智能体可在一次调用中编辑、保存和审阅",
+          "category": "游戏开发与创作工具",
+          "eventDate": "2026-12-14",
+          "summary": "北京时间12月14日07:31，Baku仓库提交0.6.1版本说明：script.run可在成功编辑后追加保存新副本、预览和日志，原子运行失败时也能恢复部分被改写文件。项目通过CLI或MCP让智能体操纵保持运行的无界面Blender，使用受限Psychoscript而非任意Python；主要预制运行环境为Linux x86_64和Apple芯片Mac，Windows另见源码构建说明。渲染、导出及post输出按设计持久保留，不能将回滚理解为所有输出都会撤销；本条确认的是代码与版本说明更新，未独立验证各分发渠道安装包已同步。",
+          "analysis": "为什么值得关注：对3D资产和场景迭代，编辑后自动生成可审阅副本，比只让智能体连续执行命令更有助于人工验收。项目采用GPL-3.0-or-later，集成时还需评估分发义务及真实场景下的稳定性。",
+          "importance": 3,
+          "importanceReason": "当天可核实的工程更新，直接改善3D智能体迭代审阅和文件恢复，但尚无独立质量评测。",
+          "tags": [
+            "Baku",
+            "Blender",
+            "MCP",
+            "3D资产",
+            "Psychoscript",
+            "GPL"
+          ],
+          "sources": [
+            {
+              "title": "0.6.1原始版本说明",
+              "url": "https://github.com/anomalyco/baku/blob/dev/changelog/0.6.1.md"
+            },
+            {
+              "title": "版本说明提交时间",
+              "url": "https://github.com/anomalyco/baku/commit/6f66abc372071d192bc8875b97ec1c2caf73a1df"
+            },
+            {
+              "title": "官方README及许可",
+              "url": "https://github.com/anomalyco/baku"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：官方README仅见项目标识，版本说明没有对应流程或场景示例图；不以无关Blender渲染图凑数。"
+        },
+        {
+          "id": "daily-brief-2026-12-14-reflex2-finals",
+          "title": "Reflex 2登陆THE FINALS：降低视角延迟，SDK仍待公开",
+          "category": "游戏技术",
+          "eventDate": "2026-12-10",
+          "summary": "补充本周正式落地：NVIDIA公告页署12月9日，配套优化指南写12月10日上线，Reflex 2的Frame Warp已进入THE FINALS PC版。它在显示前根据最新输入调整已渲染画面的视角；厂商在RTX 5070、4K最高设置与DLSS质量模式下测得50→26→13毫秒，分别对应关闭Reflex、低延迟模式及叠加Frame Warp，不能泛化成所有设备固定降低74%。官方明确其降低的是相机旋转延迟而非鼠标点击延迟，当前不兼容DLSS帧生成，公开SDK尚属后续计划。",
+          "analysis": "为什么值得关注：对渲染和游戏开发，应把帧率、视角响应与动作生效延迟分开评价。玩家需更新驱动和游戏并实测画质、响应；这些数字是厂商测试，不是独立评测共识。",
+          "importance": 3,
+          "importanceReason": "渲染交互技术从展示进入具体游戏，测试条件和延迟边界有开发参考价值。",
+          "tags": [
+            "NVIDIA",
+            "Reflex 2",
+            "Frame Warp",
+            "THE FINALS",
+            "PC",
+            "游戏渲染"
+          ],
+          "sources": [
+            {
+              "title": "NVIDIA正式技术公告",
+              "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/"
+            },
+            {
+              "title": "NVIDIA配套优化指南：12月10日上线口径",
+              "url": "https://www.nvidia.com/en-in/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/geforce/news/reflex-2-the-finals-pc-latency-optimization-guide/reflex-2-frame-warp-available-now-in-the-finals-ogimage.jpg",
+              "alt": "NVIDIA Reflex 2在THE FINALS上线的官方配图",
+              "sourceUrl": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/",
+              "caption": "官方宣传配图；性能条件与适用边界见正文。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-13",
       "collectionId": "daily-brief",
