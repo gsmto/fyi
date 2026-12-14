@@ -2,8 +2,127 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-12",
-  "updatedAt": "2026-12-13T01:18:31Z",
+  "updatedAt": "2026-12-14T01:19:25Z",
   "briefs": [
+    {
+      "id": "health-2026-12-14",
+      "collectionId": "health",
+      "date": "2026-12-14",
+      "title": "健康｜2026-12-14",
+      "summary": "美国Foundayo新增成人2型糖尿病适应证；WHO发布WASH全球疾病负担新估计；玛仕度肽中国成本效果模型提示条件性长期价值。",
+      "analysis": "监管批准、全球风险模型与经济学模拟对应不同证据；新适应证不等于新增减重批准，成本效果不等于个人省钱或医保覆盖。",
+      "rawText": "# 健康｜2026-12-14\n\n## 今日 Top 3\n\n近24小时可核对的重要新增有限，收录12月13日新发表研究，并补充近7日内两项尚未归档的权威更新。已与10—12月归档去重，不重复昨日儿童数字干预、诺如病毒与药品质量标准。\n\n### 1．美国批准Foundayo扩展至成人2型糖尿病，不能混同新获批减重适应证\n\n发布时间／研究时间：2026-12-11。\n\n补充12月11日未收录的重要批准：美国FDA批准口服Foundayo（orforglipron）用于改善成人2型糖尿病血糖控制，并配合饮食、运动；其成人体重管理适应证此前已获批，本次不是首次减重批准。证据为监管审评所依据的五项成人临床试验，比较安慰剂或其他降糖药，显示糖化血红蛋白改善，但不能外推至儿童、所有患者或所有比较药物剂量。FDA仍列胃肠道反应、胰腺炎、脱水相关肾损伤及与胰岛素或磺脲类合用时低血糖等风险，并增加非动脉炎性前部缺血性视神经病变（NAION）警告。另有甲状腺C细胞肿瘤黑框警告，甲状腺髓样癌个人／家族史或MEN2患者禁用。\n\n为什么值得关注及适用范围：美国成人糖尿病治疗多了口服GLP-1选择，但新适应证不等于人人适合，也不能替代其他地区的监管批准。长期管理仍需疗效、安全性和可持续生活方式随访，不据新闻自行换药或叠加同类药。\n\n重要性：4/5。正式监管批准扩展适用人群，同时存在明确禁忌和重要安全警告。\n\n缺图：FDA正文未提供直接对应本次扩展适应证的事件图，厂商公告仅见通用实验室图；不以无关药盒或实验室照片凑数。\n\n来源：[FDA原始批准说明：适应证、证据与安全风险](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus)｜[FDA批准列表：12月11日日期核验](https://www.fda.gov/drugs/news-events-human-drugs/notable-approvals-drugs)｜[Lilly 12月11日原始公告：日期与既有体重管理适应证](https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill)。\n\n### 2．WHO新估计：饮水、环境卫生与个人卫生改善减少疾病负担\n\n发布时间／研究时间：2026-12-08。\n\n补充12月8日WHO新报告：基于183国2000—2023年数据，估计自2000年以来WASH改善累计避免约380万人死亡；估计2023年约120万人死亡可归因于不安全WASH，5岁以下儿童约占三分之一。证据类型为全球疾病负担估计，覆盖腹泻、急性呼吸道感染、土源性蠕虫感染与营养不足等结局，不是随机试验或逐例确认的死亡统计。估计依赖暴露数据、风险关系与模型假设，不能换算成某个人洗手或饮水方式的固定风险降幅。\n\n为什么值得关注及适用范围：提示安全饮水、卫生设施及肥皂洗手等基础条件仍是重要公共健康投入，尤其关系儿童和脆弱地区。对家庭与集体场所，其意义是重视基础卫生条件，而非购买某种净水产品便能保证防病。\n\n重要性：4/5。WHO跨183国新负担评估揭示可预防风险及儿童不平等，具有广泛公共卫生意义。\n\n缺图：已从WHO原页检索到学生洗手照片直链，但实际图片请求返回403，未确认可公开加载，故不写入该图。\n\n来源：[WHO 12月8日原始新闻稿：数据范围与主要结果](https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden)｜[WHO原始技术报告：2000—2023年口径与四类结局](https://www.who.int/publications/m/item/burden-of-disease-from-unsafe-drinking-water--sanitation-and-hygiene--levels-and-trends-2000-2023)。\n\n### 3．玛仕度肽中国成本效果新分析：长期获益和费用都取决于假设\n\n发布时间／研究时间：2026-12-13。\n\n12月13日《International Journal of Obesity》发表同行评审经济学分析，以GLORY-1三期试验为临床输入，模拟中国无糖尿病超重／肥胖成人接受玛仕度肽或生活方式管理的终生成本与健康结果。按作者采用的药价及每质量调整生命年24557美元阈值，两种研究方案的增量成本效果比分别约22289、23755美元／质量调整生命年；这不是个人药费或必然省钱。证据是Markov模型而非终生随机随访，结果依赖长期疗效维持、停药与价格；降价谈判只属情景分析，不能写成已降价或已报销，本次可核对内容主要为公开摘要。\n\n为什么值得关注及适用范围：可用于中国定价与支付讨论，不能单凭单篇模型决定个人用药；玛仕度肽在中国已获批用于符合BMI及合并症条件的成人长期体重控制，是既有审批背景，不是本次新批准。可持续体重管理还需饮食、运动、营养及安全性随访，不支持快速减重或自行购药。\n\n重要性：3/5。近24小时中国场景新研究，但基于长期外推和价格假设，尚不足以改变个体治疗。\n\n![玛仕度肽经济学研究图1：健康状态与并发症的Markov转移模型](https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41366-026-02265-2/MediaObjects/41366_2026_2265_Fig1_HTML.png)\n\n[图片出处](https://www.nature.com/articles/s41366-026-02265-2)。原论文模型结构图，不是终生随访的实测结局；公开预览图分辨率较低。\n\n来源：[原始论文公开摘要：比较、阈值及条件性结论](https://www.nature.com/articles/s41366-026-02265-2)｜[中国食品药品网转载国家药监局原文：2025年批准及适用条件](https://m.cnpharm.com/c/2025-06-27/1074686.shtml)｜[苏州工业园区市场监管局：既有上市批准核验](https://www.sipac.gov.cn/szgyyqscjgj/gzdt/202506/a5e5b5345b1b422c84bc7eed401e7df7.shtml)。\n\n本简报为新闻与一般健康科普，不提供个人诊断、处方或个性化治疗。\n",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "真实生成时间：2026-12-14T01:19:25Z；报告日期Asia/Shanghai 2026-12-14。通过GitHub读取ARCHIVING、catalog、索引、月schema及2026年10—12月归档。检索12月13—14日，扩展12月7—14日国内外权威来源；核对FDA原始批准与日期列表、WHO原始报告及新闻、同行评审原始论文公开摘要，并用中国食品药品网国家药监局转载和地方监管部门公告核对玛仕度肽中国既有批准。本次不将医保价格情景、临床进展或媒体重述写成新批准；未阅读全文付费内容，不声称全文已审阅。论文图HTTPS GET200并解码、目视核对；WHO真实图直链请求403未归档；FDA无相关事件图。未读取个人健康数据。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-12-14-foundayo-diabetes-approval",
+          "title": "美国批准Foundayo扩展至成人2型糖尿病，不能混同新获批减重适应证",
+          "category": "医学",
+          "eventDate": "2026-12-11",
+          "summary": "补充12月11日未收录的重要批准：美国FDA批准口服Foundayo（orforglipron）用于改善成人2型糖尿病血糖控制，并配合饮食、运动；其成人体重管理适应证此前已获批，本次不是首次减重批准。证据为监管审评所依据的五项成人临床试验，比较安慰剂或其他降糖药，显示糖化血红蛋白改善，但不能外推至儿童、所有患者或所有比较药物剂量。FDA仍列胃肠道反应、胰腺炎、脱水相关肾损伤及与胰岛素或磺脲类合用时低血糖等风险，并增加非动脉炎性前部缺血性视神经病变（NAION）警告。另有甲状腺C细胞肿瘤黑框警告，甲状腺髓样癌个人／家族史或MEN2患者禁用。",
+          "analysis": "为什么值得关注及适用范围：美国成人糖尿病治疗多了口服GLP-1选择，但新适应证不等于人人适合，也不能替代其他地区的监管批准。长期管理仍需疗效、安全性和可持续生活方式随访，不据新闻自行换药或叠加同类药。",
+          "importance": 4,
+          "importanceReason": "正式监管批准扩展适用人群，同时存在明确禁忌和重要安全警告。",
+          "tags": [
+            "FDA",
+            "Foundayo",
+            "orforglipron",
+            "2型糖尿病",
+            "GLP-1",
+            "药品安全"
+          ],
+          "sources": [
+            {
+              "title": "FDA原始批准说明：适应证、证据与安全风险",
+              "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus"
+            },
+            {
+              "title": "FDA批准列表：12月11日日期核验",
+              "url": "https://www.fda.gov/drugs/news-events-human-drugs/notable-approvals-drugs"
+            },
+            {
+              "title": "Lilly 12月11日原始公告：日期与既有体重管理适应证",
+              "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：FDA正文未提供直接对应本次扩展适应证的事件图，厂商公告仅见通用实验室图；不以无关药盒或实验室照片凑数。"
+        },
+        {
+          "id": "health-2026-12-14-who-wash-burden",
+          "title": "WHO新估计：饮水、环境卫生与个人卫生改善减少疾病负担",
+          "category": "健康",
+          "eventDate": "2026-12-08",
+          "summary": "补充12月8日WHO新报告：基于183国2000—2023年数据，估计自2000年以来WASH改善累计避免约380万人死亡；估计2023年约120万人死亡可归因于不安全WASH，5岁以下儿童约占三分之一。证据类型为全球疾病负担估计，覆盖腹泻、急性呼吸道感染、土源性蠕虫感染与营养不足等结局，不是随机试验或逐例确认的死亡统计。估计依赖暴露数据、风险关系与模型假设，不能换算成某个人洗手或饮水方式的固定风险降幅。",
+          "analysis": "为什么值得关注及适用范围：提示安全饮水、卫生设施及肥皂洗手等基础条件仍是重要公共健康投入，尤其关系儿童和脆弱地区。对家庭与集体场所，其意义是重视基础卫生条件，而非购买某种净水产品便能保证防病。",
+          "importance": 4,
+          "importanceReason": "WHO跨183国新负担评估揭示可预防风险及儿童不平等，具有广泛公共卫生意义。",
+          "tags": [
+            "WHO",
+            "WASH",
+            "安全饮水",
+            "卫生设施",
+            "儿童健康",
+            "疾病负担模型"
+          ],
+          "sources": [
+            {
+              "title": "WHO 12月8日原始新闻稿：数据范围与主要结果",
+              "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3.8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden"
+            },
+            {
+              "title": "WHO原始技术报告：2000—2023年口径与四类结局",
+              "url": "https://www.who.int/publications/m/item/burden-of-disease-from-unsafe-drinking-water--sanitation-and-hygiene--levels-and-trends-2000-2023"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：已从WHO原页检索到学生洗手照片直链，但实际图片请求返回403，未确认可公开加载，故不写入该图。"
+        },
+        {
+          "id": "health-2026-12-14-mazdutide-cost-model",
+          "title": "玛仕度肽中国成本效果新分析：长期获益和费用都取决于假设",
+          "category": "减重",
+          "eventDate": "2026-12-13",
+          "summary": "12月13日《International Journal of Obesity》发表同行评审经济学分析，以GLORY-1三期试验为临床输入，模拟中国无糖尿病超重／肥胖成人接受玛仕度肽或生活方式管理的终生成本与健康结果。按作者采用的药价及每质量调整生命年24557美元阈值，两种研究方案的增量成本效果比分别约22289、23755美元／质量调整生命年；这不是个人药费或必然省钱。证据是Markov模型而非终生随机随访，结果依赖长期疗效维持、停药与价格；降价谈判只属情景分析，不能写成已降价或已报销，本次可核对内容主要为公开摘要。",
+          "analysis": "为什么值得关注及适用范围：可用于中国定价与支付讨论，不能单凭单篇模型决定个人用药；玛仕度肽在中国已获批用于符合BMI及合并症条件的成人长期体重控制，是既有审批背景，不是本次新批准。可持续体重管理还需饮食、运动、营养及安全性随访，不支持快速减重或自行购药。",
+          "importance": 3,
+          "importanceReason": "近24小时中国场景新研究，但基于长期外推和价格假设，尚不足以改变个体治疗。",
+          "tags": [
+            "玛仕度肽",
+            "中国",
+            "长期体重管理",
+            "成本效果",
+            "Markov模型",
+            "GLORY-1"
+          ],
+          "sources": [
+            {
+              "title": "原始论文公开摘要：比较、阈值及条件性结论",
+              "url": "https://www.nature.com/articles/s41366-026-02265-2"
+            },
+            {
+              "title": "中国食品药品网转载国家药监局原文：2025年批准及适用条件",
+              "url": "https://m.cnpharm.com/c/2025-06-27/1074686.shtml"
+            },
+            {
+              "title": "苏州工业园区市场监管局：既有上市批准核验",
+              "url": "https://www.sipac.gov.cn/szgyyqscjgj/gzdt/202506/a5e5b5345b1b422c84bc7eed401e7df7.shtml"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fs41366-026-02265-2/MediaObjects/41366_2026_2265_Fig1_HTML.png",
+              "alt": "玛仕度肽经济学研究图1：健康状态与并发症的Markov转移模型",
+              "sourceUrl": "https://www.nature.com/articles/s41366-026-02265-2",
+              "caption": "原论文模型结构图，不是终生随访的实测结局；公开预览图分辨率较低。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "health-2026-12-13",
       "collectionId": "health",
