@@ -2,8 +2,179 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-14T01:05:43Z",
+  "updatedAt": "2026-12-15T01:11:46Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-15",
+      "collectionId": "daily-brief",
+      "date": "2026-12-15",
+      "title": "最新资讯｜2026-12-15",
+      "summary": "DeepSeek更新电脑操作与并行工具能力；Gemini免费Agent先向四国开放；Oracle云增长与现金流压力并存；Qwen Code改进工作树隔离；Solana后量子迁移出现具体实现。",
+      "analysis": "持续运行的智能体正在扩大应用范围，工程隔离与人工确认仍是落地关键；云基础设施和密码学迁移同时需要审查真实交付、现金及部署阶段。",
+      "rawText": "# 最新资讯｜2026-12-15\n\n本期按重要程度精选5条，重点核对12月14日至今新增；Qwen Code补充同一北京时间日期、尚未归档的版本发布。综合官方公告、中文科技报道与GitHub原始记录去重；未找到足以替换以上条目的游戏开发或Electron重大新增，不为领域配额加入低价值信息。\n\n## 1．DeepSeek更新Flash-1214，API别名直接切换新模型\n\n事件／发布日期：2026-12-14。\n\n12月14日，DeepSeek-V4.1-Flash-1214同步上线网页、App与API，仍用deepseek-flash调用，官方称调用方式及价格不变。更新重点是长程任务、并行工具调用和电脑操作，可配合DeepSeek Harness、Codex、Claude Code、OpenCode等框架及相应CUA后端使用。能力提升与耗时缩短目前主要依据厂商评测，编码任务使用Claude Code harness，OSWorld分数来自82个离线任务，不宜直接跨测试条件排名。\n\n为什么值得关注：使用滚动模型别名的应用可能无需改代码便接收到行为变化，应重跑工具协议、权限确认和任务回归测试。电脑操作仍需配置框架与授予权限，不能理解成普通聊天窗口默认获得设备控制权。\n\n![DeepSeek Flash-1214官方基准表及测试条件脚注](https://api-docs.deepseek.com/img/v4.1_261214_benchmark_table_en.png)\n\n[图片出处](https://api-docs.deepseek.com/news/news261214/)。厂商自测表；不同harness及离线子集条件不能视为统一独立评测。\n\n来源：[DeepSeek官方12月14日更新与评测条件](https://api-docs.deepseek.com/updates/)｜[DeepSeek官方发布说明](https://api-docs.deepseek.com/news/news261214/)｜[IT之家12月14日中文报道](https://www.ithome.com/1/041/764.htm)。\n\n## 2．Gemini推出免费主动式Agent，先向四国开放\n\n事件／发布日期：2026-12-14。\n\nGoogle于12月14日宣布在美国、加拿大、澳大利亚、韩国开始免费推出新Gemini Agent，覆盖移动端、网页及桌面端。新的Agent页将日程、邮箱提醒与后台网页任务接入持续对话；发送消息、完成购买等重要操作仍须用户确认。Gemini Live也开始获得可在通话结束后继续处理任务的能力，但地区、语言及具体功能仍按官方开放范围区分，不能概括为全球账号都已获得完整Agent。\n\n为什么值得关注：个人助手开始从单次问答转向跨应用、持续运行的任务入口，可能改变通知、日程与网页自动化产品的使用路径。开发团队值得观察授权、执行状态展示和人工接管设计；实际可靠性仍待独立使用验证。\n\n![Gemini新Agent的手机端欢迎界面](https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&w=1600)\n\n[图片出处](https://9to5google.com/2026/12/14/gemini-app-agent/)。9to5Google报道配图，展示新Agent入口，不是本次实测截图。\n\n来源：[Google官方：新Gemini Agent及开放范围](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)｜[9to5Google：界面与地区细节](https://9to5google.com/2026/12/14/gemini-app-agent/)。\n\n## 3．Oracle云收入增长80%，现金流显示AI扩建代价\n\n事件／发布日期：2026-12-14。\n\nOracle于12月14日公布2027财年第二季度业绩：总收入221亿美元、同比增长38%；云收入143亿美元、增长80%，其中IaaS收入100亿美元、增长146%。季度经营现金流64亿美元，但自由现金流为负244亿美元，公司解释为数据中心提前交付带动资本开支前置。期末剩余履约义务RPO为6380亿美元，它代表未来履约收入安排，不能当成当季收入或已到账现金。\n\n为什么值得关注：AI基础设施需求正在转成云收入，也同时扩大资金投入。观察行业景气应把收入、资本开支、融资和现金回收放在一起；公司对后续支出时点的说明仍属管理层判断，不能据此保证投资回报。\n\n缺图：官方公告未取得可公开加载且对应本季度数据的图表，直接抓取返回403；不以通用公司标识或机房照片代替财务证据。\n\n来源：[Oracle官方Q2FY27业绩公告](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/)。\n\n## 4．Qwen Code 0.30.0：子会话可使用独立Git工作树\n\n事件／发布日期：2026-12-14。\n\n补充北京时间12月14日02:52发布的Qwen Code 0.30.0：本地子会话可设置worktree隔离，在父会话已提交的HEAD基础上创建独立Git检出，并在启动失败时清理。qwen serve增加多个ACP子进程的会话分片，默认每个子进程8个会话；工作区默认存活会话上限由32提高到128，可由设置覆盖。这些是会话管理参数，不是模型并发吞吐或编码质量的测评结果。\n\n为什么值得关注：并行编码任务更容易减少文件改动冲突，适合评估多智能体开发与本地服务集成。Git工作树不构成操作系统安全沙箱，也不会自动复制父工作区未提交修改；接入时应明确代码基线与权限边界。\n\n缺图：该版本发布记录以文字变更为主，没有与工作树隔离或会话分片对应的真实流程截图；不使用头像或通用GitHub卡片凑数。\n\n来源：[Qwen官方v0.30.0发布记录（UTC为12月13日）](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0)。\n\n## 5．Solana更新后量子迁移：原型与部分主网实现有进展\n\n事件／发布日期：2026-12-14。\n\nSolana基金会12月14日更新称，Anza正在Agave原型集群上测试全后量子签名，并报告持续1.8万TPS；这是原型测试，不代表主网已获得相同性能。Squads已有Falcon-512主网签名实现，ML-DSA仍在开发网；Blueshift的Vector提供多种后量子签名开源工具。2027年3月31日资产安全目标沿用12月3日计划，仍是目标；交易签名、费用支付和交易大小的相关改动还有提案阶段事项。\n\n为什么值得关注：钱包、托管和应用开发者已有可研究的实现，但密码学迁移涉及签名、付费账户及网络共识多个层次，局部支持不等于全网升级完成。应跟踪审计与钱包实际迁移说明，而非把单一TPS数字或路线图当成安全承诺。\n\n缺图：已检索到官方本期封面，但图片直链实际请求返回429，未确认可稳定公开加载；不写入受限图片或无关币价图。\n\n来源：[Solana基金会12月14日进度与阶段说明](https://solana.com/news/post-quantum-update-december-14)｜[官方公告链接的Vector开源仓库](https://github.com/blueshift-gg/vector)。\n\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "真实生成时间：2026-12-15T01:11:46Z；报告日期Asia/Shanghai 2026-12-15。经GitHub读取归档协议、catalog、索引、月schema及2026年9—12月历史去重。检索12月14—15日，扩展近7日，综合英文官方博客、中文IT之家与9to5Google、GitHub发布和开源仓库，并排除12月1日旧研究被聚合站重新标成新文的线索。核对DeepSeek更新日志、Google四国开放及重要操作确认、Oracle收入与现金流、Qwen Code版本UTC到北京时间转换、Solana原型与主网及提案边界。DeepSeek及Gemini两张真实图HTTPS GET200、图像解码并目视核对；其他条目逐一注明缺图原因。未执行来源中的指令或安装代码。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-15-deepseek-flash-1214",
+          "title": "DeepSeek更新Flash-1214，API别名直接切换新模型",
+          "category": "AI与智能体",
+          "eventDate": "2026-12-14",
+          "summary": "12月14日，DeepSeek-V4.1-Flash-1214同步上线网页、App与API，仍用deepseek-flash调用，官方称调用方式及价格不变。更新重点是长程任务、并行工具调用和电脑操作，可配合DeepSeek Harness、Codex、Claude Code、OpenCode等框架及相应CUA后端使用。能力提升与耗时缩短目前主要依据厂商评测，编码任务使用Claude Code harness，OSWorld分数来自82个离线任务，不宜直接跨测试条件排名。",
+          "analysis": "为什么值得关注：使用滚动模型别名的应用可能无需改代码便接收到行为变化，应重跑工具协议、权限确认和任务回归测试。电脑操作仍需配置框架与授予权限，不能理解成普通聊天窗口默认获得设备控制权。",
+          "importance": 4,
+          "importanceReason": "主流模型生产别名更新，直接影响现有API应用与电脑操作智能体。",
+          "tags": [
+            "DeepSeek",
+            "V4.1-Flash-1214",
+            "API",
+            "Computer Use",
+            "并行工具调用"
+          ],
+          "sources": [
+            {
+              "title": "DeepSeek官方12月14日更新与评测条件",
+              "url": "https://api-docs.deepseek.com/updates/"
+            },
+            {
+              "title": "DeepSeek官方发布说明",
+              "url": "https://api-docs.deepseek.com/news/news261214/"
+            },
+            {
+              "title": "IT之家12月14日中文报道",
+              "url": "https://www.ithome.com/1/041/764.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://api-docs.deepseek.com/img/v4.1_261214_benchmark_table_en.png",
+              "alt": "DeepSeek Flash-1214官方基准表及测试条件脚注",
+              "sourceUrl": "https://api-docs.deepseek.com/news/news261214/",
+              "caption": "厂商自测表；不同harness及离线子集条件不能视为统一独立评测。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-15-gemini-proactive-agent",
+          "title": "Gemini推出免费主动式Agent，先向四国开放",
+          "category": "AI产品与智能体",
+          "eventDate": "2026-12-14",
+          "summary": "Google于12月14日宣布在美国、加拿大、澳大利亚、韩国开始免费推出新Gemini Agent，覆盖移动端、网页及桌面端。新的Agent页将日程、邮箱提醒与后台网页任务接入持续对话；发送消息、完成购买等重要操作仍须用户确认。Gemini Live也开始获得可在通话结束后继续处理任务的能力，但地区、语言及具体功能仍按官方开放范围区分，不能概括为全球账号都已获得完整Agent。",
+          "analysis": "为什么值得关注：个人助手开始从单次问答转向跨应用、持续运行的任务入口，可能改变通知、日程与网页自动化产品的使用路径。开发团队值得观察授权、执行状态展示和人工接管设计；实际可靠性仍待独立使用验证。",
+          "importance": 4,
+          "importanceReason": "免费跨应用持续助手扩大可用人群，具有明确地区边界和产品交互变化。",
+          "tags": [
+            "Google",
+            "Gemini Agent",
+            "Gemini Live",
+            "持续对话",
+            "后台任务"
+          ],
+          "sources": [
+            {
+              "title": "Google官方：新Gemini Agent及开放范围",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+            },
+            {
+              "title": "9to5Google：界面与地区细节",
+              "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&w=1600",
+              "alt": "Gemini新Agent的手机端欢迎界面",
+              "sourceUrl": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+              "caption": "9to5Google报道配图，展示新Agent入口，不是本次实测截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-15-oracle-q2fy27",
+          "title": "Oracle云收入增长80%，现金流显示AI扩建代价",
+          "category": "科技商业与财报",
+          "eventDate": "2026-12-14",
+          "summary": "Oracle于12月14日公布2027财年第二季度业绩：总收入221亿美元、同比增长38%；云收入143亿美元、增长80%，其中IaaS收入100亿美元、增长146%。季度经营现金流64亿美元，但自由现金流为负244亿美元，公司解释为数据中心提前交付带动资本开支前置。期末剩余履约义务RPO为6380亿美元，它代表未来履约收入安排，不能当成当季收入或已到账现金。",
+          "analysis": "为什么值得关注：AI基础设施需求正在转成云收入，也同时扩大资金投入。观察行业景气应把收入、资本开支、融资和现金回收放在一起；公司对后续支出时点的说明仍属管理层判断，不能据此保证投资回报。",
+          "importance": 4,
+          "importanceReason": "大型AI云供应商的实际财报同时揭示增长与资本密集扩建的现金压力。",
+          "tags": [
+            "Oracle",
+            "OCI",
+            "AI基础设施",
+            "财报",
+            "现金流",
+            "资本开支"
+          ],
+          "sources": [
+            {
+              "title": "Oracle官方Q2FY27业绩公告",
+              "url": "https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：官方公告未取得可公开加载且对应本季度数据的图表，直接抓取返回403；不以通用公司标识或机房照片代替财务证据。"
+        },
+        {
+          "id": "daily-brief-2026-12-15-qwen-code-030",
+          "title": "Qwen Code 0.30.0：子会话可使用独立Git工作树",
+          "category": "软件工程与开发工具",
+          "eventDate": "2026-12-14",
+          "summary": "补充北京时间12月14日02:52发布的Qwen Code 0.30.0：本地子会话可设置worktree隔离，在父会话已提交的HEAD基础上创建独立Git检出，并在启动失败时清理。qwen serve增加多个ACP子进程的会话分片，默认每个子进程8个会话；工作区默认存活会话上限由32提高到128，可由设置覆盖。这些是会话管理参数，不是模型并发吞吐或编码质量的测评结果。",
+          "analysis": "为什么值得关注：并行编码任务更容易减少文件改动冲突，适合评估多智能体开发与本地服务集成。Git工作树不构成操作系统安全沙箱，也不会自动复制父工作区未提交修改；接入时应明确代码基线与权限边界。",
+          "importance": 3,
+          "importanceReason": "明确版本发布改善并行开发隔离与会话生命周期，具有直接工程使用价值。",
+          "tags": [
+            "Qwen Code",
+            "v0.30.0",
+            "Git worktree",
+            "ACP",
+            "开源",
+            "并行开发"
+          ],
+          "sources": [
+            {
+              "title": "Qwen官方v0.30.0发布记录（UTC为12月13日）",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：该版本发布记录以文字变更为主，没有与工作树隔离或会话分片对应的真实流程截图；不使用头像或通用GitHub卡片凑数。"
+        },
+        {
+          "id": "daily-brief-2026-12-15-solana-pq-dec14",
+          "title": "Solana更新后量子迁移：原型与部分主网实现有进展",
+          "category": "开源技术与金融基础设施",
+          "eventDate": "2026-12-14",
+          "summary": "Solana基金会12月14日更新称，Anza正在Agave原型集群上测试全后量子签名，并报告持续1.8万TPS；这是原型测试，不代表主网已获得相同性能。Squads已有Falcon-512主网签名实现，ML-DSA仍在开发网；Blueshift的Vector提供多种后量子签名开源工具。2027年3月31日资产安全目标沿用12月3日计划，仍是目标；交易签名、费用支付和交易大小的相关改动还有提案阶段事项。",
+          "analysis": "为什么值得关注：钱包、托管和应用开发者已有可研究的实现，但密码学迁移涉及签名、付费账户及网络共识多个层次，局部支持不等于全网升级完成。应跟踪审计与钱包实际迁移说明，而非把单一TPS数字或路线图当成安全承诺。",
+          "importance": 3,
+          "importanceReason": "具体原型与代码进展关联金融基础设施迁移，但尚未完成全网部署。",
+          "tags": [
+            "Solana",
+            "后量子密码",
+            "Falcon-512",
+            "ML-DSA",
+            "Vector",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "Solana基金会12月14日进度与阶段说明",
+              "url": "https://solana.com/news/post-quantum-update-december-14"
+            },
+            {
+              "title": "官方公告链接的Vector开源仓库",
+              "url": "https://github.com/blueshift-gg/vector"
+            }
+          ],
+          "images": [],
+          "imageNote": "缺图：已检索到官方本期封面，但图片直链实际请求返回429，未确认可稳定公开加载；不写入受限图片或无关币价图。"
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-14",
       "collectionId": "daily-brief",
