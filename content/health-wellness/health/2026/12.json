@@ -2,8 +2,111 @@
   "schemaVersion": 1,
   "collectionId": "health",
   "month": "2026-12",
-  "updatedAt": "2026-12-15T01:20:22Z",
+  "updatedAt": "2026-12-16T01:21:15Z",
   "briefs": [
+    {
+      "id": "health-2026-12-16",
+      "collectionId": "health",
+      "date": "2026-12-16",
+      "title": "健康｜2026-12-16",
+      "summary": "美国批准多癌种血液筛查与成人重症干燥综合征靶向治疗；人体小样本研究提供减重术后肠道激素变化线索。",
+      "analysis": "监管批准须结合适用范围和风险理解，筛查性能不等于死亡率获益；减重机制相关性不等于治疗因果或个人方案。",
+      "rawText": "# 健康｜2026-12-16\n\n## 今日 Top 3\n\n收录12月15日两项正式监管批准及一项新发表减重机制研究，按重要性排序；已与近期归档去重。国内外均已检索，国内官方12月15日转载的11月研究及新期刊收录的旧论文不充作新增。\n\n### 1．美国首次批准多癌种血液筛查：阴性不能排除癌症\n\n发布时间／研究时间：2026-12-15。\n\n12月15日，美国FDA批准处方检测Galleri，用于50岁及以上、未因疑似癌症接受或转诊诊断评估的成人。监管依据包括两项大型临床研究；美国及加拿大约3.5万人参加的PATHFINDER 2中，12个月内癌症检出敏感度约35%、无癌者特异度99.85%，不能把后者理解为“99.85%的癌症都能查出”。证据为临床检测性能与监管审评，敏感度随癌种、分期变化，不能据此认定已降低癌症死亡率。\n\n为什么值得关注及适用范围：美国癌症筛查增加了获批工具，但阳性仍需后续确诊，假阳性可能引发额外检查，阴性也不能取代常规筛查或症状就医。该批准仅代表美国监管状态，不等于中国已批准或人人都应加做检测。\n\n重要性：4/5。首个此类FDA批准，影响筛查路径，同时存在重要漏检与误报边界。\n\n缺图：实际读取的FDA原始公告与产品页未检得对应检测事件图片直链；不使用机构标识或通用抽血照片代替。\n\n来源：[FDA 12月15日原始批准公告与临床数据](https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older)｜[FDA批准产品页：适用人群、局限与后续检查](https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005)。\n\n### 2．美国批准重症干燥综合征靶向治疗，感染风险仍需管理\n\n发布时间／研究时间：2026-12-15。\n\n12月15日，美国FDA批准Khondaya（ianalumab-bdux），用于成人重症干燥综合征；不是面向所有口干、眼干者的治疗。证据来自两项安慰剂对照人体临床试验，纳入中至重度患者、主要在48周评估疾病活动，重症人群出现改善；不能外推为所有患者均有效或已经治愈。FDA列出全身及局部注射相关反应、某些白细胞减少和感染风险，长期疗效与安全性仍须随访。\n\n为什么值得关注及适用范围：重症患者在美国首次有此类获批靶向选择，但是否适用需专业评估。厂商称欧洲、中国、日本已提交申请，提交不等于获批；不能据新闻自行购药或换药。\n\n重要性：4/5。正式批准为治疗选择有限的重症患者增加路径，但适用范围受限并有免疫相关安全风险。\n\n缺图：FDA原始公告仅见机构及导航标识，未核得与本次批准直接对应的可用真实图片，不以药盒营销图凑数。\n\n来源：[FDA原始批准公告：适应证、两项试验与不良反应](https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition)｜[Novartis 12月15日公告：其他地区仍为申报状态](https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease)。\n\n### 3．小样本术后研究：肠道激素变化与减重相关，不等于因果\n\n发布时间／研究时间：2026-12-15。\n\n12月15日《International Journal of Obesity》发表人体研究：入组32名BMI≥50的严重肥胖成人和41名健康对照，使用270千卡标准餐检测代谢及肠道激素；摘要报告18人于袖状胃联合胆胰转流／十二指肠转位术后1.5—2.5年重复检测。术后活性GLP-1升高、部分代谢指标接近对照，BMI变化与GLP-1及胰岛素曲线下面积变化相关。证据为非随机观察性前后比较，样本小、不同指标可用人数不同、对照年龄不同，不能证明激素变化导致减重，也不能比较手术与药物孰优。\n\n为什么值得关注及适用范围：为严重肥胖的代谢机制提供线索，不能推广为普通超重者的手术建议或快速减肥方案。此术式有营养缺乏风险，长期管理仍需营养、功能与安全随访，体重下降不能替代可持续健康结局。\n\n重要性：3/5。当天同行评审人体机制研究，但规模小、非随机，尚不足以改变临床选择。\n\n![原论文图1：健康对照、严重肥胖术前与术后餐后180分钟血糖及激素变化](https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41366-026-02264-3/MediaObjects/41366_2026_2264_Fig1_HTML.png)\n\n[图片出处](https://www.nature.com/articles/s41366-026-02264-3)。原论文图1；小样本组均值与误差线，不能作为个人预期效果或手术与药物的直接比较。\n\n来源：[同行评审原论文全文：设计、样本、结果及术后营养风险](https://www.nature.com/articles/s41366-026-02264-3)。\n\n本简报为新闻与一般健康科普，不提供个人诊断、处方或个性化治疗。\n",
+      "completeness": "full",
+      "sourceConversation": "健康",
+      "provenance": "生成于2026-12-16T01:21:15Z；Asia/Shanghai日期。优先检索过去24小时，回查2026-12-10至12-16；读取10—12月归档去重。综合检索FDA、WHO、NIH、中国官方医学科研渠道与同行评审期刊，实际打开FDA两项12月15日批准及Galleri产品页，交叉核对厂商申报状态；原论文全文通过公开HTTPS读取200，核对研究时间、人数、设计、图注与营养风险。排除11月已在线发表、12月仅编入期刊的JAMA论文和国内重发旧研究。论文图经HTTPS GET 200、PNG解码与目视核对；FDA页无事件图，明确缺图。未检索或写入个人健康数据。",
+      "score": 4,
+      "items": [
+        {
+          "id": "health-2026-12-16-galleri-approval",
+          "title": "美国首次批准多癌种血液筛查：阴性不能排除癌症",
+          "category": "医学",
+          "summary": "12月15日，美国FDA批准处方检测Galleri，用于50岁及以上、未因疑似癌症接受或转诊诊断评估的成人。监管依据包括两项大型临床研究；美国及加拿大约3.5万人参加的PATHFINDER 2中，12个月内癌症检出敏感度约35%、无癌者特异度99.85%，不能把后者理解为“99.85%的癌症都能查出”。证据为临床检测性能与监管审评，敏感度随癌种、分期变化，不能据此认定已降低癌症死亡率。",
+          "analysis": "为什么值得关注及适用范围：美国癌症筛查增加了获批工具，但阳性仍需后续确诊，假阳性可能引发额外检查，阴性也不能取代常规筛查或症状就医。该批准仅代表美国监管状态，不等于中国已批准或人人都应加做检测。",
+          "importance": 4,
+          "importanceReason": "首个此类FDA批准，影响筛查路径，同时存在重要漏检与误报边界。",
+          "tags": [
+            "癌症筛查",
+            "Galleri",
+            "FDA",
+            "检测性能"
+          ],
+          "sources": [
+            {
+              "title": "FDA 12月15日原始批准公告与临床数据",
+              "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+            },
+            {
+              "title": "FDA批准产品页：适用人群、局限与后续检查",
+              "url": "https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005"
+            }
+          ],
+          "images": [],
+          "imageNote": "实际读取的FDA原始公告与产品页未检得对应检测事件图片直链；不使用机构标识或通用抽血照片代替。",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "health-2026-12-16-ianalumab-approval",
+          "title": "美国批准重症干燥综合征靶向治疗，感染风险仍需管理",
+          "category": "医学",
+          "summary": "12月15日，美国FDA批准Khondaya（ianalumab-bdux），用于成人重症干燥综合征；不是面向所有口干、眼干者的治疗。证据来自两项安慰剂对照人体临床试验，纳入中至重度患者、主要在48周评估疾病活动，重症人群出现改善；不能外推为所有患者均有效或已经治愈。FDA列出全身及局部注射相关反应、某些白细胞减少和感染风险，长期疗效与安全性仍须随访。",
+          "analysis": "为什么值得关注及适用范围：重症患者在美国首次有此类获批靶向选择，但是否适用需专业评估。厂商称欧洲、中国、日本已提交申请，提交不等于获批；不能据新闻自行购药或换药。",
+          "importance": 4,
+          "importanceReason": "正式批准为治疗选择有限的重症患者增加路径，但适用范围受限并有免疫相关安全风险。",
+          "tags": [
+            "干燥综合征",
+            "ianalumab",
+            "Khondaya",
+            "FDA",
+            "自身免疫"
+          ],
+          "sources": [
+            {
+              "title": "FDA原始批准公告：适应证、两项试验与不良反应",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+            },
+            {
+              "title": "Novartis 12月15日公告：其他地区仍为申报状态",
+              "url": "https://www.novartis.com/news/media-releases/novartis-receives-fda-approval-khondaya-ianalumab-first-targeted-treatment-sjogrens-disease"
+            }
+          ],
+          "images": [],
+          "imageNote": "FDA原始公告仅见机构及导航标识，未核得与本次批准直接对应的可用真实图片，不以药盒营销图凑数。",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "health-2026-12-16-bpd-ds-hormones",
+          "title": "小样本术后研究：肠道激素变化与减重相关，不等于因果",
+          "category": "减重",
+          "summary": "12月15日《International Journal of Obesity》发表人体研究：入组32名BMI≥50的严重肥胖成人和41名健康对照，使用270千卡标准餐检测代谢及肠道激素；摘要报告18人于袖状胃联合胆胰转流／十二指肠转位术后1.5—2.5年重复检测。术后活性GLP-1升高、部分代谢指标接近对照，BMI变化与GLP-1及胰岛素曲线下面积变化相关。证据为非随机观察性前后比较，样本小、不同指标可用人数不同、对照年龄不同，不能证明激素变化导致减重，也不能比较手术与药物孰优。",
+          "analysis": "为什么值得关注及适用范围：为严重肥胖的代谢机制提供线索，不能推广为普通超重者的手术建议或快速减肥方案。此术式有营养缺乏风险，长期管理仍需营养、功能与安全随访，体重下降不能替代可持续健康结局。",
+          "importance": 3,
+          "importanceReason": "当天同行评审人体机制研究，但规模小、非随机，尚不足以改变临床选择。",
+          "tags": [
+            "肥胖",
+            "减重代谢手术",
+            "GLP-1",
+            "营养",
+            "观察性研究"
+          ],
+          "sources": [
+            {
+              "title": "同行评审原论文全文：设计、样本、结果及术后营养风险",
+              "url": "https://www.nature.com/articles/s41366-026-02264-3"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41366-026-02264-3/MediaObjects/41366_2026_2264_Fig1_HTML.png",
+              "alt": "原论文图1：健康对照、严重肥胖术前与术后餐后180分钟血糖及激素变化",
+              "sourceUrl": "https://www.nature.com/articles/s41366-026-02264-3",
+              "caption": "原论文图1；小样本组均值与误差线，不能作为个人预期效果或手术与药物的直接比较。"
+            }
+          ],
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
     {
       "id": "health-2026-12-15",
       "collectionId": "health",
