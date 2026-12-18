@@ -2,8 +2,194 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-17T01:02:26Z",
+  "updatedAt": "2026-12-18T01:05:06Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-18",
+      "collectionId": "daily-brief",
+      "date": "2026-12-18",
+      "title": "最新资讯｜2026-12-18",
+      "summary": "美光最新业绩、Claude跨应用听写、Copilot dotfiles云同步、Physika 0.2.1，以及英国央行维持4%利率。",
+      "analysis": "AI能力正在进入输入、开发与制作链路；同时用现金流和资本投入核对AI产业热度，并将央行条件性前瞻与确定行动区分。",
+      "rawText": "# 最新资讯｜2026-12-18\n\n## 今日精选\n\n精选5条：采用12月17日新公告、正式版本和北京时间18日清晨公布的业绩，已与近期归档去重。本期重点是AI实际工作流、游戏制作工具，以及AI投资与融资环境。\n\n### 1．美光首季营收636亿美元，AI存储热度需结合现金流与投入看\n\n事件／发布日期：2026-12-17。\n\n美光12月17日美股盘后公布2027财年首季（截至12月3日）业绩：营收636.13亿美元，上年同期136.43亿美元、前季542.29亿美元，GAAP净利润472.11亿美元。经营现金流482.5亿美元，净资本开支117.3亿美元，调整后自由现金流365.2亿美元；后两项采用公司非GAAP口径。第二财季营收指引为680亿±15亿美元，并新增360亿美元回购授权，均应与已实现业绩区分，授权不等于已完成回购。\n\n为什么值得关注：AI算力需求正通过存储产业的收入、现金流和扩产投入兑现，不能只看模型公司或GPU。后续需验证毛利、客户需求与资本开支能否持续匹配，单季高增长不足以保证估值或股价回报。\n\n重要性：4/5。最新头部存储厂商财报为AI基础设施景气提供可核对的收入、现金流及投资数据。\n\n![美光X100固态硬盘资料图，来自本次财报中文报道](https://content-media.investing.com/news/Micron_800x533_L_1634733965.jpg)\n\n[图片出处](https://cn.investing.com/news/stock-market-news/article-3719736)。中文报道采用的Reuters产品资料图；并非本季新品或HBM照片，财务数字见官方报表。\n\n来源：[美光官方原始财报PDF：实绩、指引与非GAAP调节](https://micron.gcs-web.com/node/51311/pdf)｜[智通财经／英为财情中文交叉报道](https://cn.investing.com/news/stock-market-news/article-3719736)。\n\n### 2．Claude桌面听写进入beta，可把语音写进其他应用\n\n事件／发布日期：2026-12-17。\n\nAnthropic于12月17日开始推出Quick write beta，覆盖Claude Desktop的macOS、Windows和Linux X11，并面向Free、Pro、Max、Ultra个人计划。启用后按住对应快捷键说话，文字输入到当前光标位置；默认会整理口述，也可关闭整理以保留原话。macOS需要麦克风和辅助功能权限，受Claude设备策略管理的电脑须由管理员开启，尚不能概括为所有设备已默认可用。\n\n为什么值得关注：AI输入正从单个聊天窗口进入邮件、编辑器等现有工作流，语音入口的价值更接近减少应用切换。产品集成仍要区分听写、文字整理和执行操作，当前公告没有把它描述为可自主操作其他应用的通用智能体。\n\n重要性：3/5。已开始beta开放、可直接改变日常桌面输入方式，但覆盖受平台与设备策略限制。\n\n![Claude Quick write官方界面示例：口述文字输入邮件草稿](https://assets.claude.com/87d3809941efed2ffb9db6cd34dd8b32cbfbf965.png)\n\n[图片出处](https://claude.com/changelog/dictate-with-quick-write)。官方演示界面，示例邮件内容不代表用户真实邮件。\n\n来源：[Claude官方12月17日发布日志：计划、系统与权限条件](https://claude.com/changelog/dictate-with-quick-write)。\n\n### 3．Copilot云会话支持dotfiles，个人技能和Agent配置可跨项目复用\n\n事件／发布日期：2026-12-17。\n\nGitHub于12月17日宣布，Copilot云会话可从用户指定dotfiles仓库读取.copilot目录，让个人skills、自定义agents和instructions随云会话跨项目使用，包括从github.com或GitHub Mobile发起的会话。用户需在云端设置中选择仓库并开启同步，技能和Agent会显示在Customize的Installed页。功能已用于github.com和GitHub Enterprise Cloud；GitHub Enterprise Server支持计划放在3.25，不能写成当前服务器版已具备。\n\n为什么值得关注：个人工作方式开始与项目代码分开管理，可减少每次云会话重配助手的成本。团队可据此评估个人配置与仓库规则的分工；同步配置定义本身不代表手机获得本机文件系统或所有企业资源的权限。\n\n重要性：3/5。正式可用的配置复用机制，直接影响云端与移动入口的开发实践。\n\n![Copilot Customize页展示从dotfiles同步的个人技能与自定义Agent](https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg)\n\n[图片出处](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)。GitHub官方功能界面截图。\n\n来源：[GitHub原始Changelog：目录、启用步骤与服务版本](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)。\n\n### 4．Physika发布0.2.1：Blender破坏模拟可接编程Agent，性能须自行复现\n\n事件／发布日期：2026-12-17。\n\n开源Physika在12月16日发布首版后，于17日推出0.2.1，修复Blender同会话升级后的导入失败；它基于Jolt，提供刚体、断裂和破坏模拟，可经Blender、Python或命令行供编程Agent调用。当前README在8个双边完成烘焙的作者基准场景中报告2.4—21.9倍加速，依赖指定Blender版本、Linux主机与场景；百万骨牌的Blender时间来自小样本外推，不能当独立、通用的“22倍提速”。核心引擎可选MIT或Apache-2.0，Blender插件为GPL-3.0-or-later；当前主要为CPU刚体与破坏，液体、布料等仍属路线图。\n\n为什么值得关注：适合游戏过场、破坏效果和自动化资产制作的试验，把搭场景、烘焙、看帧再修改连接成流程。它还是早期0.x工具，优先在项目副本用代表性场景复现结果，并分别核对引擎与插件许可，不能直接替代完整游戏物理系统。\n\n重要性：3/5。近期新开源且有明确版本和复现实例，工程价值较高，但成熟度和作者自测存在边界。\n\n![Physika官方演示：同一建筑与撞击物的两种烘焙对照](https://raw.githubusercontent.com/voyager-so/physika/main/docs/images/hero.webp)\n\n[图片出处](https://github.com/voyager-so/physika)。作者仓库演示图；画面与耗时属于作者测试，不是独立评测。\n\n来源：[官方仓库：基准方法、平台条件、局限与许可](https://github.com/voyager-so/physika)｜[官方0.2.1发布记录：12月17日修复内容](https://github.com/voyager-so/physika/releases/tag/v0.2.1)。\n\n### 5．英国央行5比4维持4%，暂停加息不等于转向宽松\n\n事件／发布日期：2026-12-17。\n\n英国央行12月17日公布、16日结束的会议以5比4维持Bank Rate在4%，另外4人主张提高25个基点至4.25%。11月CPI同比3.6%、服务价格通胀3.7%，均与前月持平；央行预测2027年中CPI可能升至约4%，低于此前峰值预测，仍高于2%目标。央行认为近期证据不足以支持连续加息，但明确最早2月仍可能再加息，属于条件性前瞻而非已决定的行动。\n\n为什么值得关注：主要经济体资金成本仍受通胀、能源传导和增长韧性共同约束，维持利率与宽松周期是不同信号。评估科技估值、海外融资和外汇敞口时，应继续观察后续数据与政策分歧，不能据单次会议预判资产必涨跌。\n\n重要性：4/5。主要央行最新政策决定、票数接近且保留进一步收紧可能，影响全球融资与市场预期。\n\n![英国央行2026年12月货币政策说明视频官方封面](https://www.bankofengland.co.uk/-/media/boe/images/vimeo-thumbnails/mpc/mpc-december-2026.jpg?h=1080&iar=0&w=1080&hash=70AA3E36C8AE9AF7F0BA02C75A56B01E)\n\n[图片出处](https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate)。当期官方视频封面；利率与投票数据以原始纪要为准。\n\n来源：[英国央行12月原始政策摘要与会议纪要](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content)｜[英国央行当期决定说明与配套视频](https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate)。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-18T01:05:06Z；Asia/Shanghai报告日期。优先检索过去24小时并回看2026-12-12至12-18；读取2026年9—12月归档去重。综合英文官方发布、中文科技财经报道、GitHub开源版本及作者基准研究；实际读取美光官方财报PDF（200并提取全部页）、智通财经报道、Claude及GitHub日志、英国央行12月纪要和当期说明、Physika README与GitHub releases API。部分网页浏览提取失败后通过公开HTTPS直接读取；Physika数据标明作者自测而非同行评审或独立结论，百万骨牌比较保留外推限制。五张图均从来源实际检索、公开HTTPS GET 200、PIL解码与目视核对；央行图首次403后带普通浏览器标识和出处Referer可公开加载，URL的hash为网站静态转换参数，未使用过期签名。重要性4用于重要业绩或宏观决定，3用于开发和创作工具变化。未写入私人信息或凭据。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-18-micron-q127",
+          "title": "美光首季营收636亿美元，AI存储热度需结合现金流与投入看",
+          "category": "全球科技与商业",
+          "publishedAt": "2026-12-17",
+          "summary": "美光12月17日美股盘后公布2027财年首季（截至12月3日）业绩：营收636.13亿美元，上年同期136.43亿美元、前季542.29亿美元，GAAP净利润472.11亿美元。经营现金流482.5亿美元，净资本开支117.3亿美元，调整后自由现金流365.2亿美元；后两项采用公司非GAAP口径。第二财季营收指引为680亿±15亿美元，并新增360亿美元回购授权，均应与已实现业绩区分，授权不等于已完成回购。",
+          "analysis": "为什么值得关注：AI算力需求正通过存储产业的收入、现金流和扩产投入兑现，不能只看模型公司或GPU。后续需验证毛利、客户需求与资本开支能否持续匹配，单季高增长不足以保证估值或股价回报。",
+          "importance": 4,
+          "importanceReason": "最新头部存储厂商财报为AI基础设施景气提供可核对的收入、现金流及投资数据。",
+          "tags": [
+            "美光",
+            "Micron",
+            "AI基础设施",
+            "存储芯片",
+            "财报",
+            "资本开支"
+          ],
+          "sources": [
+            {
+              "title": "美光官方原始财报PDF：实绩、指引与非GAAP调节",
+              "url": "https://micron.gcs-web.com/node/51311/pdf"
+            },
+            {
+              "title": "智通财经／英为财情中文交叉报道",
+              "url": "https://cn.investing.com/news/stock-market-news/article-3719736"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://content-media.investing.com/news/Micron_800x533_L_1634733965.jpg",
+              "alt": "美光X100固态硬盘资料图，来自本次财报中文报道",
+              "sourceUrl": "https://cn.investing.com/news/stock-market-news/article-3719736",
+              "caption": "中文报道采用的Reuters产品资料图；并非本季新品或HBM照片，财务数字见官方报表。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-18-claude-quick-write",
+          "title": "Claude桌面听写进入beta，可把语音写进其他应用",
+          "category": "AI与智能体",
+          "publishedAt": "2026-12-17",
+          "summary": "Anthropic于12月17日开始推出Quick write beta，覆盖Claude Desktop的macOS、Windows和Linux X11，并面向Free、Pro、Max、Ultra个人计划。启用后按住对应快捷键说话，文字输入到当前光标位置；默认会整理口述，也可关闭整理以保留原话。macOS需要麦克风和辅助功能权限，受Claude设备策略管理的电脑须由管理员开启，尚不能概括为所有设备已默认可用。",
+          "analysis": "为什么值得关注：AI输入正从单个聊天窗口进入邮件、编辑器等现有工作流，语音入口的价值更接近减少应用切换。产品集成仍要区分听写、文字整理和执行操作，当前公告没有把它描述为可自主操作其他应用的通用智能体。",
+          "importance": 3,
+          "importanceReason": "已开始beta开放、可直接改变日常桌面输入方式，但覆盖受平台与设备策略限制。",
+          "tags": [
+            "Anthropic",
+            "Claude Desktop",
+            "Quick write",
+            "语音输入",
+            "跨应用"
+          ],
+          "sources": [
+            {
+              "title": "Claude官方12月17日发布日志：计划、系统与权限条件",
+              "url": "https://claude.com/changelog/dictate-with-quick-write"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/87d3809941efed2ffb9db6cd34dd8b32cbfbf965.png",
+              "alt": "Claude Quick write官方界面示例：口述文字输入邮件草稿",
+              "sourceUrl": "https://claude.com/changelog/dictate-with-quick-write",
+              "caption": "官方演示界面，示例邮件内容不代表用户真实邮件。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-18-copilot-dotfiles",
+          "title": "Copilot云会话支持dotfiles，个人技能和Agent配置可跨项目复用",
+          "category": "软件工程与开发工具",
+          "publishedAt": "2026-12-17",
+          "summary": "GitHub于12月17日宣布，Copilot云会话可从用户指定dotfiles仓库读取.copilot目录，让个人skills、自定义agents和instructions随云会话跨项目使用，包括从github.com或GitHub Mobile发起的会话。用户需在云端设置中选择仓库并开启同步，技能和Agent会显示在Customize的Installed页。功能已用于github.com和GitHub Enterprise Cloud；GitHub Enterprise Server支持计划放在3.25，不能写成当前服务器版已具备。",
+          "analysis": "为什么值得关注：个人工作方式开始与项目代码分开管理，可减少每次云会话重配助手的成本。团队可据此评估个人配置与仓库规则的分工；同步配置定义本身不代表手机获得本机文件系统或所有企业资源的权限。",
+          "importance": 3,
+          "importanceReason": "正式可用的配置复用机制，直接影响云端与移动入口的开发实践。",
+          "tags": [
+            "GitHub Copilot",
+            "dotfiles",
+            "Skills",
+            "Agents",
+            "云端开发",
+            "GitHub Mobile"
+          ],
+          "sources": [
+            {
+              "title": "GitHub原始Changelog：目录、启用步骤与服务版本",
+              "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg",
+              "alt": "Copilot Customize页展示从dotfiles同步的个人技能与自定义Agent",
+              "sourceUrl": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+              "caption": "GitHub官方功能界面截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-18-physika-021",
+          "title": "Physika发布0.2.1：Blender破坏模拟可接编程Agent，性能须自行复现",
+          "category": "游戏开发与技术",
+          "publishedAt": "2026-12-17",
+          "summary": "开源Physika在12月16日发布首版后，于17日推出0.2.1，修复Blender同会话升级后的导入失败；它基于Jolt，提供刚体、断裂和破坏模拟，可经Blender、Python或命令行供编程Agent调用。当前README在8个双边完成烘焙的作者基准场景中报告2.4—21.9倍加速，依赖指定Blender版本、Linux主机与场景；百万骨牌的Blender时间来自小样本外推，不能当独立、通用的“22倍提速”。核心引擎可选MIT或Apache-2.0，Blender插件为GPL-3.0-or-later；当前主要为CPU刚体与破坏，液体、布料等仍属路线图。",
+          "analysis": "为什么值得关注：适合游戏过场、破坏效果和自动化资产制作的试验，把搭场景、烘焙、看帧再修改连接成流程。它还是早期0.x工具，优先在项目副本用代表性场景复现结果，并分别核对引擎与插件许可，不能直接替代完整游戏物理系统。",
+          "importance": 3,
+          "importanceReason": "近期新开源且有明确版本和复现实例，工程价值较高，但成熟度和作者自测存在边界。",
+          "tags": [
+            "Physika",
+            "Blender",
+            "Jolt",
+            "开源",
+            "物理模拟",
+            "游戏开发",
+            "编程Agent"
+          ],
+          "sources": [
+            {
+              "title": "官方仓库：基准方法、平台条件、局限与许可",
+              "url": "https://github.com/voyager-so/physika"
+            },
+            {
+              "title": "官方0.2.1发布记录：12月17日修复内容",
+              "url": "https://github.com/voyager-so/physika/releases/tag/v0.2.1"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/voyager-so/physika/main/docs/images/hero.webp",
+              "alt": "Physika官方演示：同一建筑与撞击物的两种烘焙对照",
+              "sourceUrl": "https://github.com/voyager-so/physika",
+              "caption": "作者仓库演示图；画面与耗时属于作者测试，不是独立评测。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-18-boe-dec-hold",
+          "title": "英国央行5比4维持4%，暂停加息不等于转向宽松",
+          "category": "财经与市场",
+          "publishedAt": "2026-12-17",
+          "summary": "英国央行12月17日公布、16日结束的会议以5比4维持Bank Rate在4%，另外4人主张提高25个基点至4.25%。11月CPI同比3.6%、服务价格通胀3.7%，均与前月持平；央行预测2027年中CPI可能升至约4%，低于此前峰值预测，仍高于2%目标。央行认为近期证据不足以支持连续加息，但明确最早2月仍可能再加息，属于条件性前瞻而非已决定的行动。",
+          "analysis": "为什么值得关注：主要经济体资金成本仍受通胀、能源传导和增长韧性共同约束，维持利率与宽松周期是不同信号。评估科技估值、海外融资和外汇敞口时，应继续观察后续数据与政策分歧，不能据单次会议预判资产必涨跌。",
+          "importance": 4,
+          "importanceReason": "主要央行最新政策决定、票数接近且保留进一步收紧可能，影响全球融资与市场预期。",
+          "tags": [
+            "英国央行",
+            "Bank Rate",
+            "利率",
+            "通胀",
+            "全球市场"
+          ],
+          "sources": [
+            {
+              "title": "英国央行12月原始政策摘要与会议纪要",
+              "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content"
+            },
+            {
+              "title": "英国央行当期决定说明与配套视频",
+              "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.bankofengland.co.uk/-/media/boe/images/vimeo-thumbnails/mpc/mpc-december-2026.jpg?h=1080&iar=0&w=1080&hash=70AA3E36C8AE9AF7F0BA02C75A56B01E",
+              "alt": "英国央行2026年12月货币政策说明视频官方封面",
+              "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+              "caption": "当期官方视频封面；利率与投票数据以原始纪要为准。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-17",
       "collectionId": "daily-brief",
