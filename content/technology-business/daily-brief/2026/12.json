@@ -2,8 +2,205 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-20T01:09:23Z",
+  "updatedAt": "2026-12-21T01:01:50Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-21",
+      "collectionId": "daily-brief",
+      "date": "2026-12-21",
+      "title": "最新资讯｜2026-12-21",
+      "summary": "今天重点：Skydive跨平台及试用边界、DeepSeek推理存储、INTELLECT-4长程Agent栈、AI优化新硬件内核，以及poncle的四人派对新作。",
+      "analysis": "周末重要新增有限，本期集中补充近期尚未收录且有一手资料的变化；没有用宏观预测、未核实安全事件或重复模型发布填满领域配额。工程结果需连同执行框架、硬件、费用分母和验证条件一起看。",
+      "rawText": "# 最新资讯｜2026-12-21\n\n检索截至2026年12月21日早间。周末新增较少，以下含12月18日尚未收录的重要发布；原始事件与本次核对时间分开标示。\n\n今天重点：Skydive跨平台及试用边界、DeepSeek推理存储、INTELLECT-4长程Agent栈、AI优化新硬件内核，以及poncle的四人派对新作。\n\n## 1. Skydive已支持Windows，Plus限时试用与Pro共享额度须分清\n\n**原始事件/发布日期：2026-12-18；本次核对：2026-12-21。**\n\nOpenAI在12月18日更新公告，确认Skydive进入Windows版ChatGPT桌面应用；本栏目此前只收录Mac首发，此次补充跨平台开放。12月21日核对的帮助文档还列出节日灰度试用：符合地区条件的Plus及Business Standard用户，每周可免费试用Default速度最多60分钟，统一于2027年1月2日10:00美国太平洋时间结束，即北京时间1月3日02:00。试用的一小时独立于常规Codex额度；Pro和Business Premium的正常使用则与ChatGPT Work、Codex共享额度，后台聆听也计入消耗。\n\n![ChatGPT侧栏中的Skydive入口及提示文字](https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=3840&q=90&fm=webp)\n\n图片：官方通用入口示例图，不作为Windows具体界面的截图。 [出处](https://openai.com/index/meet-skydive/)\n\n**为什么值得关注：**桌面Agent的实际可用性同时取决于系统、账号、地区和额度类型，不能把短期试用理解为永久权益。适合先用可复核的日常任务测试操作稳定性，再决定是否扩大使用；本次没有把旧首发重述为新模型发布。\n\n来源：[官方公告12月18日更新](https://openai.com/index/meet-skydive/)；[Mac与Windows使用及额度说明](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)；[节日试用规则](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)。\n\n重要性：4/5。新增Windows渠道及已核实的试用边界，直接影响桌面用户的可用性和成本。\n\n## 2. DeepSeek更新3FS vnext：推理缓存可直接访问存储块\n\n**原始事件/发布日期：2026-12-18；本次核对：2026-12-21。**\n\n【12月18日事件，未收录补充】DeepSeek更新开源分布式文件系统3FS并切换默认分支至vnext，新增纠删码与专用KVCache客户端；客户端通过chunk API直接访问存储服务，区别于过去将缓存当普通文件保存。官方README披露，其300节点推理缓存实例约存100PiB，单日单请求中位读取延迟14.7毫秒，一周平均缓存命中率约为Flash 95.0%、Pro 97.6%。这些是特定生产集群的观测值，并非部署到任意集群都能复现的承诺，也不等于API缓存留存服务保证。\n\n![3FS官方系统架构图，展示元数据与数据路径](https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png)\n\n图片：来自3FS vnext官方README。 [出处](https://github.com/deepseek-ai/3FS/blob/vnext/README.md)\n\n**为什么值得关注：**长上下文Agent的成本优化开始深入SSD、网络与缓存管理，而非只看模型每token报价。3FS面向SSD/RDMA等大规模环境，中小团队应先测自身流量、维护成本和小I/O特征，不宜按大型集群数字推算直接收益。\n\n来源：[3FS vnext官方README](https://github.com/deepseek-ai/3FS/blob/vnext/README.md)；[IT之家12月19日报道与事件日期](https://www.ithome.com/1/044/502.htm)。\n\n重要性：4/5。开源存储新增推理缓存路径及生产口径，影响大规模推理部署与成本分析。\n\n## 3. INTELLECT-4开放权重与训练栈，长程Agent要连同执行框架一起评估\n\n**原始事件/发布日期：2026-12-18；本次核对：2026-12-21。**\n\n【12月18日发布，未收录补充】Prime Intellect发布INTELLECT-4：总参数284B、每token激活13B、100万token上下文的纯文本MoE模型，从DeepSeek-V4-Flash-Base完成后训练，权重采用MIT许可证。模型围绕Prime Agent共同训练，通过持久Python内核调用工具、委派子任务并压缩上下文，相关prime-rl、verifiers和Agent栈也开放。官方评测采用不同模型各自的生产执行框架，INTELLECT-4使用原生RLM框架；因此横向成绩包含模型和框架共同作用，不能解释成纯模型能力的同条件比较。\n\n![INTELLECT-4官方发布主图](https://www.primeintellect.ai/blog/intellect-4/cover.jpg?v=aed4d9016b1f)\n\n图片：Prime Intellect官方发布配图。 [出处](https://www.primeintellect.ai/blog/intellect-4)\n\n**为什么值得关注：**对长时间软件与知识任务，值得复现的是执行框架、恢复机制和上下文策略，而非单个榜单分数。13B激活参数也不意味着只需装下13B权重，自部署仍须核算完整模型、缓存和运行时资源。\n\n来源：[官方发布与评测口径](https://www.primeintellect.ai/blog/intellect-4)；[官方模型卡及MIT许可证](https://huggingface.co/PrimeIntellect/INTELLECT-4)；[原始技术报告PDF](https://www.primeintellect.ai/papers/intellect-4.pdf)。\n\n重要性：4/5。权重、技术报告和Agent训练执行链同时可获得，具备实际复现价值。\n\n## 4. OpenAI与Etched展示AI优化推理内核：97%是特定roofline参照\n\n**原始事件/发布日期：2026-12-18；本次核对：2026-12-21。**\n\n【12月18日研究展示，未收录补充】OpenAI与Etched披露，模型在获得新硬件架构及编程文档后，用28小时生成并优化Kimi-K3 Gated MLA内核，达到该工作负载估算roofline的97%，输出余弦相似度超过0.999。在另一项已有优化基线的Kimi-K3测试中，每芯片prefill吞吐经30小时优化提高14.2%。这是厂商合作展示，roofline指计算与内存带宽约束下的估算性能上限，不能读成所有应用达到芯片理论峰值97%，也不是端到端服务统一提速97%。\n\n![OpenAI与Etched推理优化文章的官方标题配图](https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill)\n\n图片：官方文章配图，不是独立硬件实测照片。 [出处](https://openai.com/index/faster-inference-with-etched/)\n\n**为什么值得关注：**AI辅助工程正从应用代码走向新硬件适配；有价值的实践是以数值校验和实测性能形成反馈循环。结果尚不能替代独立复现、完整模型回归或量产环境下的成本与稳定性验证。\n\n来源：[OpenAI与Etched原始结果及限制](https://openai.com/index/faster-inference-with-etched/)。\n\n重要性：4/5。展示对陌生硬件的具体工程结果，但适用范围与性能分母必须明确。\n\n## 5. 《Vampire Party》正式登陆PC，poncle把已有IP扩展为四人派对游戏\n\n**原始事件/发布日期：2026-12-18；本次核对：2026-12-21。**\n\n【12月18日正式发售，未收录补充】《Vampire Survivors》开发商poncle已在Steam推出独立作品《Vampire Party》，以3D竞技场投掷、角色特殊武器及最多四人游玩为核心，并非原作DLC。官方商店列出单人、在线及本地多人、Remote Play Together；同键盘最多支持两人，更多本地玩家需配手柄。开发者定位是约2—3小时可体验全部内容的小体量作品，当前评测样本仍不足以形成稳定口碑；此前首发限免已结束，不再作为今日免费领取信息推荐。\n\n![Vampire Party官方商店角色与游戏标题配图](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/59618e2493ca9082dfbce1f6dadb2631e53e28a5/capsule_616x353.jpg?t=1797637102)\n\n图片：Steam官方商店素材。 [出处](https://store.steampowered.com/app/5711280/?cc=US&l=english)\n\n**为什么值得关注：**从开发与商业角度，可观察成熟独立IP如何以小体量、不同品类和多人场景拓展受众。正式发布和玩法范围已有依据，留存、销量及长期口碑仍需后续数据，不能用原作成功直接推断新作表现。\n\n来源：[Steam官方商店与功能说明](https://store.steampowered.com/app/5711280/?cc=US&l=english)；[Gematsu发售报道（12月18日）](https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available)。\n\n重要性：3/5。知名独立团队正式推出不同品类作品，适合跟踪IP扩展方式，但暂缺充分市场结果。\n\n---\n\n周末重要新增有限，本期集中补充近期尚未收录且有一手资料的变化；没有用宏观预测、未核实安全事件或重复模型发布填满领域配额。工程结果需连同执行框架、硬件、费用分母和验证条件一起看。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-21T01:01:50Z；报告日期采用Asia/Shanghai。检索12月20日至21日早间消息，回查近7天未收录事件；本期原始发布多为12月18日，逐项明确日期，Skydive帮助及试用规则于本次实际核对。读取本栏目近期月文件去重，综合英文官方公告、产品文档、论文和模型卡、GitHub开源资料及中文科技报道。5张图片均从实际来源提取或解析其相对路径，经公开HTTPS GET 200、解码及目视核对。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-21-skydive",
+          "title": "Skydive已支持Windows，Plus限时试用与Pro共享额度须分清",
+          "category": "AI / 产品与智能体",
+          "publishedAt": "2026-12-18",
+          "summary": "OpenAI在12月18日更新公告，确认Skydive进入Windows版ChatGPT桌面应用；本栏目此前只收录Mac首发，此次补充跨平台开放。12月21日核对的帮助文档还列出节日灰度试用：符合地区条件的Plus及Business Standard用户，每周可免费试用Default速度最多60分钟，统一于2027年1月2日10:00美国太平洋时间结束，即北京时间1月3日02:00。试用的一小时独立于常规Codex额度；Pro和Business Premium的正常使用则与ChatGPT Work、Codex共享额度，后台聆听也计入消耗。",
+          "analysis": "桌面Agent的实际可用性同时取决于系统、账号、地区和额度类型，不能把短期试用理解为永久权益。适合先用可复核的日常任务测试操作稳定性，再决定是否扩大使用；本次没有把旧首发重述为新模型发布。",
+          "importance": 4,
+          "importanceReason": "新增Windows渠道及已核实的试用边界，直接影响桌面用户的可用性和成本。",
+          "tags": [
+            "OpenAI",
+            "Skydive",
+            "Windows",
+            "桌面Agent",
+            "额度"
+          ],
+          "sources": [
+            {
+              "title": "官方公告12月18日更新",
+              "url": "https://openai.com/index/meet-skydive/"
+            },
+            {
+              "title": "Mac与Windows使用及额度说明",
+              "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows"
+            },
+            {
+              "title": "节日试用规则",
+              "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=3840&q=90&fm=webp",
+              "alt": "ChatGPT侧栏中的Skydive入口及提示文字",
+              "caption": "官方通用入口示例图，不作为Windows具体界面的截图。",
+              "sourceUrl": "https://openai.com/index/meet-skydive/"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-21-3fs",
+          "title": "DeepSeek更新3FS vnext：推理缓存可直接访问存储块",
+          "category": "软件工程 / AI基础设施",
+          "publishedAt": "2026-12-18",
+          "summary": "【12月18日事件，未收录补充】DeepSeek更新开源分布式文件系统3FS并切换默认分支至vnext，新增纠删码与专用KVCache客户端；客户端通过chunk API直接访问存储服务，区别于过去将缓存当普通文件保存。官方README披露，其300节点推理缓存实例约存100PiB，单日单请求中位读取延迟14.7毫秒，一周平均缓存命中率约为Flash 95.0%、Pro 97.6%。这些是特定生产集群的观测值，并非部署到任意集群都能复现的承诺，也不等于API缓存留存服务保证。",
+          "analysis": "长上下文Agent的成本优化开始深入SSD、网络与缓存管理，而非只看模型每token报价。3FS面向SSD/RDMA等大规模环境，中小团队应先测自身流量、维护成本和小I/O特征，不宜按大型集群数字推算直接收益。",
+          "importance": 4,
+          "importanceReason": "开源存储新增推理缓存路径及生产口径，影响大规模推理部署与成本分析。",
+          "tags": [
+            "DeepSeek",
+            "3FS",
+            "vnext",
+            "KVCache",
+            "存储",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "3FS vnext官方README",
+              "url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md"
+            },
+            {
+              "title": "IT之家12月19日报道与事件日期",
+              "url": "https://www.ithome.com/1/044/502.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png",
+              "alt": "3FS官方系统架构图，展示元数据与数据路径",
+              "caption": "来自3FS vnext官方README。",
+              "sourceUrl": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-21-prime",
+          "title": "INTELLECT-4开放权重与训练栈，长程Agent要连同执行框架一起评估",
+          "category": "AI / 开源与研究",
+          "publishedAt": "2026-12-18",
+          "summary": "【12月18日发布，未收录补充】Prime Intellect发布INTELLECT-4：总参数284B、每token激活13B、100万token上下文的纯文本MoE模型，从DeepSeek-V4-Flash-Base完成后训练，权重采用MIT许可证。模型围绕Prime Agent共同训练，通过持久Python内核调用工具、委派子任务并压缩上下文，相关prime-rl、verifiers和Agent栈也开放。官方评测采用不同模型各自的生产执行框架，INTELLECT-4使用原生RLM框架；因此横向成绩包含模型和框架共同作用，不能解释成纯模型能力的同条件比较。",
+          "analysis": "对长时间软件与知识任务，值得复现的是执行框架、恢复机制和上下文策略，而非单个榜单分数。13B激活参数也不意味着只需装下13B权重，自部署仍须核算完整模型、缓存和运行时资源。",
+          "importance": 4,
+          "importanceReason": "权重、技术报告和Agent训练执行链同时可获得，具备实际复现价值。",
+          "tags": [
+            "Prime Intellect",
+            "INTELLECT-4",
+            "RLM",
+            "Agent",
+            "MIT",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "官方发布与评测口径",
+              "url": "https://www.primeintellect.ai/blog/intellect-4"
+            },
+            {
+              "title": "官方模型卡及MIT许可证",
+              "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+            },
+            {
+              "title": "原始技术报告PDF",
+              "url": "https://www.primeintellect.ai/papers/intellect-4.pdf"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.primeintellect.ai/blog/intellect-4/cover.jpg?v=aed4d9016b1f",
+              "alt": "INTELLECT-4官方发布主图",
+              "caption": "Prime Intellect官方发布配图。",
+              "sourceUrl": "https://www.primeintellect.ai/blog/intellect-4"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-21-etched",
+          "title": "OpenAI与Etched展示AI优化推理内核：97%是特定roofline参照",
+          "category": "软件工程 / 芯片与推理",
+          "publishedAt": "2026-12-18",
+          "summary": "【12月18日研究展示，未收录补充】OpenAI与Etched披露，模型在获得新硬件架构及编程文档后，用28小时生成并优化Kimi-K3 Gated MLA内核，达到该工作负载估算roofline的97%，输出余弦相似度超过0.999。在另一项已有优化基线的Kimi-K3测试中，每芯片prefill吞吐经30小时优化提高14.2%。这是厂商合作展示，roofline指计算与内存带宽约束下的估算性能上限，不能读成所有应用达到芯片理论峰值97%，也不是端到端服务统一提速97%。",
+          "analysis": "AI辅助工程正从应用代码走向新硬件适配；有价值的实践是以数值校验和实测性能形成反馈循环。结果尚不能替代独立复现、完整模型回归或量产环境下的成本与稳定性验证。",
+          "importance": 4,
+          "importanceReason": "展示对陌生硬件的具体工程结果，但适用范围与性能分母必须明确。",
+          "tags": [
+            "OpenAI",
+            "Etched",
+            "推理内核",
+            "性能优化",
+            "AI编程"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI与Etched原始结果及限制",
+              "url": "https://openai.com/index/faster-inference-with-etched/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+              "alt": "OpenAI与Etched推理优化文章的官方标题配图",
+              "caption": "官方文章配图，不是独立硬件实测照片。",
+              "sourceUrl": "https://openai.com/index/faster-inference-with-etched/"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-21-game",
+          "title": "《Vampire Party》正式登陆PC，poncle把已有IP扩展为四人派对游戏",
+          "category": "游戏 / 行业与产品",
+          "publishedAt": "2026-12-18",
+          "summary": "【12月18日正式发售，未收录补充】《Vampire Survivors》开发商poncle已在Steam推出独立作品《Vampire Party》，以3D竞技场投掷、角色特殊武器及最多四人游玩为核心，并非原作DLC。官方商店列出单人、在线及本地多人、Remote Play Together；同键盘最多支持两人，更多本地玩家需配手柄。开发者定位是约2—3小时可体验全部内容的小体量作品，当前评测样本仍不足以形成稳定口碑；此前首发限免已结束，不再作为今日免费领取信息推荐。",
+          "analysis": "从开发与商业角度，可观察成熟独立IP如何以小体量、不同品类和多人场景拓展受众。正式发布和玩法范围已有依据，留存、销量及长期口碑仍需后续数据，不能用原作成功直接推断新作表现。",
+          "importance": 3,
+          "importanceReason": "知名独立团队正式推出不同品类作品，适合跟踪IP扩展方式，但暂缺充分市场结果。",
+          "tags": [
+            "poncle",
+            "Vampire Party",
+            "PC",
+            "Steam",
+            "独立游戏",
+            "本地多人"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方商店与功能说明",
+              "url": "https://store.steampowered.com/app/5711280/?cc=US&l=english"
+            },
+            {
+              "title": "Gematsu发售报道（12月18日）",
+              "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/59618e2493ca9082dfbce1f6dadb2631e53e28a5/capsule_616x353.jpg?t=1797637102",
+              "alt": "Vampire Party官方商店角色与游戏标题配图",
+              "caption": "Steam官方商店素材。",
+              "sourceUrl": "https://store.steampowered.com/app/5711280/?cc=US&l=english"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-20",
       "collectionId": "daily-brief",
