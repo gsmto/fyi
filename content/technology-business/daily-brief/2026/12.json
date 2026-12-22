@@ -2,8 +2,185 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-21T01:01:50Z",
+  "updatedAt": "2026-12-22T01:07:51Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-22",
+      "collectionId": "daily-brief",
+      "date": "2026-12-22",
+      "title": "最新资讯｜2026-12-22",
+      "summary": "Claude 双模型更新与 API 迁移、Bun 原生编译、12月 LPR、007 续作及 Swift MCP SDK 1.0，精选5条。",
+      "analysis": "今天优先关注模型调用兼容性和真实工作负载表现。工具与协议升级提供新能力，但性能数字、稳定性与商业结果仍须结合各自条件判断。",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-22T01:07:51Z；日期采用Asia/Shanghai。先读取本栏目2026年9月至12月月文件，对近期报告去重；检索12月21日至22日早间新增，并回查12月15日至22日近7天未收录的重要事件。综合英文官方模型与产品公告、Swift和MCP技术文档及GitHub开源资料、中文官方金融通知和科技信息检索；关键事实回到一手资料。12月17日、18日条目为近7天补充，正文逐项标明原始日期。4张图片从实际来源提取，经公开HTTPS GET 200、解码和目视确认；LPR缺图原因已记入正文与条目。",
+      "score": 4,
+      "items": [
+        {
+          "title": "Claude Opus 5.6、Sonnet 5.6 发布，API 迁移需注意强制思考",
+          "category": "AI / 大模型",
+          "publishedAt": "2026-12-21",
+          "summary": "Anthropic 于12月21日发布 Opus 5.6 与 Sonnet 5.6，并加入可创建、编辑和导出3D模型的 3D Builds。Claude 免费版默认使用 Sonnet 5.6，付费版可用两款模型；Claude Platform 标准价格按每百万输入/输出 token 计，Opus 为4/20美元，Sonnet 为2/10美元。两款模型均始终启用思考，显式关闭思考的请求会报错，升级前需要调整调用参数。",
+          "analysis": "这直接影响编码智能体的模型选型、预算与兼容性：迁移应同时回归延迟、输出质量和 token 消耗。官方展示的能力提升属于厂商报告，不能据此认为现有工作流会等比例提效。",
+          "importance": 4,
+          "importanceReason": "头部模型与产品同步更新，并带来明确的 API 参数和成本变化。",
+          "tags": [
+            "Anthropic",
+            "Claude Opus 5.6",
+            "Claude Sonnet 5.6",
+            "API",
+            "智能体",
+            "3D Builds"
+          ],
+          "sources": [
+            {
+              "title": "Anthropic：Claude Opus 5.6 and Sonnet 5.6",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+              "alt": "Claude Opus 5.6 与 Sonnet 5.6 官方发布图",
+              "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          ],
+          "id": "daily-brief-2026-12-22-claude-5-6"
+        },
+        {
+          "title": "Bun 1.5 将 TypeScript 编译为机器码，冷启动收益与长期吞吐要分开看",
+          "category": "软件工程 / 开发工具",
+          "publishedAt": "2026-12-18",
+          "summary": "12月18日发布的 Bun 1.5 新增 bun compile，可将 TypeScript/JavaScript 及 npm 依赖提前编译为本机可执行文件，并集成类型检查等开发工具。官方称 Claude Code 采用该编译器后，内存和 CPU 使用各下降约40%；这是特定应用的厂商数据，不是任意项目的保证。当前编译面向宿主平台，且 Bun.serve() 与 bun build 的默认行为改为生产模式，升级需要检查配置。",
+          "analysis": "CLI、短任务和高频启动的服务值得实测冷启动及资源占用。持续运行的服务还需测预热后吞吐：官方示例中编译后的 Express、Fastify 分别比 Bun JIT 慢11%和20%，采用 AOT 前应确认自己的负载更看重什么。",
+          "importance": 4,
+          "importanceReason": "主流 JavaScript 工具链新增原生编译路径，同时存在影响升级的默认行为变化。",
+          "tags": [
+            "Bun 1.5",
+            "TypeScript",
+            "JavaScript",
+            "AOT",
+            "开源",
+            "性能"
+          ],
+          "sources": [
+            {
+              "title": "Bun 1.5 官方发布说明",
+              "url": "https://bun.sh/blog/bun-v1.5"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://bun.com/og/blog/bun-v1.5.png",
+              "alt": "Bun 1.5 官方发布图：将 TypeScript 编译为机器码",
+              "sourceUrl": "https://bun.sh/blog/bun-v1.5"
+            }
+          ],
+          "id": "daily-brief-2026-12-22-bun-1-5-aot"
+        },
+        {
+          "title": "12月 LPR 维持不变：1年期3.0%，5年期以上3.5%",
+          "category": "财经 / 市场",
+          "publishedAt": "2026-12-21",
+          "summary": "12月21日公布的贷款市场报价利率为1年期3.0%、5年期以上3.5%，与11月20日和10月20日的报价一致。中国人民银行授权全国银行间同业拆借中心发布该报价，在下次发布前有效。这里是贷款定价参考利率，不是所有企业贷款或个人房贷最终执行的利率。",
+          "analysis": "对融资成本和地产链的观察而言，本次没有新增的 LPR 下调刺激。实际借款利率仍受合同加减点、重定价日及银行条件影响，不能从本次不变推断后续货币政策或资产价格走势。",
+          "importance": 3,
+          "importanceReason": "最新月度融资基准数据，影响贷款与市场预期，但本次数值未变。",
+          "tags": [
+            "LPR",
+            "中国人民银行",
+            "利率",
+            "融资成本",
+            "市场"
+          ],
+          "sources": [
+            {
+              "title": "黑龙江省委金融办正式转载：2026年12月21日 LPR（来源：中国人民银行）",
+              "url": "https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c00_32006587.shtml"
+            },
+            {
+              "title": "中国银行：贷款市场报价利率历史表",
+              "url": "https://www.boc.cn/fimarkets/lilv/fd32/201310/t20131031_2591219.html"
+            }
+          ],
+          "images": [],
+          "imageMissingReason": "官方公告及利率表未提供与本次报价直接相关的可用图片，保留文字与原始数据链接。",
+          "id": "daily-brief-2026-12-22-december-lpr"
+        },
+        {
+          "title": "IO Interactive 确认《007 First Light》续作开发，自研自发行模式延续",
+          "category": "游戏 / 行业",
+          "publishedAt": "2026-12-18",
+          "summary": "IO Interactive 与 Amazon MGM Studios 于12月18日确认《007 First Light》续作正在开发，由 IOI 负责开发和发行；续作正式名称、平台与发售日期尚未公布。官方同时披露，原作截至12月15日销量超过500万份。公告中的2027年3月18日是原作 Switch 2 版本的发售日期，不能当作续作档期。",
+          "analysis": "这为知名影视 IP 的持续游戏化及独立开发商自主发行提供了新的经营案例。销量是厂商披露数据，后续仍需跟进续作实机、开发节奏和预算，尚不能评价新作质量。",
+          "importance": 3,
+          "importanceReason": "成熟主机与 PC 游戏 IP 获正式续作确认，涉及开发、发行及授权合作的延续。",
+          "tags": [
+            "IO Interactive",
+            "Amazon MGM Studios",
+            "007 First Light",
+            "单机游戏",
+            "主机",
+            "PC",
+            "行业"
+          ],
+          "sources": [
+            {
+              "title": "IO Interactive：007 First Light sequel announced",
+              "url": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f",
+              "alt": "007、IO Interactive 与 Amazon MGM Studios 续作合作官方公告图",
+              "sourceUrl": "https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced"
+            }
+          ],
+          "id": "daily-brief-2026-12-22-007-first-light-sequel"
+        },
+        {
+          "title": "Swift MCP SDK 1.0 获 Tier 1，原生应用接入智能体工具更成熟",
+          "category": "软件工程 / 智能体",
+          "publishedAt": "2026-12-17",
+          "summary": "Swift 项目与 MCP 维护团队于12月17日公布 Swift SDK 1.0 及 Tier 1 状态，支持客户端、服务器和2026-07-28版无状态 HTTP 协议。SDK 要求 Swift 6.2.3 或更新版本；官方一致性测试结果覆盖指定协议版本的客户端和服务器。MCP Apps 的 View-Host 桥接尚未实现，Tasks、Skills 与 Server Cards 等接口仍标为测试阶段。",
+          "analysis": "Swift 应用和服务的开发者可以据此评估更正式的 MCP 接入，但应逐项确认目标功能及最低系统要求。Tier 1 和协议测试通过并不等同于所有扩展都已稳定，也不替代应用自身的权限控制与输入校验。",
+          "importance": 3,
+          "importanceReason": "原生应用生态的协议 SDK 达到1.0与 Tier 1，具有直接开发实践价值，适用范围较聚焦。",
+          "tags": [
+            "Swift",
+            "MCP",
+            "SDK 1.0",
+            "智能体",
+            "开源",
+            "开发工具"
+          ],
+          "sources": [
+            {
+              "title": "Swift.org：Swift SDK for MCP reaches 1.0",
+              "url": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/"
+            },
+            {
+              "title": "MCP：Swift SDK reaches Tier 1",
+              "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/"
+            },
+            {
+              "title": "MCP 官方 Swift SDK 仓库",
+              "url": "https://github.com/modelcontextprotocol/swift-sdk"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.swift.org/assets/images/swift-sdk-for-mcp-reaches-1.0/swift-sdk-for-mcp@2x.png",
+              "alt": "Swift SDK for MCP 1.0 官方示例图：创建并运行 MCP 服务器",
+              "sourceUrl": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/"
+            }
+          ],
+          "id": "daily-brief-2026-12-22-swift-mcp-sdk-1-0"
+        }
+      ],
+      "rawText": "# 最新资讯｜2026-12-22\n\n> 截至2026年12月22日09时许（Asia/Shanghai）。优先覆盖最近24小时新增；另补充近7天尚未收录的重要事件，并明确原始发布日期。\n\nClaude 双模型更新与 API 迁移、Bun 原生编译、12月 LPR、007 续作及 Swift MCP SDK 1.0，精选5条。\n\n## 1. Claude Opus 5.6、Sonnet 5.6 发布，API 迁移需注意强制思考\n\n**事件/发布日期：2026-12-21** · **重要性：4/5**\n\n![Claude Opus 5.6 与 Sonnet 5.6 官方发布图](https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg)\n\n[图片出处](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)\n\nAnthropic 于12月21日发布 Opus 5.6 与 Sonnet 5.6，并加入可创建、编辑和导出3D模型的 3D Builds。Claude 免费版默认使用 Sonnet 5.6，付费版可用两款模型；Claude Platform 标准价格按每百万输入/输出 token 计，Opus 为4/20美元，Sonnet 为2/10美元。两款模型均始终启用思考，显式关闭思考的请求会报错，升级前需要调整调用参数。\n\n**为什么值得关注：**这直接影响编码智能体的模型选型、预算与兼容性：迁移应同时回归延迟、输出质量和 token 消耗。官方展示的能力提升属于厂商报告，不能据此认为现有工作流会等比例提效。\n\n**评分依据：**头部模型与产品同步更新，并带来明确的 API 参数和成本变化。\n\n**来源：**[Anthropic：Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)。\n\n## 2. Bun 1.5 将 TypeScript 编译为机器码，冷启动收益与长期吞吐要分开看\n\n**事件/发布日期：2026-12-18**（近7天补充） · **重要性：4/5**\n\n![Bun 1.5 官方发布图：将 TypeScript 编译为机器码](https://bun.com/og/blog/bun-v1.5.png)\n\n[图片出处](https://bun.sh/blog/bun-v1.5)\n\n12月18日发布的 Bun 1.5 新增 bun compile，可将 TypeScript/JavaScript 及 npm 依赖提前编译为本机可执行文件，并集成类型检查等开发工具。官方称 Claude Code 采用该编译器后，内存和 CPU 使用各下降约40%；这是特定应用的厂商数据，不是任意项目的保证。当前编译面向宿主平台，且 Bun.serve() 与 bun build 的默认行为改为生产模式，升级需要检查配置。\n\n**为什么值得关注：**CLI、短任务和高频启动的服务值得实测冷启动及资源占用。持续运行的服务还需测预热后吞吐：官方示例中编译后的 Express、Fastify 分别比 Bun JIT 慢11%和20%，采用 AOT 前应确认自己的负载更看重什么。\n\n**评分依据：**主流 JavaScript 工具链新增原生编译路径，同时存在影响升级的默认行为变化。\n\n**来源：**[Bun 1.5 官方发布说明](https://bun.sh/blog/bun-v1.5)。\n\n## 3. 12月 LPR 维持不变：1年期3.0%，5年期以上3.5%\n\n**事件/发布日期：2026-12-21** · **重要性：3/5**\n\n12月21日公布的贷款市场报价利率为1年期3.0%、5年期以上3.5%，与11月20日和10月20日的报价一致。中国人民银行授权全国银行间同业拆借中心发布该报价，在下次发布前有效。这里是贷款定价参考利率，不是所有企业贷款或个人房贷最终执行的利率。\n\n**为什么值得关注：**对融资成本和地产链的观察而言，本次没有新增的 LPR 下调刺激。实际借款利率仍受合同加减点、重定价日及银行条件影响，不能从本次不变推断后续货币政策或资产价格走势。\n\n**评分依据：**最新月度融资基准数据，影响贷款与市场预期，但本次数值未变。\n\n**来源：**[黑龙江省委金融办正式转载：2026年12月21日 LPR（来源：中国人民银行）](https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c00_32006587.shtml)；[中国银行：贷款市场报价利率历史表](https://www.boc.cn/fimarkets/lilv/fd32/201310/t20131031_2591219.html)。\n\n*缺图说明：官方公告及利率表未提供与本次报价直接相关的可用图片，保留文字与原始数据链接。*\n\n## 4. IO Interactive 确认《007 First Light》续作开发，自研自发行模式延续\n\n**事件/发布日期：2026-12-18**（近7天补充） · **重要性：3/5**\n\n![007、IO Interactive 与 Amazon MGM Studios 续作合作官方公告图](https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?width=1200&quality=78&hmac=8a75020e361f511d127f7c5528412f674ac8361b84e32354654d3d6b20b4ce3f)\n\n[图片出处](https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced)\n\nIO Interactive 与 Amazon MGM Studios 于12月18日确认《007 First Light》续作正在开发，由 IOI 负责开发和发行；续作正式名称、平台与发售日期尚未公布。官方同时披露，原作截至12月15日销量超过500万份。公告中的2027年3月18日是原作 Switch 2 版本的发售日期，不能当作续作档期。\n\n**为什么值得关注：**这为知名影视 IP 的持续游戏化及独立开发商自主发行提供了新的经营案例。销量是厂商披露数据，后续仍需跟进续作实机、开发节奏和预算，尚不能评价新作质量。\n\n**评分依据：**成熟主机与 PC 游戏 IP 获正式续作确认，涉及开发、发行及授权合作的延续。\n\n**来源：**[IO Interactive：007 First Light sequel announced](https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced)。\n\n## 5. Swift MCP SDK 1.0 获 Tier 1，原生应用接入智能体工具更成熟\n\n**事件/发布日期：2026-12-17**（近7天补充） · **重要性：3/5**\n\n![Swift SDK for MCP 1.0 官方示例图：创建并运行 MCP 服务器](https://www.swift.org/assets/images/swift-sdk-for-mcp-reaches-1.0/swift-sdk-for-mcp@2x.png)\n\n[图片出处](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/)\n\nSwift 项目与 MCP 维护团队于12月17日公布 Swift SDK 1.0 及 Tier 1 状态，支持客户端、服务器和2026-07-28版无状态 HTTP 协议。SDK 要求 Swift 6.2.3 或更新版本；官方一致性测试结果覆盖指定协议版本的客户端和服务器。MCP Apps 的 View-Host 桥接尚未实现，Tasks、Skills 与 Server Cards 等接口仍标为测试阶段。\n\n**为什么值得关注：**Swift 应用和服务的开发者可以据此评估更正式的 MCP 接入，但应逐项确认目标功能及最低系统要求。Tier 1 和协议测试通过并不等同于所有扩展都已稳定，也不替代应用自身的权限控制与输入校验。\n\n**评分依据：**原生应用生态的协议 SDK 达到1.0与 Tier 1，具有直接开发实践价值，适用范围较聚焦。\n\n**来源：**[Swift.org：Swift SDK for MCP reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/)；[MCP：Swift SDK reaches Tier 1](https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/)；[MCP 官方 Swift SDK 仓库](https://github.com/modelcontextprotocol/swift-sdk)。\n\n## 今日观察\n\n今天优先关注模型调用兼容性和真实工作负载表现。工具与协议升级提供新能力，但性能数字、稳定性与商业结果仍须结合各自条件判断。\n"
+    },
     {
       "id": "daily-brief-2026-12-21",
       "collectionId": "daily-brief",
