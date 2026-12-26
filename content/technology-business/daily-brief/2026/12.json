@@ -2,8 +2,185 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-25T01:00:37Z",
+  "updatedAt": "2026-12-26T01:07:37Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-26",
+      "collectionId": "daily-brief",
+      "date": "2026-12-26",
+      "title": "最新资讯｜2026-12-26",
+      "summary": "精选 Ling-Harness 首版、OpenAI Sound、Godot 开发快照、CodeRabbit 收购与 Zotero 11，关注 Agent 集成和可验证的开发流程。",
+      "analysis": "假期的重要新增较少，本期采用近7天尚未归档的实质更新。共同动向是把生成能力接入更完整的工程流程：执行框架、音频工具、引擎、生产遥测和研究资料管理都需要独立验证交付状态与使用边界。",
+      "rawText": "# 最新资讯｜2026-12-26\n\n> 截至2026年12月26日早间（Asia/Shanghai）。假期最近24小时的重要新增有限，以下精选近7天尚未归档的实质更新，均按原始日期标注。\n\n精选 Ling-Harness 首版、OpenAI Sound、Godot 开发快照、CodeRabbit 收购与 Zotero 11，关注 Agent 集成和可验证的开发流程。\n\n## 1. Ling-Harness 首发独立二进制，把长程编程约束写进执行框架\n\n**事件/发布日期：2026-12-24（近7天补充）** · **重要性：4/5**\n\n![inclusionAI Ling-Harness 官方 GitHub 项目卡](https://opengraph.githubassets.com/91325f56fd14988e0b849585f621a954a3b831ce69396a8bbe014e1d0c7acf99/inclusionAI/Ling-Harness)\n\n[图片出处](https://github.com/inclusionAI/Ling-Harness)\n\n蚂蚁 inclusionAI 的 Ling-Harness 于12月23日公开仓库，24日发布 v1.0.0，提供 macOS、Linux、Windows 的 x64/arm64 独立二进制，内置运行时。项目基于 pi，提供退化输出恢复、任务保真压缩、确定性工具语义及可选独立验证循环，并支持交互终端、无界面运行、RPC 服务和 SDK 嵌入。官方明确没有内置文件、进程、网络或凭据权限控制，默认继承启动用户权限。\n\n**为什么值得关注：**对于要把编程 Agent 接入桌面应用或长任务调度的团队，这是可研究的 MIT 许可工程参考。恢复与验证机制不等于权限隔离，正式接入仍需由宿主提供沙箱、凭据范围和运行预算，并测试中断与压缩后的任务一致性。\n\n**评分依据：**完整开放执行框架与跨平台分发，直接关联长程 Agent 的可靠性和产品集成。\n\n**来源：**[Ling-Harness 官方仓库与架构说明](https://github.com/inclusionAI/Ling-Harness)；[Ling-Harness v1.0.0 官方发布记录](https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0)。\n\n## 2. ChatGPT 与 Codex 新增 Sound，游戏和视频可用文字生成立体声音效\n\n**事件/发布日期：2026-12-23（近7天补充）** · **重要性：4/5**\n\nOpenAI 12月23日发布 Sound 系统卡，面向 ChatGPT 和 Codex 提供文字生成的立体声音效、环境声、器乐及合成语音。12月26日核对的帮助页说明，功能面向全球付费计划的网页和桌面端；ChatGPT 需使用开启较高推理的 Work，Instant 不支持，并受用量限制。当前没有 API，亦不接受音频输入，不能据此把上传录音降噪或参考音频编辑视为已开放能力。\n\n**为什么值得关注：**这把音效制作加入了原型、动画与游戏场景的迭代流程，但接入自有工具链仍要区分产品内工具和可调用 API。生成结果的时序、循环衔接与最终混音需要实际试听验证，官方未在所核对资料中给出统一的单次额度换算。\n\n**评分依据：**头部平台新增实际可用的音频创作能力，影响开发与内容原型流程，但接入范围有限。\n\n**来源：**[OpenAI：Sound System Card（12月23日）](https://deploymentsafety.openai.com/sound)；[OpenAI 帮助：Generating sound in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)。\n\n*缺图说明：核对的官方系统卡与帮助页仅提供通用标识，未找到适合本次功能发布的专属静态配图，故保留文字和原始资料。*\n\n## 3. Godot 4.9 dev 1 开启下一周期，新项目默认独立渲染线程\n\n**事件/发布日期：2026-12-23（近7天补充）** · **重要性：3/5**\n\n![Godot 官方4.9开发快照示例：Script 编辑器停靠在底部](https://godotengine.org/storage/blog/dev-snapshot-godot-4-9-dev-1/bottom-dock-script.webp)\n\n[图片出处](https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/)\n\nGodot 12月23日发布4.9首个开发快照，新项目默认启用独立渲染线程，以重叠渲染与下一帧物理、脚本等工作；已有项目不会自动改变。更新还包含多节点3D碰撞吸附、搜索结果子串高亮，以及 Script/Game 标签移到底部等编辑器改进。这是供测试的 dev 版本，独立渲染线程仍有已知问题，并非4.9正式稳定版。\n\n**为什么值得关注：**CPU 受限游戏可以在项目副本上对照帧时间、卡顿和线程相关回归，不能把潜在收益当作所有游戏都会提速。编辑器与线程默认值的变化值得提前验证，临近发售的项目仍需单独评估迁移风险。\n\n**评分依据：**开源游戏引擎出现重要默认行为与编辑流程变化，具有可测试的开发实践价值。\n\n**来源：**[Godot 官方：Dev snapshot 4.9 dev 1](https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/)。\n\n## 4. CodeRabbit 收购 Cardinal，计划将生产遥测接入 Agent 交付流程\n\n**事件/发布日期：2026-12-21（近7天补充）** · **重要性：3/5**\n\n![CodeRabbit 与 Cardinal 收购公告官方配图](https://www.coderabbit.ai/content/assets/newsroom-cardinal-acquisition-cover-47bd25c6.png)\n\n[图片出处](https://www.coderabbit.ai/newsroom/coderabbit-acquires-cardinal-observability-autonomous-software-delivery)\n\nCodeRabbit 12月21日宣布收购 Cardinal，计划把可由 Agent 查询的生产日志、指标和追踪数据接入自身平台；Cardinal 联合创始人兼 CEO Ruchir Jha 加入其工程管理团队。官方将目标描述为让上线后的证据回流到代码审查、问题定位和修复过程。首批整合产品能力计划2027年1月推出，不能把收购完成等同于客户已可使用全部功能。\n\n**为什么值得关注：**这显示 AI 软件交付正从生成与审查代码扩展到观察真实运行结果。团队可关注故障归因、变更关联和修复权限是否可验证；公告中的自动修复愿景尚不能证明具备无需人工监督的生产可靠性。\n\n**评分依据：**实际收购补齐 Agent 开发生命周期中的生产观测环节，但产品整合尚待交付。\n\n**来源：**[CodeRabbit 官方：Cardinal 收购公告](https://www.coderabbit.ai/newsroom/coderabbit-acquires-cardinal-observability-autonomous-software-delivery)。\n\n## 5. Zotero 11 正式发布，多窗口与结构化搜索改善研究工作流\n\n**事件/发布日期：2026-12-21（近7天补充）** · **重要性：3/5**\n\n![Zotero 11 官方截图：多窗口和文献库标签](https://www.zotero.org/static/images/blog/11.0/multiple-windows.1797908873.png)\n\n[图片出处](https://www.zotero.org/blog/zotero-11/)\n\nZotero 12月21日发布11.0正式版，支持多主窗口、多个文献库标签、可识别条件的快速搜索，并在从阅读器引用时建议当前页码。官方测试称大型文献库加载和 Word for Mac 引用插入明显提速，但这些是特定库规模与文档条件下的结果。更新日志同时列出插件拦截机制、Local API 改进和底层平台更新，Linux 32位支持则已结束。\n\n**为什么值得关注：**对论文、技术资料和产品研究的持续整理，多窗口与可解释的条件搜索比新增生成式功能更直接。升级前可备份资料库，并核对插件和文档编辑器集成；性能提升仍应以自己的库和长文档测试。\n\n**评分依据：**成熟开源研究工具的正式版本升级，直接改善检索、引用和资料组织效率。\n\n**来源：**[Zotero 官方：Zotero 11 发布公告](https://www.zotero.org/blog/zotero-11/)；[Zotero 官方11.0版本变更记录](https://www.zotero.org/support/changelog)。\n\n## 今日观察\n\n假期的重要新增较少，本期采用近7天尚未归档的实质更新。共同动向是把生成能力接入更完整的工程流程：执行框架、音频工具、引擎、生产遥测和研究资料管理都需要独立验证交付状态与使用边界。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于2026-12-26T01:07:37Z；日期采用Asia/Shanghai。通过GitHub连接读取规范、目录、索引和2026年9月至12月月文件；按近期条目及具体事件关键词去重。综合检索12月25日至26日早间英文与中文科技、游戏、商业及开源资讯；假期重要新增有限，本期全部为12月21日至24日尚未收录的重要更新，逐项标出原始日期，不作为25日新发布包装。关键事实核对官方GitHub README与Release元数据、OpenAI帮助与系统卡、Godot发布说明、CodeRabbit新闻室、Zotero博客与变更记录。4张已有官方配图经公开HTTPS GET 200、解码和目视确认，Sound缺图原因已记录；未生成任何音乐或音频内容。",
+      "score": 4,
+      "items": [
+        {
+          "title": "Ling-Harness 首发独立二进制，把长程编程约束写进执行框架",
+          "category": "AI / 智能体与开发工具",
+          "publishedAt": "2026-12-24",
+          "summary": "蚂蚁 inclusionAI 的 Ling-Harness 于12月23日公开仓库，24日发布 v1.0.0，提供 macOS、Linux、Windows 的 x64/arm64 独立二进制，内置运行时。项目基于 pi，提供退化输出恢复、任务保真压缩、确定性工具语义及可选独立验证循环，并支持交互终端、无界面运行、RPC 服务和 SDK 嵌入。官方明确没有内置文件、进程、网络或凭据权限控制，默认继承启动用户权限。",
+          "analysis": "对于要把编程 Agent 接入桌面应用或长任务调度的团队，这是可研究的 MIT 许可工程参考。恢复与验证机制不等于权限隔离，正式接入仍需由宿主提供沙箱、凭据范围和运行预算，并测试中断与压缩后的任务一致性。",
+          "importance": 4,
+          "importanceReason": "完整开放执行框架与跨平台分发，直接关联长程 Agent 的可靠性和产品集成。",
+          "tags": [
+            "inclusionAI",
+            "Ling-Harness",
+            "pi",
+            "RPC",
+            "SDK",
+            "开源",
+            "长程Agent"
+          ],
+          "sources": [
+            {
+              "title": "Ling-Harness 官方仓库与架构说明",
+              "url": "https://github.com/inclusionAI/Ling-Harness"
+            },
+            {
+              "title": "Ling-Harness v1.0.0 官方发布记录",
+              "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0"
+            }
+          ],
+          "id": "daily-brief-2026-12-26-ling-harness-v1",
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/91325f56fd14988e0b849585f621a954a3b831ce69396a8bbe014e1d0c7acf99/inclusionAI/Ling-Harness",
+              "sourceUrl": "https://github.com/inclusionAI/Ling-Harness",
+              "alt": "inclusionAI Ling-Harness 官方 GitHub 项目卡"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT 与 Codex 新增 Sound，游戏和视频可用文字生成立体声音效",
+          "category": "AI / 创作与游戏工具",
+          "publishedAt": "2026-12-23",
+          "summary": "OpenAI 12月23日发布 Sound 系统卡，面向 ChatGPT 和 Codex 提供文字生成的立体声音效、环境声、器乐及合成语音。12月26日核对的帮助页说明，功能面向全球付费计划的网页和桌面端；ChatGPT 需使用开启较高推理的 Work，Instant 不支持，并受用量限制。当前没有 API，亦不接受音频输入，不能据此把上传录音降噪或参考音频编辑视为已开放能力。",
+          "analysis": "这把音效制作加入了原型、动画与游戏场景的迭代流程，但接入自有工具链仍要区分产品内工具和可调用 API。生成结果的时序、循环衔接与最终混音需要实际试听验证，官方未在所核对资料中给出统一的单次额度换算。",
+          "importance": 4,
+          "importanceReason": "头部平台新增实际可用的音频创作能力，影响开发与内容原型流程，但接入范围有限。",
+          "tags": [
+            "OpenAI",
+            "Sound",
+            "ChatGPT",
+            "Codex",
+            "音效",
+            "游戏开发"
+          ],
+          "sources": [
+            {
+              "title": "OpenAI：Sound System Card（12月23日）",
+              "url": "https://deploymentsafety.openai.com/sound"
+            },
+            {
+              "title": "OpenAI 帮助：Generating sound in ChatGPT and Codex",
+              "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+            }
+          ],
+          "images": [],
+          "imageMissingReason": "核对的官方系统卡与帮助页仅提供通用标识，未找到适合本次功能发布的专属静态配图，故保留文字和原始资料。",
+          "id": "daily-brief-2026-12-26-openai-sound-generation"
+        },
+        {
+          "title": "Godot 4.9 dev 1 开启下一周期，新项目默认独立渲染线程",
+          "category": "游戏开发 / 引擎",
+          "publishedAt": "2026-12-23",
+          "summary": "Godot 12月23日发布4.9首个开发快照，新项目默认启用独立渲染线程，以重叠渲染与下一帧物理、脚本等工作；已有项目不会自动改变。更新还包含多节点3D碰撞吸附、搜索结果子串高亮，以及 Script/Game 标签移到底部等编辑器改进。这是供测试的 dev 版本，独立渲染线程仍有已知问题，并非4.9正式稳定版。",
+          "analysis": "CPU 受限游戏可以在项目副本上对照帧时间、卡顿和线程相关回归，不能把潜在收益当作所有游戏都会提速。编辑器与线程默认值的变化值得提前验证，临近发售的项目仍需单独评估迁移风险。",
+          "importance": 3,
+          "importanceReason": "开源游戏引擎出现重要默认行为与编辑流程变化，具有可测试的开发实践价值。",
+          "tags": [
+            "Godot",
+            "4.9 dev 1",
+            "游戏引擎",
+            "多线程渲染",
+            "3D",
+            "开发快照"
+          ],
+          "sources": [
+            {
+              "title": "Godot 官方：Dev snapshot 4.9 dev 1",
+              "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/"
+            }
+          ],
+          "id": "daily-brief-2026-12-26-godot-4-9-dev1",
+          "images": [
+            {
+              "url": "https://godotengine.org/storage/blog/dev-snapshot-godot-4-9-dev-1/bottom-dock-script.webp",
+              "sourceUrl": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+              "alt": "Godot 官方4.9开发快照示例：Script 编辑器停靠在底部"
+            }
+          ]
+        },
+        {
+          "title": "CodeRabbit 收购 Cardinal，计划将生产遥测接入 Agent 交付流程",
+          "category": "科技商业 / 软件工程",
+          "publishedAt": "2026-12-21",
+          "summary": "CodeRabbit 12月21日宣布收购 Cardinal，计划把可由 Agent 查询的生产日志、指标和追踪数据接入自身平台；Cardinal 联合创始人兼 CEO Ruchir Jha 加入其工程管理团队。官方将目标描述为让上线后的证据回流到代码审查、问题定位和修复过程。首批整合产品能力计划2027年1月推出，不能把收购完成等同于客户已可使用全部功能。",
+          "analysis": "这显示 AI 软件交付正从生成与审查代码扩展到观察真实运行结果。团队可关注故障归因、变更关联和修复权限是否可验证；公告中的自动修复愿景尚不能证明具备无需人工监督的生产可靠性。",
+          "importance": 3,
+          "importanceReason": "实际收购补齐 Agent 开发生命周期中的生产观测环节，但产品整合尚待交付。",
+          "tags": [
+            "CodeRabbit",
+            "Cardinal",
+            "并购",
+            "生产遥测",
+            "可观测性",
+            "代码审查"
+          ],
+          "sources": [
+            {
+              "title": "CodeRabbit 官方：Cardinal 收购公告",
+              "url": "https://www.coderabbit.ai/newsroom/coderabbit-acquires-cardinal-observability-autonomous-software-delivery"
+            }
+          ],
+          "id": "daily-brief-2026-12-26-coderabbit-cardinal-acquisition",
+          "images": [
+            {
+              "url": "https://www.coderabbit.ai/content/assets/newsroom-cardinal-acquisition-cover-47bd25c6.png",
+              "sourceUrl": "https://www.coderabbit.ai/newsroom/coderabbit-acquires-cardinal-observability-autonomous-software-delivery",
+              "alt": "CodeRabbit 与 Cardinal 收购公告官方配图"
+            }
+          ]
+        },
+        {
+          "title": "Zotero 11 正式发布，多窗口与结构化搜索改善研究工作流",
+          "category": "开发工具 / 研究工具",
+          "publishedAt": "2026-12-21",
+          "summary": "Zotero 12月21日发布11.0正式版，支持多主窗口、多个文献库标签、可识别条件的快速搜索，并在从阅读器引用时建议当前页码。官方测试称大型文献库加载和 Word for Mac 引用插入明显提速，但这些是特定库规模与文档条件下的结果。更新日志同时列出插件拦截机制、Local API 改进和底层平台更新，Linux 32位支持则已结束。",
+          "analysis": "对论文、技术资料和产品研究的持续整理，多窗口与可解释的条件搜索比新增生成式功能更直接。升级前可备份资料库，并核对插件和文档编辑器集成；性能提升仍应以自己的库和长文档测试。",
+          "importance": 3,
+          "importanceReason": "成熟开源研究工具的正式版本升级，直接改善检索、引用和资料组织效率。",
+          "tags": [
+            "Zotero 11",
+            "开源",
+            "文献管理",
+            "Local API",
+            "研究工作流"
+          ],
+          "sources": [
+            {
+              "title": "Zotero 官方：Zotero 11 发布公告",
+              "url": "https://www.zotero.org/blog/zotero-11/"
+            },
+            {
+              "title": "Zotero 官方11.0版本变更记录",
+              "url": "https://www.zotero.org/support/changelog"
+            }
+          ],
+          "id": "daily-brief-2026-12-26-zotero-11",
+          "images": [
+            {
+              "url": "https://www.zotero.org/static/images/blog/11.0/multiple-windows.1797908873.png",
+              "sourceUrl": "https://www.zotero.org/blog/zotero-11/",
+              "alt": "Zotero 11 官方截图：多窗口和文献库标签"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-25",
       "collectionId": "daily-brief",
