@@ -2,8 +2,203 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-26T01:07:37Z",
+  "updatedAt": "2026-12-27T01:03:24Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-27",
+      "collectionId": "daily-brief",
+      "date": "2026-12-27",
+      "title": "最新资讯｜2026-12-27",
+      "summary": "今晨重点：SK 海力士启动 HBM4E 量产；Ling-3.3-flash 开放权重；Qwen Code 更新改变 Skills 执行路径。另补充 NVlabs 可编辑 3D 工作流和 DeepSeek 图片检索接口。",
+      "analysis": "本期判断：AI 产品竞争正在同时落实到内存供应、部署资源与工具集成。对开发实践，比演示分数更值得跟踪的是客户交付、破坏性变更、可编辑产物和完整资源账单。",
+      "rawText": "# 最新资讯｜2026-12-27\n\n> 截至北京时间 2026-12-27 09:03。优先最近 24 小时新增；12 月 25 日的两项为近 7 天未收录补充，均明确日期。已核对最近归档去重。重要性 4 分表示影响核心产品或产业供应，3 分表示有明确开发实践价值；评分是编辑判断。\n\n今晨重点：SK 海力士启动 HBM4E 量产；Ling-3.3-flash 开放权重；Qwen Code 更新改变 Skills 执行路径。另补充 NVlabs 可编辑 3D 工作流和 DeepSeek 图片检索接口。\n\n## 1. SK 海力士启动 HBM4E 量产，客户认证与规模交付仍需分开看\n\n**日期：** 2026-12-27　**重要性：4/5**（新一代 AI 内存进入量产阶段，涉及核心算力供应链，但交付规模仍有待确认。）\n\n![SK 海力士官方展示的 HBM4E 封装与芯片](https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/26101550/SK-hynix-Completes-Development-and-Begins-Mass-Production-of-HBM4E_photo_02.png)\n\n图片出处：[官方页面](https://news.skhynix.com/en/mass-production-hbm4e/)。官方产品图；不代表客户已经规模部署。\n\nSK 海力士 12 月 27 日宣布完成 HBM4E 开发并启动量产，本次是八层堆叠、32GB 产品。公司称每引脚速率超过 16Gbps、能效较 HBM4 提升超过 20%；这些是厂商公布指标。公告强调提前提供量产级产品供客户认证，并未给出规模交付的具体日期。\n\n为什么值得关注：AI 基础设施的竞争继续延伸到内存带宽、能效和封装，影响加速器可获得性与系统成本。观察商业兑现应跟踪客户认证、实际出货和产能爬坡，不能把量产公告直接换算成营收或股价涨幅。\n\n**来源：** [SK hynix 官方量产公告（2026-12-27）](https://news.skhynix.com/en/mass-production-hbm4e/)。\n\n## 2. Ling-3.3-flash 开放权重：原生多模态与百万上下文，部署仍面向多卡\n\n**日期：** 12 月 26 日发布报道；模型仓库此前已创建，仓库创建时间不等同公开发布时间。　**重要性：4/5**（新增开放权重的百万上下文多模态模型，对企业部署和智能体选型有直接价值。）\n\n![Ling-3.3-flash 官方模型仓库分享卡](https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png)\n\n图片出处：[官方页面](https://huggingface.co/inclusionAI/Ling-3.3-flash)。模型仓库分享图，并非性能对比图。\n\n12 月 26 日发布消息显示，蚂蚁百灵推出并开源 Ling-3.3-flash；官方模型卡列出文本、图像和视频输入，以及 1M-token 上下文。模型采用 MoE，官方口径为总参数约 560B、每 token 激活 25B，权重采用 MIT 许可。官方部署示例包括八张 H200/B200 级 GPU 或四张 GB300，激活参数较少并不意味着完整模型可以轻松放进消费级单卡。\n\n为什么值得关注：企业多模态文档处理和长流程智能体又多了一个可自行部署的候选。实际选型应验证目标任务、长上下文显存和吞吐，不能仅按激活参数估算硬件成本；本文不把厂商测评分数视为统一条件下的独立比较。\n\n**来源：** [inclusionAI 官方模型卡与权重](https://huggingface.co/inclusionAI/Ling-3.3-flash)；[SGLang 官方 Ling-3.3-flash 部署说明](https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.3-flash)；[新浪财经：12 月 26 日发布消息](https://wap.cj.sina.cn/7x24/5303519)。\n\n## 3. Qwen Code 0.32.0：Skills 执行路径有破坏性变更，团队任务面板上线\n\n**日期：** 2026-12-26　**重要性：3/5**（明确版本发布含破坏性变更，对现有开发集成和升级回归有实际影响。）\n\n![Qwen Code v0.32.0 官方发布页分享卡](https://opengraph.githubassets.com/228c659243c9bd7148cc019a0439c700947afd07a28c94c386e7172fd62d99e9/QwenLM/qwen-code/releases/tag/v0.32.0)\n\n图片出处：[官方页面](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0)。版本发布页分享图。\n\nQwen Code 于 12 月 26 日发布 v0.32.0，Serve 不再逐轮复制 Skills，而是直接从安装路径运行，保留相对导入及正常发现、权限和 hooks 行为。Web Shell 增加会话级实时 Agent Team 面板，展示任务进度、负责人和阻塞项。发布记录同时出现 Swarm 的加入与随后回滚，因此本期不将其列为该版本已可用能力。\n\n为什么值得关注：依赖 Skills 工作目录或复制副本的扩展，在升级后可能需要调整。将 Qwen Code 嵌入 ACP 服务或内部开发平台的团队，宜重点回归相对路径、权限钩子与团队任务展示。\n\n**来源：** [QwenLM 官方 v0.32.0 发布记录](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0)。\n\n## 4. NVlabs 展示代码驱动的可编辑 3D 影片流程，开源示例也披露高昂运行成本\n\n**日期：** 近 7 天补充：12 月 25 日报道；项目此前已公开，本条聚焦 Code2Video 新演示与公开成本，不称为今日首次发布。　**重要性：3/5**（开源 3D 智能体流程具备开发参考价值，公开资源账单有助于判断可落地性。）\n\n![NVlabs nanolize 官方仓库分享卡](https://opengraph.githubassets.com/9935015f3e4d34551456ba23055562f84574eafc008d00eea3db43390a0ede7c/NVlabs/nanolize)\n\n图片出处：[官方页面](https://github.com/NVlabs/nanolize)。项目仓库分享图，并非影片画面或质量评测。\n\n12 月 25 日报道关注 NVlabs 的 nano-code2video：让编码智能体编写 Blender 场景、相机和动画代码，成果可继续编辑。官方仓库区分单智能体 Skill 与协调多智能体、在 Slurm 集群渲染的 harness；其 40 秒《Rally in the Rain》示例列出 515 个智能体、62.81 亿 tokens、约 4,518.60 美元模型成本和 731.30 GPU 小时。模型成本是按历史费率估算，且不含 GPU 费用，不能视为完整制作报价。\n\n为什么值得关注：它为游戏场景原型和可复用 3D 资产提供了可检查源码的工作流方向。现阶段更适合评估可编辑性、资产质量和全流程成本，不能仅从演示效果推断已经适合低成本批量生产。\n\n**来源：** [NVlabs 官方项目与示例资源账单](https://github.com/NVlabs/nanolize)；[官方 Rally 演示代码分支](https://github.com/NVlabs/nanolize/tree/code2video-rally)；[The Decoder：可编辑 3D 场景报道（2026-12-25）](https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)。\n\n## 5. DeepSeek Search API 加入文搜图与以图搜图，独立调用按成功请求计费\n\n**日期：** 近 7 天补充：官方更新日期为 12 月 25 日，近期归档未收录。　**重要性：3/5**（新增明确可调用的图像检索接口及可核对价格，影响应用集成与成本测算。）\n\n**配图说明：** 已检查官方更新和接口文档，未找到本次图片搜索功能的专属截图或图表；不以二维码或无关图片代替。\n\nDeepSeek 12 月 25 日更新独立 Search API，支持 text_to_image 和 image_to_image，也可附文字描述或指定查询图像区域，返回包含图片和文本的结构化结果。这是检索已有图片的能力。独立接口沿用 DeepSeek API 的 Bearer 认证，当前官方报价为每 1,000 次成功请求 0.75 美元，文搜图、以图搜图与文本检索同价。\n\n为什么值得关注：开发者可把视觉检索接入研究助手、素材搜索或多模态检索流程；结果中的图片链接仍需单独核对使用授权。这里的费用口径仅指独立 Search API，不能套用到模型对话触发的服务端搜索计费。\n\n**来源：** [DeepSeek 官方更新日志：2026-12-25](https://api-docs.deepseek.com/updates/)；[DeepSeek 官方 Search API 使用指南](https://api-docs.deepseek.com/guides/search/)；[DeepSeek 官方价格页](https://api-docs.deepseek.com/quick_start/pricing/)。\n\n## 值得继续跟进\n\n本期判断：AI 产品竞争正在同时落实到内存供应、部署资源与工具集成。对开发实践，比演示分数更值得跟踪的是客户交付、破坏性变更、可编辑产物和完整资源账单。\n\n模型性能与硬件能效数字若来自厂商，均按厂商口径陈述；演示资源账单不是可保证复现的报价。没有足够重要且未重复的独立财经或游戏发售消息时，以更有实际影响的技术事件补足五条。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成于 2026-12-27T01:03:24Z（Asia/Shanghai 2026-12-27）；优先检索最近 24 小时并扩展近 7 天。综合检索中英文科技商业消息、公司公告、官方 API 文档、GitHub 发布记录与开源项目及研究动态；本期入选事件覆盖 12 月 25—27 日，旧日期条目明确标作补充。已读取本栏目近期月文件并对最近 7 天归档去重；技术和计费结论核对一手资料，图片实际 HTTPS 下载、解码并人工查看。未入选研究分析和其他领域线索不为凑领域配额收录。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-27-sk-hynix-hbm4e-production",
+          "title": "SK 海力士启动 HBM4E 量产，客户认证与规模交付仍需分开看",
+          "category": "科技商业",
+          "publishedAt": "2026-12-27",
+          "summary": "SK 海力士 12 月 27 日宣布完成 HBM4E 开发并启动量产，本次是八层堆叠、32GB 产品。公司称每引脚速率超过 16Gbps、能效较 HBM4 提升超过 20%；这些是厂商公布指标。公告强调提前提供量产级产品供客户认证，并未给出规模交付的具体日期。",
+          "analysis": "为什么值得关注：AI 基础设施的竞争继续延伸到内存带宽、能效和封装，影响加速器可获得性与系统成本。观察商业兑现应跟踪客户认证、实际出货和产能爬坡，不能把量产公告直接换算成营收或股价涨幅。",
+          "importance": 4,
+          "importanceReason": "新一代 AI 内存进入量产阶段，涉及核心算力供应链，但交付规模仍有待确认。",
+          "tags": [
+            "SK hynix",
+            "HBM4E",
+            "半导体",
+            "AI基础设施",
+            "供应链"
+          ],
+          "sources": [
+            {
+              "title": "SK hynix 官方量产公告（2026-12-27）",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://d18r0a86za96sg.cloudfront.net/wp-content/uploads/2026/12/26101550/SK-hynix-Completes-Development-and-Begins-Mass-Production-of-HBM4E_photo_02.png",
+              "alt": "SK 海力士官方展示的 HBM4E 封装与芯片",
+              "sourceUrl": "https://news.skhynix.com/en/mass-production-hbm4e/",
+              "caption": "官方产品图；不代表客户已经规模部署。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-27-ling-3-3-flash",
+          "title": "Ling-3.3-flash 开放权重：原生多模态与百万上下文，部署仍面向多卡",
+          "category": "AI与大模型",
+          "publishedAt": "2026-12-26",
+          "eventDateNote": "12 月 26 日发布报道；模型仓库此前已创建，仓库创建时间不等同公开发布时间。",
+          "summary": "12 月 26 日发布消息显示，蚂蚁百灵推出并开源 Ling-3.3-flash；官方模型卡列出文本、图像和视频输入，以及 1M-token 上下文。模型采用 MoE，官方口径为总参数约 560B、每 token 激活 25B，权重采用 MIT 许可。官方部署示例包括八张 H200/B200 级 GPU 或四张 GB300，激活参数较少并不意味着完整模型可以轻松放进消费级单卡。",
+          "analysis": "为什么值得关注：企业多模态文档处理和长流程智能体又多了一个可自行部署的候选。实际选型应验证目标任务、长上下文显存和吞吐，不能仅按激活参数估算硬件成本；本文不把厂商测评分数视为统一条件下的独立比较。",
+          "importance": 4,
+          "importanceReason": "新增开放权重的百万上下文多模态模型，对企业部署和智能体选型有直接价值。",
+          "tags": [
+            "inclusionAI",
+            "Ling-3.3-flash",
+            "开源",
+            "多模态",
+            "长上下文",
+            "MoE"
+          ],
+          "sources": [
+            {
+              "title": "inclusionAI 官方模型卡与权重",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+            },
+            {
+              "title": "SGLang 官方 Ling-3.3-flash 部署说明",
+              "url": "https://docs.sglang.io/cookbook/autoregressive/InclusionAI/Ling-3.3-flash"
+            },
+            {
+              "title": "新浪财经：12 月 26 日发布消息",
+              "url": "https://wap.cj.sina.cn/7x24/5303519"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
+              "alt": "Ling-3.3-flash 官方模型仓库分享卡",
+              "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+              "caption": "模型仓库分享图，并非性能对比图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-27-qwen-code-0-32-0",
+          "title": "Qwen Code 0.32.0：Skills 执行路径有破坏性变更，团队任务面板上线",
+          "category": "软件工程",
+          "publishedAt": "2026-12-26T07:10:05Z",
+          "summary": "Qwen Code 于 12 月 26 日发布 v0.32.0，Serve 不再逐轮复制 Skills，而是直接从安装路径运行，保留相对导入及正常发现、权限和 hooks 行为。Web Shell 增加会话级实时 Agent Team 面板，展示任务进度、负责人和阻塞项。发布记录同时出现 Swarm 的加入与随后回滚，因此本期不将其列为该版本已可用能力。",
+          "analysis": "为什么值得关注：依赖 Skills 工作目录或复制副本的扩展，在升级后可能需要调整。将 Qwen Code 嵌入 ACP 服务或内部开发平台的团队，宜重点回归相对路径、权限钩子与团队任务展示。",
+          "importance": 3,
+          "importanceReason": "明确版本发布含破坏性变更，对现有开发集成和升级回归有实际影响。",
+          "tags": [
+            "Qwen Code",
+            "v0.32.0",
+            "开发工具",
+            "Skills",
+            "ACP",
+            "智能体"
+          ],
+          "sources": [
+            {
+              "title": "QwenLM 官方 v0.32.0 发布记录",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/228c659243c9bd7148cc019a0439c700947afd07a28c94c386e7172fd62d99e9/QwenLM/qwen-code/releases/tag/v0.32.0",
+              "alt": "Qwen Code v0.32.0 官方发布页分享卡",
+              "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+              "caption": "版本发布页分享图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-27-nano-code2video-editable-scenes",
+          "title": "NVlabs 展示代码驱动的可编辑 3D 影片流程，开源示例也披露高昂运行成本",
+          "category": "游戏开发与技术",
+          "publishedAt": "2026-12-25",
+          "eventDateNote": "近 7 天补充：12 月 25 日报道；项目此前已公开，本条聚焦 Code2Video 新演示与公开成本，不称为今日首次发布。",
+          "summary": "12 月 25 日报道关注 NVlabs 的 nano-code2video：让编码智能体编写 Blender 场景、相机和动画代码，成果可继续编辑。官方仓库区分单智能体 Skill 与协调多智能体、在 Slurm 集群渲染的 harness；其 40 秒《Rally in the Rain》示例列出 515 个智能体、62.81 亿 tokens、约 4,518.60 美元模型成本和 731.30 GPU 小时。模型成本是按历史费率估算，且不含 GPU 费用，不能视为完整制作报价。",
+          "analysis": "为什么值得关注：它为游戏场景原型和可复用 3D 资产提供了可检查源码的工作流方向。现阶段更适合评估可编辑性、资产质量和全流程成本，不能仅从演示效果推断已经适合低成本批量生产。",
+          "importance": 3,
+          "importanceReason": "开源 3D 智能体流程具备开发参考价值，公开资源账单有助于判断可落地性。",
+          "tags": [
+            "NVlabs",
+            "nanolize",
+            "nano-code2video",
+            "Blender",
+            "游戏开发",
+            "3D",
+            "智能体"
+          ],
+          "sources": [
+            {
+              "title": "NVlabs 官方项目与示例资源账单",
+              "url": "https://github.com/NVlabs/nanolize"
+            },
+            {
+              "title": "官方 Rally 演示代码分支",
+              "url": "https://github.com/NVlabs/nanolize/tree/code2video-rally"
+            },
+            {
+              "title": "The Decoder：可编辑 3D 场景报道（2026-12-25）",
+              "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/9935015f3e4d34551456ba23055562f84574eafc008d00eea3db43390a0ede7c/NVlabs/nanolize",
+              "alt": "NVlabs nanolize 官方仓库分享卡",
+              "sourceUrl": "https://github.com/NVlabs/nanolize",
+              "caption": "项目仓库分享图，并非影片画面或质量评测。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-27-deepseek-image-search-api",
+          "title": "DeepSeek Search API 加入文搜图与以图搜图，独立调用按成功请求计费",
+          "category": "AI与开发工具",
+          "publishedAt": "2026-12-25",
+          "eventDateNote": "近 7 天补充：官方更新日期为 12 月 25 日，近期归档未收录。",
+          "summary": "DeepSeek 12 月 25 日更新独立 Search API，支持 text_to_image 和 image_to_image，也可附文字描述或指定查询图像区域，返回包含图片和文本的结构化结果。这是检索已有图片的能力。独立接口沿用 DeepSeek API 的 Bearer 认证，当前官方报价为每 1,000 次成功请求 0.75 美元，文搜图、以图搜图与文本检索同价。",
+          "analysis": "为什么值得关注：开发者可把视觉检索接入研究助手、素材搜索或多模态检索流程；结果中的图片链接仍需单独核对使用授权。这里的费用口径仅指独立 Search API，不能套用到模型对话触发的服务端搜索计费。",
+          "importance": 3,
+          "importanceReason": "新增明确可调用的图像检索接口及可核对价格，影响应用集成与成本测算。",
+          "tags": [
+            "DeepSeek",
+            "Search API",
+            "图片搜索",
+            "多模态检索",
+            "API价格"
+          ],
+          "sources": [
+            {
+              "title": "DeepSeek 官方更新日志：2026-12-25",
+              "url": "https://api-docs.deepseek.com/updates/"
+            },
+            {
+              "title": "DeepSeek 官方 Search API 使用指南",
+              "url": "https://api-docs.deepseek.com/guides/search/"
+            },
+            {
+              "title": "DeepSeek 官方价格页",
+              "url": "https://api-docs.deepseek.com/quick_start/pricing/"
+            }
+          ],
+          "images": [],
+          "imageMissingReason": "已检查官方更新和接口文档，未找到本次图片搜索功能的专属截图或图表；不以二维码或无关图片代替。"
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-26",
       "collectionId": "daily-brief",
