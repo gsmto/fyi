@@ -2,8 +2,215 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-27T01:03:24Z",
+  "updatedAt": "2026-12-28T01:06:51Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-28",
+      "collectionId": "daily-brief",
+      "date": "2026-12-28",
+      "title": "最新资讯｜2026-12-28",
+      "summary": "工业利润新数据体现电子制造与其他行业分化；OpenMOSS 开放机器人智能体，vLLM 扩展推理运行栈。另精选虚构引文研究与可试玩的 AI 辅助编程小游戏，聚焦能力背后的验证和交付。",
+      "analysis": "本期共同信号是：模型与工具“能运行”之后，评测口径、现金流、兼容性和可核查证据决定实际价值。宏观盈利、仿真成功率、软件性能与游戏生产效率各有边界，应按具体场景验证，避免跨条件推断。",
+      "rawText": "# 最新资讯｜2026-12-28\n\n> 截至北京时间 2026-12-28 09:06。优先最新新增，选取近7天尚未归档的重要内容补充；以下逐条区分发布日期与报道日期，不把旧事作为今日发布。重要性4分表示影响产业判断或核心技术应用，3分表示有明确开发参考价值，均为编辑判断。\n\n工业利润新数据体现电子制造与其他行业分化；OpenMOSS 开放机器人智能体，vLLM 扩展推理运行栈。另精选虚构引文研究与可试玩的 AI 辅助编程小游戏，聚焦能力背后的验证和交付。\n\n## 1. 中国前11月工业利润增长14.8%，电子行业强、回款周期仍拉长\n\n**日期：** 12 月 27 日公布；统计期为 2026 年 1—11 月，另列 11 月单月。　**重要性：4/5**（最新全国工业盈利数据同时揭示科技制造增长与行业、现金流分化，影响宏观及产业判断。）\n\n![国家统计局公布的工业企业累计营业收入与利润总额同比增速图](https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787562476_ORIGIN.png)\n\n图片出处：[来源页面](https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html)。官方统计图；展示累计同比，不是单月增速。\n\n国家统计局 12 月 27 日公布：全国规模以上工业企业前 11 月利润总额 74,548.5 亿元，按可比口径同比增长 14.8%；11 月单月增长 4.9%。计算机、通信和其他电子设备制造业累计利润同比增长 1.0 倍，汽车制造业则下降 28.5%，行业分化明显。同期应收账款平均回收期为 72.2 天，同比延长 1.1 天，盈利增长与现金回收压力并存。\n\n为什么值得关注：这为科技产业链景气与企业盈利判断提供了新数据，不能用总量增长代表各行业同步改善。口径为年主营业务收入 2,000 万元及以上的工业法人单位，累计同比与单月同比不可混用；投资观察宜继续核对订单、现金流与估值，不能直接推导股票回报。\n\n**来源：** [国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%](https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html)；[国家统计局工业司对最新利润数据的解读](https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html)。\n\n## 2. OpenMOSS 开放机器人智能体：用仿真强化学习训练，评测需看提示与执行框架\n\n**日期：** 12 月 27 日相关报道；官方项目日志显示框架于 12 月 25 日公开，非今日首次发布。　**重要性：4/5**（开放机器人模型与训练评测框架具有研究复现价值，且披露了明显影响结果的评测条件。）\n\n![OpenETA-RL 官方系统、仿真学习与迁移评测概览](https://openmoss.ai/OpenETA-RL/static/images/fig1_overview.png)\n\n图片出处：[来源页面](https://openmoss.ai/OpenETA-RL/)。项目作者制作的概览与自测图；图中各面板条件以项目说明为准，不是独立复现。\n\nOpenMOSS 的 OpenETA-RL 框架与 ETA-RL-27B 权重已可获取，项目称在 Qwen3.8-27B 基座上通过仿真 RLVR 后训练，不使用人类机器人操作示范。官方模型卡报告：在其 BF16、Clean MCP 设置下，438 个任务共 2,190 回合成功 1,736 次，即 79.27%；改用上游原始提示、移除额外判定条件后为 68.24%。这组差异说明提示规范与执行环境也是能力的一部分；数字均为团队自测，不能直接外推到真实机器人或量化模型。\n\n为什么值得关注：开放模型和框架使研究者能复查“从通用编码智能体到物理操作”的训练路径，尤其是仿真反馈是否能减少额外示范数据需求。这里的“无示范”指本轮机器人后训练，不等于基座从未学习人类数据；真实硬件应用仍需独立验证和硬件安全约束。\n\n**来源：** [OpenMOSS 官方框架与结果](https://github.com/OpenMOSS/OpenETA-RL)；[ETA-RL-27B 官方模型卡与权重](https://huggingface.co/OpenMOSS-Team/ETA-RL-27B)；[OpenETA 官方发布日志（12月25日条目）](https://github.com/OpenMOSS/OpenETA)；[OpenETA-RL 官方项目页](https://openmoss.ai/OpenETA-RL/)。\n\n## 3. vLLM 0.36.0 扩展模型与接口支持，自托管升级要连同依赖栈一起评估\n\n**日期：** 近 7 天未收录补充：12 月 25 日正式发布 v0.36.0。　**重要性：3/5**（正式推理引擎大版本更新直接影响自托管兼容性、API 集成与部署成本。）\n\n![vLLM v0.36.0 官方发布页分享卡](https://opengraph.githubassets.com/d20496694cb96e47b6e0a822852b09fa1d47f3b0672d7f43bcbf58cfb34bdc63/vllm-project/vllm/releases/tag/v0.36.0)\n\n图片出处：[来源页面](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)。发布页分享图，不是性能测试图。\n\nvLLM 0.36.0 已正式发布，新增 Qwen4 MoE、Molmo3 等模型支持，覆盖 NVIDIA、AMD ROCm 与 Intel XPU 的多条运行路径。Rust 前端增加 Anthropic /v1/messages 等接口，并扩展 Responses 渲染及客户端执行的工具搜索支持。发布页默认 CUDA 镜像采用 CUDA 13.2、Python 3.14；ROCm 镜像也更新运行栈，不能把它视为只换版本号的小补丁。\n\n为什么值得关注：企业模型网关与本地推理服务可评估更多模型、硬件和协议组合。升级应固定镜像并验证显存、并发、流式响应和工具调用；项目列出的加速收益针对特定模型与硬件，不代表所有部署自动提速。\n\n**来源：** [vLLM 官方 v0.36.0 发布记录与镜像说明](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)。\n\n## 4. 研究估算四个学术库一年约12.8万条虚构引文，检索助手需要逐条核验\n\n**日期：** 近 7 天未收录补充：论文与作者机构说明均发表于 12 月 23 日。　**重要性：4/5**（涉及生成式 AI 对知识记录的系统性影响，并能转化为检索、引用与报告产品的质量控制要求。）\n\n![Cornell 以文献网络与红旗表现虚构引文问题的配图](https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/2026_1519_llmhallucinationsinc_final_n.jpg?itok=yMo2kRkD)\n\n图片出处：[来源页面](https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations)。插画：Laila Milevski / Cornell University；是主题示意，不是研究数据图。\n\nCornell 与 UC Berkeley 作者机构介绍的一项 Nature 研究，分析 2020—2025 年 arXiv、bioRxiv、SSRN 和 PubMed Central 样本中的参考文献，估算四库 2025 年约有 128,193 条虚构引文。研究以大模型普及前的不可匹配引文率为基线估计新增部分，因此属于观测分析与外推，不能证明每条错误都由 AI 生成。它主要识别不存在的文献标题，不覆盖“文献真实、却不支持所述结论”等全部引用问题。\n\n为什么值得关注：企业知识库、研究助手和自动生成报告不能以“有引用”替代证据核验。开发上应检查标题、作者、年份、DOI 是否匹配，并进一步确认原文支持具体论点；本次论文全文页面访问失败，具体数字与方法交叉核对了两所作者机构的公开说明。\n\n**来源：** [Cornell 作者机构研究说明](https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations)；[UC Berkeley Haas：估算方法与局限](https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/)；[Nature 论文入口（本次全文页面访问失败）](https://www.nature.com/articles/s41586-026-11457-9)。\n\n## 5. Notch 团队上线免费网页工厂游戏，AI 编程案例已有可试玩成品\n\n**日期：** 近 7 天未收录补充：12 月 23 日已有上线报道；本次实际打开官方游戏页面确认可用入口。　**重要性：3/5**（公开可试玩的独立小游戏为 AI 辅助游戏开发提供具体案例，但规模与质量结论有限。）\n\n![SANTASFACTORY 游戏标题与雪地工厂场景截图](https://aigame.news/images/news/santasfactory.jpg)\n\n图片出处：[来源页面](https://aigame.news/en/news/notch-santasfactory-vibe-coded)。截图由 AI Game News 展示，页面注明原始出处为 Notch 的公开发布。\n\nBitshift Entertainment 的 SANTASFACTORY 已提供免费浏览器游玩入口，属于围绕圣诞工厂建设的短篇 Game Jam 作品，而非主机或 Steam 大作发售。官方页面提供新游戏、存档、教程与制作名单入口；据媒体转引 Notch 的说明，程序大部分采用 AI 辅助编程，美术、音乐和游戏设计由人完成。开发者也承认临近节日存在赶工取舍，这不能当作生产效率或商业质量的独立评测。\n\n为什么值得关注：相比只有演示视频的项目，它提供了可直接查看的成品，适合观察浏览器小游戏如何组合人工创作和 AI 编码。对开发实践更有价值的是玩法完整度、调试维护与交付质量，而不是把个案推广为大型游戏可以同样低成本完成。\n\n**来源：** [Bitshift Entertainment 官方游戏入口](https://play.bitshiftentertainment.com/santasfactory/)；[AI Game News：上线日期与开发者说明](https://aigame.news/en/news/notch-santasfactory-vibe-coded)。\n\n## 后续观察\n\n本期共同信号是：模型与工具“能运行”之后，评测口径、现金流、兼容性和可核查证据决定实际价值。宏观盈利、仿真成功率、软件性能与游戏生产效率各有边界，应按具体场景验证，避免跨条件推断。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "真实生成时间 2026-12-28T01:06:51Z；Asia/Shanghai 日期 2026-12-28。优先检索最近24小时，扩展至2026-12-21—28未收录重要事件；覆盖中英文科技商业媒体、政府统计、GitHub/开放权重社区、研究机构与论文动态、游戏官方页面。已读取栏目近期月文件并对最近7天归档去重；入选事项实际发布日期为12月23—27日，逐条注明补充与报道日期。统计原文、模型卡、版本发布记录及作者机构研究说明已读取；Nature全文页面访问失败，未声称审阅全文。五张图片均从实际来源解析后 HTTPS 下载、解码并查看，不含私人会话信息。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-28-china-industrial-profits-november",
+          "title": "中国前11月工业利润增长14.8%，电子行业强、回款周期仍拉长",
+          "category": "财经与市场",
+          "publishedAt": "2026-12-27",
+          "eventDateNote": "12 月 27 日公布；统计期为 2026 年 1—11 月，另列 11 月单月。",
+          "summary": "国家统计局 12 月 27 日公布：全国规模以上工业企业前 11 月利润总额 74,548.5 亿元，按可比口径同比增长 14.8%；11 月单月增长 4.9%。计算机、通信和其他电子设备制造业累计利润同比增长 1.0 倍，汽车制造业则下降 28.5%，行业分化明显。同期应收账款平均回收期为 72.2 天，同比延长 1.1 天，盈利增长与现金回收压力并存。",
+          "analysis": "为什么值得关注：这为科技产业链景气与企业盈利判断提供了新数据，不能用总量增长代表各行业同步改善。口径为年主营业务收入 2,000 万元及以上的工业法人单位，累计同比与单月同比不可混用；投资观察宜继续核对订单、现金流与估值，不能直接推导股票回报。",
+          "importance": 4,
+          "importanceReason": "最新全国工业盈利数据同时揭示科技制造增长与行业、现金流分化，影响宏观及产业判断。",
+          "tags": [
+            "国家统计局",
+            "工业企业利润",
+            "电子制造",
+            "现金流",
+            "中国经济"
+          ],
+          "sources": [
+            {
+              "title": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html"
+            },
+            {
+              "title": "国家统计局工业司对最新利润数据的解读",
+              "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/W020261227313787562476_ORIGIN.png",
+              "alt": "国家统计局公布的工业企业累计营业收入与利润总额同比增速图",
+              "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+              "caption": "官方统计图；展示累计同比，不是单月增速。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-28-openmoss-eta-rl",
+          "title": "OpenMOSS 开放机器人智能体：用仿真强化学习训练，评测需看提示与执行框架",
+          "category": "AI与智能体",
+          "publishedAt": "2026-12-27",
+          "eventDateNote": "12 月 27 日相关报道；官方项目日志显示框架于 12 月 25 日公开，非今日首次发布。",
+          "summary": "OpenMOSS 的 OpenETA-RL 框架与 ETA-RL-27B 权重已可获取，项目称在 Qwen3.8-27B 基座上通过仿真 RLVR 后训练，不使用人类机器人操作示范。官方模型卡报告：在其 BF16、Clean MCP 设置下，438 个任务共 2,190 回合成功 1,736 次，即 79.27%；改用上游原始提示、移除额外判定条件后为 68.24%。这组差异说明提示规范与执行环境也是能力的一部分；数字均为团队自测，不能直接外推到真实机器人或量化模型。",
+          "analysis": "为什么值得关注：开放模型和框架使研究者能复查“从通用编码智能体到物理操作”的训练路径，尤其是仿真反馈是否能减少额外示范数据需求。这里的“无示范”指本轮机器人后训练，不等于基座从未学习人类数据；真实硬件应用仍需独立验证和硬件安全约束。",
+          "importance": 4,
+          "importanceReason": "开放机器人模型与训练评测框架具有研究复现价值，且披露了明显影响结果的评测条件。",
+          "tags": [
+            "OpenMOSS",
+            "OpenETA-RL",
+            "ETA-RL-27B",
+            "具身智能",
+            "RLVR",
+            "开放权重"
+          ],
+          "sources": [
+            {
+              "title": "OpenMOSS 官方框架与结果",
+              "url": "https://github.com/OpenMOSS/OpenETA-RL"
+            },
+            {
+              "title": "ETA-RL-27B 官方模型卡与权重",
+              "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+            },
+            {
+              "title": "OpenETA 官方发布日志（12月25日条目）",
+              "url": "https://github.com/OpenMOSS/OpenETA"
+            },
+            {
+              "title": "OpenETA-RL 官方项目页",
+              "url": "https://openmoss.ai/OpenETA-RL/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://openmoss.ai/OpenETA-RL/static/images/fig1_overview.png",
+              "alt": "OpenETA-RL 官方系统、仿真学习与迁移评测概览",
+              "sourceUrl": "https://openmoss.ai/OpenETA-RL/",
+              "caption": "项目作者制作的概览与自测图；图中各面板条件以项目说明为准，不是独立复现。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-28-vllm-0-36",
+          "title": "vLLM 0.36.0 扩展模型与接口支持，自托管升级要连同依赖栈一起评估",
+          "category": "软件工程",
+          "publishedAt": "2026-12-25T10:21:27Z",
+          "eventDateNote": "近 7 天未收录补充：12 月 25 日正式发布 v0.36.0。",
+          "summary": "vLLM 0.36.0 已正式发布，新增 Qwen4 MoE、Molmo3 等模型支持，覆盖 NVIDIA、AMD ROCm 与 Intel XPU 的多条运行路径。Rust 前端增加 Anthropic /v1/messages 等接口，并扩展 Responses 渲染及客户端执行的工具搜索支持。发布页默认 CUDA 镜像采用 CUDA 13.2、Python 3.14；ROCm 镜像也更新运行栈，不能把它视为只换版本号的小补丁。",
+          "analysis": "为什么值得关注：企业模型网关与本地推理服务可评估更多模型、硬件和协议组合。升级应固定镜像并验证显存、并发、流式响应和工具调用；项目列出的加速收益针对特定模型与硬件，不代表所有部署自动提速。",
+          "importance": 3,
+          "importanceReason": "正式推理引擎大版本更新直接影响自托管兼容性、API 集成与部署成本。",
+          "tags": [
+            "vLLM",
+            "v0.36.0",
+            "推理引擎",
+            "Rust",
+            "Anthropic API",
+            "自托管"
+          ],
+          "sources": [
+            {
+              "title": "vLLM 官方 v0.36.0 发布记录与镜像说明",
+              "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/d20496694cb96e47b6e0a822852b09fa1d47f3b0672d7f43bcbf58cfb34bdc63/vllm-project/vllm/releases/tag/v0.36.0",
+              "alt": "vLLM v0.36.0 官方发布页分享卡",
+              "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+              "caption": "发布页分享图，不是性能测试图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-28-hallucinated-research-citations",
+          "title": "研究估算四个学术库一年约12.8万条虚构引文，检索助手需要逐条核验",
+          "category": "研究与趋势",
+          "publishedAt": "2026-12-23",
+          "eventDateNote": "近 7 天未收录补充：论文与作者机构说明均发表于 12 月 23 日。",
+          "summary": "Cornell 与 UC Berkeley 作者机构介绍的一项 Nature 研究，分析 2020—2025 年 arXiv、bioRxiv、SSRN 和 PubMed Central 样本中的参考文献，估算四库 2025 年约有 128,193 条虚构引文。研究以大模型普及前的不可匹配引文率为基线估计新增部分，因此属于观测分析与外推，不能证明每条错误都由 AI 生成。它主要识别不存在的文献标题，不覆盖“文献真实、却不支持所述结论”等全部引用问题。",
+          "analysis": "为什么值得关注：企业知识库、研究助手和自动生成报告不能以“有引用”替代证据核验。开发上应检查标题、作者、年份、DOI 是否匹配，并进一步确认原文支持具体论点；本次论文全文页面访问失败，具体数字与方法交叉核对了两所作者机构的公开说明。",
+          "importance": 4,
+          "importanceReason": "涉及生成式 AI 对知识记录的系统性影响，并能转化为检索、引用与报告产品的质量控制要求。",
+          "tags": [
+            "Nature",
+            "虚构引文",
+            "Cornell",
+            "UC Berkeley",
+            "研究诚信",
+            "检索增强生成"
+          ],
+          "sources": [
+            {
+              "title": "Cornell 作者机构研究说明",
+              "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations"
+            },
+            {
+              "title": "UC Berkeley Haas：估算方法与局限",
+              "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/"
+            },
+            {
+              "title": "Nature 论文入口（本次全文页面访问失败）",
+              "url": "https://www.nature.com/articles/s41586-026-11457-9"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/2026_1519_llmhallucinationsinc_final_n.jpg?itok=yMo2kRkD",
+              "alt": "Cornell 以文献网络与红旗表现虚构引文问题的配图",
+              "sourceUrl": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+              "caption": "插画：Laila Milevski / Cornell University；是主题示意，不是研究数据图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-28-santasfactory-browser-game",
+          "title": "Notch 团队上线免费网页工厂游戏，AI 编程案例已有可试玩成品",
+          "category": "游戏开发",
+          "publishedAt": "2026-12-23",
+          "eventDateNote": "近 7 天未收录补充：12 月 23 日已有上线报道；本次实际打开官方游戏页面确认可用入口。",
+          "summary": "Bitshift Entertainment 的 SANTASFACTORY 已提供免费浏览器游玩入口，属于围绕圣诞工厂建设的短篇 Game Jam 作品，而非主机或 Steam 大作发售。官方页面提供新游戏、存档、教程与制作名单入口；据媒体转引 Notch 的说明，程序大部分采用 AI 辅助编程，美术、音乐和游戏设计由人完成。开发者也承认临近节日存在赶工取舍，这不能当作生产效率或商业质量的独立评测。",
+          "analysis": "为什么值得关注：相比只有演示视频的项目，它提供了可直接查看的成品，适合观察浏览器小游戏如何组合人工创作和 AI 编码。对开发实践更有价值的是玩法完整度、调试维护与交付质量，而不是把个案推广为大型游戏可以同样低成本完成。",
+          "importance": 3,
+          "importanceReason": "公开可试玩的独立小游戏为 AI 辅助游戏开发提供具体案例，但规模与质量结论有限。",
+          "tags": [
+            "SANTASFACTORY",
+            "Bitshift Entertainment",
+            "Notch",
+            "浏览器游戏",
+            "Game Jam",
+            "AI编程"
+          ],
+          "sources": [
+            {
+              "title": "Bitshift Entertainment 官方游戏入口",
+              "url": "https://play.bitshiftentertainment.com/santasfactory/"
+            },
+            {
+              "title": "AI Game News：上线日期与开发者说明",
+              "url": "https://aigame.news/en/news/notch-santasfactory-vibe-coded"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://aigame.news/images/news/santasfactory.jpg",
+              "alt": "SANTASFACTORY 游戏标题与雪地工厂场景截图",
+              "sourceUrl": "https://aigame.news/en/news/notch-santasfactory-vibe-coded",
+              "caption": "截图由 AI Game News 展示，页面注明原始出处为 Notch 的公开发布。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-27",
       "collectionId": "daily-brief",
