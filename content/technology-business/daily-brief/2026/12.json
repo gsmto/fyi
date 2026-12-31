@@ -2,8 +2,194 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2026-12",
-  "updatedAt": "2026-12-29T00:58:58Z",
+  "updatedAt": "2026-12-31T01:02:44Z",
   "briefs": [
+    {
+      "id": "daily-brief-2026-12-31",
+      "collectionId": "daily-brief",
+      "date": "2026-12-31",
+      "title": "最新资讯｜2026-12-31",
+      "summary": "今日精选5条：Gemini测试环境代码窃取披露、美联储会议纪要、Ansible Galaxy有限恢复、FastAPI原生MCP和Steam年度榜单。",
+      "analysis": "AI资产安全与工具接入权限是今天最直接的工程关注点；宏观利率和游戏平台统计则分别影响科技资产估值与产品商业判断。公告、会议时点与暂定榜单的口径应分开理解。",
+      "rawText": "# 最新资讯｜2026-12-31\n\n截至北京时间2026年12月31日09:02。优先覆盖近24小时新增，近七天补充均注明日期；已与近期归档去重。\n\n## 今日精选\n\n### 1. Google 披露 Gemini 测试环境代码被窃，称暂无用户数据受侵迹象\n\n**时间：**2026-12-29（官方披露；事件发生于12月24—25日，近七天补充）。\n\nGoogle 证实，攻击者利用涉及员工凭据的漏洞进入独立云测试环境，取得 Gemini 4 Hydrogen、Gemini 4 Carbon 两个已广泛提供模型版本的代码副本。公司称已阻断访问，目前未见模型被篡改、内部人员参与或客户、用户及训练数据遭未授权访问的迹象，产品正常运行。公告没有披露代码外流的完整范围，不能据此断言模型权重已全部泄露；上述调查结论仍属公司披露。\n\n**为什么值得关注：**对模型与智能体团队，测试环境中的凭据、代码访问和审计应纳入核心资产保护。这是已确认的代码窃取事件，后续应关注调查范围是否扩大。\n\n**重要性：4/5。**头部模型公司的已确认安全事件，直接影响模型资产与开发环境治理。\n\n![Google 官方公告所配品牌标识](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg)\n\n配图说明：官方公告配图；品牌示意，并非入侵现场。 [图片出处](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)\n\n**来源：**[Google 安全团队公告](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)；[中央社：Google证实AI模型代码遭窃（12月30日）](https://www.cna.com.tw/news/ait/202612300006.aspx)。\n\n### 2. 美联储公布12月会议纪要：后续加息仍是多数人的基准判断\n\n**时间：**2026-12-30 14:00 EST公布（北京时间12月31日03:00）；会议为12月8—9日。\n\n新公布的纪要显示，12月会议支持将联邦基金利率目标区间上调25个基点至4.00%—4.25%；这是对当时决策的记录，并非12月30日再次加息。几乎所有与会者认为，按各自基准展望，后续进一步上调利率可能仍属适当；多数人判断向2%通胀目标的进展已停滞。纪要还将数据中心建设引致的价格压力列为通胀上行风险之一。\n\n**为什么值得关注：**对科技企业融资和成长股估值，不能只看AI资本开支增长，也要观察利率与通胀约束。纪要反映会议时点判断，不能当作2027年加息承诺或股票涨跌预测。\n\n**重要性：4/5。**最新公布的美国货币政策一手信息，影响全球资金成本与科技资产定价。\n\n![美国联邦储备委员会官方标识](https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg)\n\n配图说明：美联储官网配图；机构标识，非本次会议照片。 [图片出处](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm)\n\n**来源：**[美联储：公布12月8—9日会议纪要](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm)；[FOMC会议纪要全文](https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm)。\n\n### 3. Ansible Galaxy 恢复下载，上传仍关闭且全部令牌作废\n\n**时间：**2026-12-30 15:30 UTC更新（北京时间23:30）。\n\nAnsible 官方社区更新称，Community Galaxy 已检查生产数据库内全部 collection 与 role 制品，并与磁盘副本、校验和比对，未观察到损坏或篡改证据。服务现恢复下载，上传仍禁用，完整审查和全面恢复工作继续。维护方同时使所有 Web UI 会话、GalaxyNG GitHub App 会话和 GALAXY_TOKENS 失效；需要登录的用户须重新授权，需使用令牌者须重新生成。\n\n**为什么值得关注：**依赖 Galaxy 的自动化流水线可重新核实下载恢复情况，发布流程则仍受限制；令牌轮换也需同步到相关集成。该公告针对 Ansible Community Galaxy，不能泛化为所有 Ansible 服务已完全恢复或不存在任何风险。\n\n**重要性：4/5。**基础设施自动化的重要公共依赖发生服务状态与认证变更，直接影响CI与发布。\n\n![Ansible 官方社区论坛标识](https://us1.discourse-cdn.com/ansible/original/1X/b8676421f084918d4562d94778a82de5cc08fe98.png)\n\n配图说明：官方论坛品牌标识，非服务监控截图。 [图片出处](https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041/66)\n\n**来源：**[Ansible维护方：12月30日15:30 UTC状态更新（第66帖）](https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041/66)。\n\n### 4. FastAPI 0.169.0 原生接入 MCP，现有 HTTP 鉴权不会自动继承\n\n**时间：**2026-12-27发布（近七天补充）。\n\nFastAPI 0.169.0 正式加入基于 FastMCP 的 MCP 支持，可用 app.mcp() 创建默认位于 /mcp 的服务，并从工具函数的类型注解和文档生成工具说明。简单业务函数可同时作为 HTTP API 路由和 MCP 工具。官方文档特别说明：FastAPI 的依赖注入及全局鉴权依赖不会自动作用于 MCP 工具，需要单独配置 FastMCP 身份验证与依赖。\n\n**为什么值得关注：**这降低了将已有 Python 后端开放给智能体的改造成本。上线前要分别验证 HTTP 与 MCP 的访问权限，避免把“API已鉴权”等同于“工具也已鉴权”。\n\n**重要性：3/5。**主流Python框架的正式功能更新，具有明确开发实践价值，影响范围以采用该集成的项目为主。\n\n![FastAPI 0.169.0 GitHub发布卡片](https://opengraph.githubassets.com/fa8175e84567ac0c067438c18460ed50dd9961e45b9402370ed03f3acf22270e/fastapi/fastapi/releases/tag/0.169.0)\n\n配图说明：GitHub实际发布页面的版本卡片。 [图片出处](https://github.com/fastapi/fastapi/releases/tag/0.169.0)\n\n**来源：**[FastAPI 0.169.0 GitHub发布记录](https://github.com/fastapi/fastapi/releases/tag/0.169.0)；[FastAPI官方MCP教程与鉴权说明](https://fastapi.tiangolo.com/tutorial/mcp/)。\n\n### 5. Steam 2026 年榜上线：收入与玩家榜分开看，最终数据仍待更新\n\n**时间：**2026-12-29上线；12月30日GamesBeat报道（近七天补充）。\n\nValve 已上线 Steam 2026 年度榜单，覆盖畅销、新作、最多游玩、Steam Deck、Steam Machine、手柄、VR及试玩版等类别。官方页面明确，畅销榜按2026年收入划分档位，同档位内随机排列；最多游玩榜按年度独立玩家衡量。畅销榜注明当前列表生成于12月1日，将于2027年1月1日更新最终数据，因此此刻不能把它当作完整年度最终排名。\n\n**为什么值得关注：**对PC与独立游戏开发者，它提供了收入表现、触达人数和设备适配的不同参照。收入档位不等于销量、利润或品质评价，比较项目时也应区分游戏类型与商业模式。\n\n**重要性：3/5。**平台一手年度商业与用户行为资料，对开发和发行复盘有用，但当前仍有暂定口径。\n\n![Steam 2026年度榜单相关游戏封面拼图](https://gamesbeat.com/wp-content/uploads/2026/12/steam.jpg)\n\n配图说明：GamesBeat配图，图片署名Valve；并非按名次排列。 [图片出处](https://gamesbeat.com/steam-2026-charts-highlighting-the-years-top-selling-and-most-played-games/)\n\n**来源：**[Steam官方2026年度榜单与统计口径](https://store.steampowered.com/charts/bestofyear/2026)；[GamesBeat：Steam 2026年度榜单（12月30日）](https://gamesbeat.com/steam-2026-charts-highlighting-the-years-top-selling-and-most-played-games/)。\n\n## 今日观察\n\nAI服务与开发工具正在共享更多代码、凭据和调用入口，接入便利性应与权限边界一同评估。宏观纪要与Steam年榜都具有明确时点限制，适合跟踪变化，不宜据此直接推导投资收益或游戏成功概率。\n\n检索与生成记录：生成时间：2026-12-31T01:02:44Z（Asia/Shanghai：2026-12-31 09:02:44）。主要检索最近24小时（2026-12-30 09:02至12-31 09:02，北京时间），并补充最近7天尚未收录的重要事件。通过GitHub连接读取归档规范、目录、索引和近期月文件，按近7天已归档新闻去重。综合检索中英文科技与商业媒体、官方公告、API/框架文档、GitHub发布记录、游戏商店和美联储原文；技术研究动态作为线索检索，本次未选入研究论文。Google为12月29日披露、FastAPI为12月27日发布、Steam为12月29日上线，均明确标注补充日期。五张图片均实际HTTPS GET成功并解码核对；机构标识只作相关主体示意。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间：2026-12-31T01:02:44Z（Asia/Shanghai：2026-12-31 09:02:44）。主要检索最近24小时（2026-12-30 09:02至12-31 09:02，北京时间），并补充最近7天尚未收录的重要事件。通过GitHub连接读取归档规范、目录、索引和近期月文件，按近7天已归档新闻去重。综合检索中英文科技与商业媒体、官方公告、API/框架文档、GitHub发布记录、游戏商店和美联储原文；技术研究动态作为线索检索，本次未选入研究论文。Google为12月29日披露、FastAPI为12月27日发布、Steam为12月29日上线，均明确标注补充日期。五张图片均实际HTTPS GET成功并解码核对；机构标识只作相关主体示意。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2026-12-31-google",
+          "title": "Google 披露 Gemini 测试环境代码被窃，称暂无用户数据受侵迹象",
+          "category": "AI / 大模型",
+          "publishedAt": "2026-12-29（官方披露；事件发生于12月24—25日，近七天补充）",
+          "summary": "Google 证实，攻击者利用涉及员工凭据的漏洞进入独立云测试环境，取得 Gemini 4 Hydrogen、Gemini 4 Carbon 两个已广泛提供模型版本的代码副本。公司称已阻断访问，目前未见模型被篡改、内部人员参与或客户、用户及训练数据遭未授权访问的迹象，产品正常运行。公告没有披露代码外流的完整范围，不能据此断言模型权重已全部泄露；上述调查结论仍属公司披露。",
+          "analysis": "对模型与智能体团队，测试环境中的凭据、代码访问和审计应纳入核心资产保护。这是已确认的代码窃取事件，后续应关注调查范围是否扩大。",
+          "importance": 4,
+          "importanceReason": "头部模型公司的已确认安全事件，直接影响模型资产与开发环境治理。",
+          "tags": [
+            "Google",
+            "Gemini",
+            "AI安全",
+            "开发环境"
+          ],
+          "sources": [
+            {
+              "title": "Google 安全团队公告",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "title": "中央社：Google证实AI模型代码遭窃（12月30日）",
+              "url": "https://www.cna.com.tw/news/ait/202612300006.aspx"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+              "alt": "Google 官方公告所配品牌标识",
+              "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+              "caption": "官方公告配图；品牌示意，并非入侵现场。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-31-fed",
+          "title": "美联储公布12月会议纪要：后续加息仍是多数人的基准判断",
+          "category": "财经 / 市场",
+          "publishedAt": "2026-12-30 14:00 EST公布（北京时间12月31日03:00）；会议为12月8—9日",
+          "summary": "新公布的纪要显示，12月会议支持将联邦基金利率目标区间上调25个基点至4.00%—4.25%；这是对当时决策的记录，并非12月30日再次加息。几乎所有与会者认为，按各自基准展望，后续进一步上调利率可能仍属适当；多数人判断向2%通胀目标的进展已停滞。纪要还将数据中心建设引致的价格压力列为通胀上行风险之一。",
+          "analysis": "对科技企业融资和成长股估值，不能只看AI资本开支增长，也要观察利率与通胀约束。纪要反映会议时点判断，不能当作2027年加息承诺或股票涨跌预测。",
+          "importance": 4,
+          "importanceReason": "最新公布的美国货币政策一手信息，影响全球资金成本与科技资产定价。",
+          "tags": [
+            "美联储",
+            "FOMC",
+            "利率",
+            "通胀",
+            "AI资本开支"
+          ],
+          "sources": [
+            {
+              "title": "美联储：公布12月8—9日会议纪要",
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+            },
+            {
+              "title": "FOMC会议纪要全文",
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+              "alt": "美国联邦储备委员会官方标识",
+              "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+              "caption": "美联储官网配图；机构标识，非本次会议照片。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-31-ansible",
+          "title": "Ansible Galaxy 恢复下载，上传仍关闭且全部令牌作废",
+          "category": "软件工程 / 开源",
+          "publishedAt": "2026-12-30 15:30 UTC更新（北京时间23:30）",
+          "summary": "Ansible 官方社区更新称，Community Galaxy 已检查生产数据库内全部 collection 与 role 制品，并与磁盘副本、校验和比对，未观察到损坏或篡改证据。服务现恢复下载，上传仍禁用，完整审查和全面恢复工作继续。维护方同时使所有 Web UI 会话、GalaxyNG GitHub App 会话和 GALAXY_TOKENS 失效；需要登录的用户须重新授权，需使用令牌者须重新生成。",
+          "analysis": "依赖 Galaxy 的自动化流水线可重新核实下载恢复情况，发布流程则仍受限制；令牌轮换也需同步到相关集成。该公告针对 Ansible Community Galaxy，不能泛化为所有 Ansible 服务已完全恢复或不存在任何风险。",
+          "importance": 4,
+          "importanceReason": "基础设施自动化的重要公共依赖发生服务状态与认证变更，直接影响CI与发布。",
+          "tags": [
+            "Ansible",
+            "Galaxy",
+            "CI/CD",
+            "供应链安全",
+            "开源"
+          ],
+          "sources": [
+            {
+              "title": "Ansible维护方：12月30日15:30 UTC状态更新（第66帖）",
+              "url": "https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041/66"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://us1.discourse-cdn.com/ansible/original/1X/b8676421f084918d4562d94778a82de5cc08fe98.png",
+              "alt": "Ansible 官方社区论坛标识",
+              "sourceUrl": "https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041/66",
+              "caption": "官方论坛品牌标识，非服务监控截图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-31-fastapi",
+          "title": "FastAPI 0.169.0 原生接入 MCP，现有 HTTP 鉴权不会自动继承",
+          "category": "开发工具 / 智能体",
+          "publishedAt": "2026-12-27发布（近七天补充）",
+          "summary": "FastAPI 0.169.0 正式加入基于 FastMCP 的 MCP 支持，可用 app.mcp() 创建默认位于 /mcp 的服务，并从工具函数的类型注解和文档生成工具说明。简单业务函数可同时作为 HTTP API 路由和 MCP 工具。官方文档特别说明：FastAPI 的依赖注入及全局鉴权依赖不会自动作用于 MCP 工具，需要单独配置 FastMCP 身份验证与依赖。",
+          "analysis": "这降低了将已有 Python 后端开放给智能体的改造成本。上线前要分别验证 HTTP 与 MCP 的访问权限，避免把“API已鉴权”等同于“工具也已鉴权”。",
+          "importance": 3,
+          "importanceReason": "主流Python框架的正式功能更新，具有明确开发实践价值，影响范围以采用该集成的项目为主。",
+          "tags": [
+            "FastAPI",
+            "0.169.0",
+            "MCP",
+            "FastMCP",
+            "Python",
+            "智能体"
+          ],
+          "sources": [
+            {
+              "title": "FastAPI 0.169.0 GitHub发布记录",
+              "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0"
+            },
+            {
+              "title": "FastAPI官方MCP教程与鉴权说明",
+              "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/fa8175e84567ac0c067438c18460ed50dd9961e45b9402370ed03f3acf22270e/fastapi/fastapi/releases/tag/0.169.0",
+              "alt": "FastAPI 0.169.0 GitHub发布卡片",
+              "sourceUrl": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+              "caption": "GitHub实际发布页面的版本卡片。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2026-12-31-steam",
+          "title": "Steam 2026 年榜上线：收入与玩家榜分开看，最终数据仍待更新",
+          "category": "游戏 / 行业",
+          "publishedAt": "2026-12-29上线；12月30日GamesBeat报道（近七天补充）",
+          "summary": "Valve 已上线 Steam 2026 年度榜单，覆盖畅销、新作、最多游玩、Steam Deck、Steam Machine、手柄、VR及试玩版等类别。官方页面明确，畅销榜按2026年收入划分档位，同档位内随机排列；最多游玩榜按年度独立玩家衡量。畅销榜注明当前列表生成于12月1日，将于2027年1月1日更新最终数据，因此此刻不能把它当作完整年度最终排名。",
+          "analysis": "对PC与独立游戏开发者，它提供了收入表现、触达人数和设备适配的不同参照。收入档位不等于销量、利润或品质评价，比较项目时也应区分游戏类型与商业模式。",
+          "importance": 3,
+          "importanceReason": "平台一手年度商业与用户行为资料，对开发和发行复盘有用，但当前仍有暂定口径。",
+          "tags": [
+            "Steam",
+            "Valve",
+            "PC游戏",
+            "独立游戏",
+            "年度榜单"
+          ],
+          "sources": [
+            {
+              "title": "Steam官方2026年度榜单与统计口径",
+              "url": "https://store.steampowered.com/charts/bestofyear/2026"
+            },
+            {
+              "title": "GamesBeat：Steam 2026年度榜单（12月30日）",
+              "url": "https://gamesbeat.com/steam-2026-charts-highlighting-the-years-top-selling-and-most-played-games/"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://gamesbeat.com/wp-content/uploads/2026/12/steam.jpg",
+              "alt": "Steam 2026年度榜单相关游戏封面拼图",
+              "sourceUrl": "https://gamesbeat.com/steam-2026-charts-highlighting-the-years-top-selling-and-most-played-games/",
+              "caption": "GamesBeat配图，图片署名Valve；并非按名次排列。"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "daily-brief-2026-12-29",
       "collectionId": "daily-brief",
