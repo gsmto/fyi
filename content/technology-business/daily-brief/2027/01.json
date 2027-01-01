@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "daily-brief",
+  "month": "2027-01",
+  "updatedAt": "2027-01-01T01:03:51Z",
+  "briefs": [
+    {
+      "id": "daily-brief-2027-01-01",
+      "collectionId": "daily-brief",
+      "date": "2027-01-01",
+      "title": "最新资讯｜2027-01-01",
+      "summary": "新年首日精选：12月PMI、Qwen Code权限与工作流更新、图像编辑模型、华为算力供应披露及LastKV开源研究。",
+      "analysis": "需求改善的分化与算力供给约束并存；对开发实践，更值得验证的是工具权限、素材编辑总成本和真实并发收益。",
+      "rawText": "# 最新资讯｜2027-01-01\n\n截至北京时间2027年1月1日09:03。共5条，近七天补充均标明原始日期。\n\n## 今日精选\n\n### 1. 中国12月制造业PMI升至49.5%，生产回升但新订单仍弱\n\n**时间：**2026-12-31 09:30发布；统计期为2026年12月。\n\n国家统计局公布，经季节调整的制造业PMI为49.5%，较11月上升0.1个百分点，仍低于50%临界点；生产指数升至51.2%，新订单指数则降至49.3%。大型企业PMI升至50.8%，中、小型企业分别降至48.1%和47.0%，显示恢复并不均衡。非制造业商务活动指数为50.0%，较上月提高0.3个百分点。\n\n**为什么值得关注：**对企业预算和投资观察，生产改善尚不能等同于需求全面复苏，应继续跟踪订单与中小企业景气。PMI是月度调查扩散指数，不是产值增长率，也不能据此预测某类资产涨跌。\n\n**重要性：4/5。**最新全国宏观先行指标，对需求、经营和市场预期有广泛参考价值。\n\n![国家统计局公布的制造业PMI月度走势图](https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482121224_ORIGIN.png)\n\n官方原图，经季节调整；2026年12月为49.5%。 [图片出处](https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html)\n\n**来源：**[国家统计局：2026年12月中国采购经理指数运行情况](https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html)。\n\n### 2. Qwen Code 0.35.1：SDK默认询问权限，工作流可先预览\n\n**时间：**2026-12-31 01:38 UTC发布（北京时间09:38）。\n\nQwen Code 0.35.1正式发布：在支持该能力的CLI中，TypeScript、Python SDK的stream-JSON会话默认使用Ask Permissions，显式设置仍优先。Web Shell新增保存工作流的输入与阶段预览，并展示进度、词元用量、审批和失败信息；跨工作区委派可把任务发送到目标会话并回传结果。版本还改进Auto模式对常规本地只读操作的处理，发布说明称暂无已知破坏性变更。\n\n**为什么值得关注：**嵌入SDK的团队应核对升级后的权限交互与显式配置，避免无人值守流程意外等待审批。更清晰的工作流预览有助于在执行前检查任务范围，但不代表所有操作都会获得自动授权。\n\n**重要性：4/5。**正式工具版本改变默认权限行为，同时改善可审查的任务执行流程。\n\n![Qwen Code v0.35.1 GitHub发布卡片](https://opengraph.githubassets.com/d8f1df5a51103eab39542c2b899553ce9d44abc31ebcca4d6de1951ac1e7ba25/QwenLM/qwen-code/releases/tag/v0.35.1)\n\n实际版本页面的公开预览图。 [图片出处](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1)\n\n**来源：**[Qwen Code v0.35.1官方发布记录](https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1)。\n\n### 3. Qwen-Image-3.5提供多轮编辑与原生透明背景，计费需看输入张数\n\n**时间：**2026-12-30发布；近七天未收录补充。\n\nQwen-Image-3.5已通过托管服务提供文生图、图生图和连续编辑，单次最多支持10张参考图，支持带Alpha通道的RGBA输出。官方称超过100轮编辑仍可保持像素级一致性，这属于厂商展示与能力主张，不能视为任意素材下的独立验证结论。北京中国弹性区文档列出的输入价为0.05元/张，输出1K为0.08元/张、2K为0.16元/张，输入与输出分别计费。\n\n**为什么值得关注：**对Web界面、游戏精灵图和营销素材，透明背景与多参考图可减少抠图、合成步骤。接入时要按实际地区、输入张数和编辑轮次估算成本，并自行验证细节一致性与素材使用权。\n\n**重要性：3/5。**图像生产流程新增实用能力，有明确API渠道，但效果主张仍需项目实测。\n\n![Qwen官方发布页面的品牌标识](https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png)\n\n官方品牌示意；并非模型生成效果样张。 [图片出处](https://qwen.ai/blog?id=qwen-image-3.5)\n\n**来源：**[Qwen官方发布博文](https://qwen.ai/blog?id=qwen-image-3.5)；[千问AI平台：模型能力与分地域价格](https://platform.qianwenai.com/docs/models/qwen-image-3-5)；[阿里云Model Studio模型发布日志](https://www.alibabacloud.com/help/en/model-studio/newly-released-models)。\n\n### 4. 华为预计年收入首次超万亿元，称昇腾950开始规模服务客户\n\n**时间：**2026-12-30披露；近七天未收录补充。\n\n华为轮值董事长徐直军在2027年新年致辞中表示，2026年销售收入预计超过1万亿元人民币，并称昇腾950系列已开始规模服务互联网企业和模型公司。公司将2027年的资源重点指向AI算力基础设施和供应瓶颈，基础软件与工具链继续走开源、开放路线。致辞同时提示先进制程、底层装备及材料可能长期紧张；收入为公司预估，并非经审计年报。\n\n**为什么值得关注：**这为观察中国AI算力供给提供了新的公司层面信号，但公告没有给出芯片交付量、客户清单或可比性能数据。采购和部署决策仍需结合具体集群可用性、软件兼容与长期供货承诺。\n\n**重要性：4/5。**大型科技企业披露算力产品规模服务与年度经营预期，影响基础设施产业判断。\n\n![华为新年致辞页面所附徐直军肖像](https://www-file.huawei.com/dam/asset/view/9c7082d4b493420abd17c5cb1ed35684.jpg)\n\n官方页面人物照片；不是昇腾芯片实物图。 [图片出处](https://www.huawei.com/cn/special-release/new-year-message-2027)\n\n**来源：**[华为：2027年新年致辞](https://www.huawei.com/cn/special-release/new-year-message-2027)。\n\n### 5. LastKV开放单层共享KV方案：减少缓存不等于同比减少整机显存\n\n**时间：**LastKV-Qwen4-Preview权重于2026-12-30创建；近七天补充。\n\nLastKV开放了代码及语言、多模态、视频和3D相关检查点，核心是对较早的上下文块保留并跨层共享末层KV缓存。作者在Qwen4预览改造中报告，全局KV由每词元20 KiB降至2 KiB；这针对缓存部分，不是模型权重或整机显存缩小十倍。该方案需要训练或适配，作者也明确注意力复杂度仍为平方级，单流主要节省内存；目前应作为开源研究原型评估。\n\n**为什么值得关注：**它为长上下文智能体和生成式3D的并发瓶颈提供了可复现实验方向。作者的吞吐与质量数据尚不能替代独立验证，评估应同时测长程检索质量、实际显存和端到端时延。\n\n**重要性：3/5。**有代码与检查点的内存架构探索，实践潜力较大但仍受模型与测量条件限制。\n\n![LastKV作者绘制的逐层KV与末层共享KV架构对比](https://zefancai.com/images/lastkv/arch-risograph.webp)\n\n作者原图，用于说明方法，不是独立评测。 [图片出处](https://zefancai.com/en/blog/lastkv/)\n\n**来源：**[LastKV作者技术说明](https://zefancai.com/en/blog/lastkv/)；[LastKV官方GitHub仓库](https://github.com/Zefan-Cai/LastKV)；[预览权重及模型说明](https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview)。\n\n## 今日观察\n\n需求改善的分化与算力供给约束并存；对开发实践，更值得验证的是工具权限、素材编辑总成本和真实并发收益。\n\n检索与生成记录：生成时间：2027-01-01T01:03:51Z；检索截至北京时间2027-01-01 09:03。优先检索过去24小时，补充过去7天尚未收录的重要事件；已读取本栏目2026年9—12月归档，重点对最近7天去重。覆盖中英文官方产品文档、GitHub发布记录和开源社区、作者技术说明与权重元数据、国家统计局、华为公司公告及中文科技媒体线索。未发现需要优先于入选事项的已核实游戏重大新增，游戏开发相关价值体现在图像与3D技术。五张图片均从实际来源页面提取，HTTPS GET成功并解码核对。\n",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间：2027-01-01T01:03:51Z；检索截至北京时间2027-01-01 09:03。优先检索过去24小时，补充过去7天尚未收录的重要事件；已读取本栏目2026年9—12月归档，重点对最近7天去重。覆盖中英文官方产品文档、GitHub发布记录和开源社区、作者技术说明与权重元数据、国家统计局、华为公司公告及中文科技媒体线索。未发现需要优先于入选事项的已核实游戏重大新增，游戏开发相关价值体现在图像与3D技术。五张图片均从实际来源页面提取，HTTPS GET成功并解码核对。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2027-01-01-pmi",
+          "title": "中国12月制造业PMI升至49.5%，生产回升但新订单仍弱",
+          "category": "财经 / 市场",
+          "eventDate": "2026-12-31 09:30发布；统计期为2026年12月",
+          "summary": "国家统计局公布，经季节调整的制造业PMI为49.5%，较11月上升0.1个百分点，仍低于50%临界点；生产指数升至51.2%，新订单指数则降至49.3%。大型企业PMI升至50.8%，中、小型企业分别降至48.1%和47.0%，显示恢复并不均衡。非制造业商务活动指数为50.0%，较上月提高0.3个百分点。",
+          "analysis": "对企业预算和投资观察，生产改善尚不能等同于需求全面复苏，应继续跟踪订单与中小企业景气。PMI是月度调查扩散指数，不是产值增长率，也不能据此预测某类资产涨跌。",
+          "importance": 4,
+          "importanceReason": "最新全国宏观先行指标，对需求、经营和市场预期有广泛参考价值。",
+          "tags": [
+            "中国经济",
+            "PMI",
+            "制造业",
+            "需求"
+          ],
+          "sources": [
+            {
+              "title": "国家统计局：2026年12月中国采购经理指数运行情况",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/W020261231312482121224_ORIGIN.png",
+              "alt": "国家统计局公布的制造业PMI月度走势图",
+              "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+              "caption": "官方原图，经季节调整；2026年12月为49.5%。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-01-code",
+          "title": "Qwen Code 0.35.1：SDK默认询问权限，工作流可先预览",
+          "category": "软件工程 / 智能体",
+          "eventDate": "2026-12-31 01:38 UTC发布（北京时间09:38）",
+          "summary": "Qwen Code 0.35.1正式发布：在支持该能力的CLI中，TypeScript、Python SDK的stream-JSON会话默认使用Ask Permissions，显式设置仍优先。Web Shell新增保存工作流的输入与阶段预览，并展示进度、词元用量、审批和失败信息；跨工作区委派可把任务发送到目标会话并回传结果。版本还改进Auto模式对常规本地只读操作的处理，发布说明称暂无已知破坏性变更。",
+          "analysis": "嵌入SDK的团队应核对升级后的权限交互与显式配置，避免无人值守流程意外等待审批。更清晰的工作流预览有助于在执行前检查任务范围，但不代表所有操作都会获得自动授权。",
+          "importance": 4,
+          "importanceReason": "正式工具版本改变默认权限行为，同时改善可审查的任务执行流程。",
+          "tags": [
+            "Qwen Code",
+            "0.35.1",
+            "SDK",
+            "权限",
+            "工作流"
+          ],
+          "sources": [
+            {
+              "title": "Qwen Code v0.35.1官方发布记录",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/d8f1df5a51103eab39542c2b899553ce9d44abc31ebcca4d6de1951ac1e7ba25/QwenLM/qwen-code/releases/tag/v0.35.1",
+              "alt": "Qwen Code v0.35.1 GitHub发布卡片",
+              "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+              "caption": "实际版本页面的公开预览图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-01-qwen",
+          "title": "Qwen-Image-3.5提供多轮编辑与原生透明背景，计费需看输入张数",
+          "category": "AI / 产品",
+          "eventDate": "2026-12-30发布；近七天未收录补充",
+          "summary": "Qwen-Image-3.5已通过托管服务提供文生图、图生图和连续编辑，单次最多支持10张参考图，支持带Alpha通道的RGBA输出。官方称超过100轮编辑仍可保持像素级一致性，这属于厂商展示与能力主张，不能视为任意素材下的独立验证结论。北京中国弹性区文档列出的输入价为0.05元/张，输出1K为0.08元/张、2K为0.16元/张，输入与输出分别计费。",
+          "analysis": "对Web界面、游戏精灵图和营销素材，透明背景与多参考图可减少抠图、合成步骤。接入时要按实际地区、输入张数和编辑轮次估算成本，并自行验证细节一致性与素材使用权。",
+          "importance": 3,
+          "importanceReason": "图像生产流程新增实用能力，有明确API渠道，但效果主张仍需项目实测。",
+          "tags": [
+            "Qwen-Image-3.5",
+            "图像编辑",
+            "RGBA",
+            "游戏美术",
+            "API"
+          ],
+          "sources": [
+            {
+              "title": "Qwen官方发布博文",
+              "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+            },
+            {
+              "title": "千问AI平台：模型能力与分地域价格",
+              "url": "https://platform.qianwenai.com/docs/models/qwen-image-3-5"
+            },
+            {
+              "title": "阿里云Model Studio模型发布日志",
+              "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
+              "alt": "Qwen官方发布页面的品牌标识",
+              "sourceUrl": "https://qwen.ai/blog?id=qwen-image-3.5",
+              "caption": "官方品牌示意；并非模型生成效果样张。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-01-huawei",
+          "title": "华为预计年收入首次超万亿元，称昇腾950开始规模服务客户",
+          "category": "全球科技 / 商业",
+          "eventDate": "2026-12-30披露；近七天未收录补充",
+          "summary": "华为轮值董事长徐直军在2027年新年致辞中表示，2026年销售收入预计超过1万亿元人民币，并称昇腾950系列已开始规模服务互联网企业和模型公司。公司将2027年的资源重点指向AI算力基础设施和供应瓶颈，基础软件与工具链继续走开源、开放路线。致辞同时提示先进制程、底层装备及材料可能长期紧张；收入为公司预估，并非经审计年报。",
+          "analysis": "这为观察中国AI算力供给提供了新的公司层面信号，但公告没有给出芯片交付量、客户清单或可比性能数据。采购和部署决策仍需结合具体集群可用性、软件兼容与长期供货承诺。",
+          "importance": 4,
+          "importanceReason": "大型科技企业披露算力产品规模服务与年度经营预期，影响基础设施产业判断。",
+          "tags": [
+            "华为",
+            "昇腾950",
+            "AI算力",
+            "供应链",
+            "年度经营"
+          ],
+          "sources": [
+            {
+              "title": "华为：2027年新年致辞",
+              "url": "https://www.huawei.com/cn/special-release/new-year-message-2027"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www-file.huawei.com/dam/asset/view/9c7082d4b493420abd17c5cb1ed35684.jpg",
+              "alt": "华为新年致辞页面所附徐直军肖像",
+              "sourceUrl": "https://www.huawei.com/cn/special-release/new-year-message-2027",
+              "caption": "官方页面人物照片；不是昇腾芯片实物图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-01-lastkv",
+          "title": "LastKV开放单层共享KV方案：减少缓存不等于同比减少整机显存",
+          "category": "研究 / 开源",
+          "eventDate": "LastKV-Qwen4-Preview权重于2026-12-30创建；近七天补充",
+          "summary": "LastKV开放了代码及语言、多模态、视频和3D相关检查点，核心是对较早的上下文块保留并跨层共享末层KV缓存。作者在Qwen4预览改造中报告，全局KV由每词元20 KiB降至2 KiB；这针对缓存部分，不是模型权重或整机显存缩小十倍。该方案需要训练或适配，作者也明确注意力复杂度仍为平方级，单流主要节省内存；目前应作为开源研究原型评估。",
+          "analysis": "它为长上下文智能体和生成式3D的并发瓶颈提供了可复现实验方向。作者的吞吐与质量数据尚不能替代独立验证，评估应同时测长程检索质量、实际显存和端到端时延。",
+          "importance": 3,
+          "importanceReason": "有代码与检查点的内存架构探索，实践潜力较大但仍受模型与测量条件限制。",
+          "tags": [
+            "LastKV",
+            "KV缓存",
+            "长上下文",
+            "推理优化",
+            "3D",
+            "开源研究"
+          ],
+          "sources": [
+            {
+              "title": "LastKV作者技术说明",
+              "url": "https://zefancai.com/en/blog/lastkv/"
+            },
+            {
+              "title": "LastKV官方GitHub仓库",
+              "url": "https://github.com/Zefan-Cai/LastKV"
+            },
+            {
+              "title": "预览权重及模型说明",
+              "url": "https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://zefancai.com/images/lastkv/arch-risograph.webp",
+              "alt": "LastKV作者绘制的逐层KV与末层共享KV架构对比",
+              "sourceUrl": "https://zefancai.com/en/blog/lastkv/",
+              "caption": "作者原图，用于说明方法，不是独立评测。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
