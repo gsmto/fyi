@@ -2,8 +2,195 @@
   "schemaVersion": 1,
   "collectionId": "daily-brief",
   "month": "2027-01",
-  "updatedAt": "2027-01-01T01:03:51Z",
+  "updatedAt": "2027-01-02T01:04:47Z",
   "briefs": [
+    {
+      "id": "daily-brief-2027-01-02",
+      "collectionId": "daily-brief",
+      "date": "2027-01-02",
+      "title": "最新资讯｜2027-01-02",
+      "summary": "精选5条：Grok 5测试与定价、纽约AI规则生效、River基础模型权重、Meta研究Agent及新年游戏开发赛事。",
+      "analysis": "模型能力扩展正在与可用性、许可和安全治理同步变化。对开发团队，实际接入条件、证据可靠性与迭代成本比单一榜单或演示更值得核实。",
+      "completeness": "full",
+      "sourceConversation": "最新资讯",
+      "provenance": "生成时间：2027-01-02T01:04:47Z，北京时间2027-01-02 09:04:47。主要检索最近24小时，并补充最近7天未收录的重要事件；已通过GitHub连接读取规范、目录、索引及2026年9月至2027年1月月文件，重点对最近7天去重。覆盖中英文科技媒体、公司官方公告、纽约州政府原文、GitHub代码与仓库元数据、arXiv预印本及游戏赛事官网和可靠报道。Grok、River、RML仓库的12月31日日期均明确标注，DEC-MEM旧论文不包装为新论文；游戏赛事按1月1日启动收录。五张图片均从实际页面提取并HTTPS GET成功、解码核对。",
+      "score": 4,
+      "items": [
+        {
+          "id": "daily-brief-2027-01-02-grok",
+          "title": "Grok 5进入测试：API限申请开放，半价与百万上下文须分开看",
+          "category": "AI / 大模型",
+          "eventDate": "官方公告为2026-12-31；北京时间2027-01-01中文报道，近七天未收录补充",
+          "summary": "SpaceX Super Intelligence发布面向编程、工程与知识工作的Grok 5测试版，API访问需要申请，企业客户可联系客户团队。官方标准价为每百万词元输入2美元、输出6美元、缓存输入0.2美元，测试期间API价格减半；百万上下文被列为测试期后按标准价三倍提供的计划。公告强调自家工程基准成绩，这类厂商自测不能直接视为所有真实任务领先的独立结论。",
+          "analysis": "开发者多了一个工程智能体候选，但选型应先确认账号资格、测试期规则和任务实测。当前半价不能直接当作长期成本，计划中的长上下文也不能当成已普遍开放。",
+          "importance": 4,
+          "importanceReason": "头部模型新版本及API可用性、价格发生实质变化。",
+          "tags": [
+            "Grok 5",
+            "SpaceXSI",
+            "测试版",
+            "API价格",
+            "编程智能体"
+          ],
+          "sources": [
+            {
+              "title": "SpaceXSI：Introducing Grok 5",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "title": "IT之家：1月1日Grok 5相关报道",
+              "url": "https://www.ithome.com/1/050/731.htm"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+              "alt": "Grok 5官方发布封面",
+              "sourceUrl": "https://spacexsi.com/news/grok-5",
+              "caption": "官方发布图，非独立能力评测。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-02-ny",
+          "title": "纽约RAISE法案生效：前沿模型须报重大事件，大型开发者另有安全义务",
+          "category": "科技 / 监管",
+          "eventDate": "2027-01-01生效；纽约州州长办公室同日确认",
+          "summary": "纽约州确认RAISE法案已生效，适用的前沿AI开发者须在72小时内向DIGIT报告关键安全事件，事件如存在迫近的死亡或严重人身伤害风险，还须在24小时内通知适当主管机关。发布新模型或重大变更的前沿模型时须提供透明度报告；大型前沿开发者另须公开安全框架、提交季度灾难性风险评估并注册。州政府公布的已注册名单包括Anthropic、Google、Meta、Microsoft、OpenAI及SpaceXSI。",
+          "analysis": "这使安全披露、事故响应和风险评估成为受覆盖模型公司的持续运营要求，可能影响企业采购时要求的证明材料。它是纽约州针对法定前沿开发者的规则，不能泛化为所有应用开发者或全球统一义务。",
+          "importance": 4,
+          "importanceReason": "已生效的监管变化直接覆盖多家主要AI公司。",
+          "tags": [
+            "RAISE Act",
+            "纽约州",
+            "AI安全",
+            "透明度",
+            "企业采购"
+          ],
+          "sources": [
+            {
+              "title": "纽约州州长办公室：RAISE法案现已生效",
+              "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://www.dfs.ny.gov/sites/default/files/media/2026/09/AI-Safety.jpg",
+              "alt": "纽约州金融服务部门的AI安全主题配图",
+              "sourceUrl": "https://www.einpresswire.com/article/966098595/governor-hochul-holds-ai-developers-accountable-as-new-york-s-nation-leading-raise-act-now-in-effect",
+              "caption": "州金融服务部门发布稿所用AI安全示意图，不是实际事故照片。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-02-river",
+          "title": "River-1-Base开放权重：2.66万亿总参数，激活量不代表部署内存",
+          "category": "AI / 开放权重",
+          "eventDate": "2026-12-31发布；近七天未收录补充",
+          "summary": "River开放River-1-Base权重，披露总参数2.66万亿、每词元激活528亿，原生上下文约100万词元。它是尚未完成指令微调或强化学习后训练的基础模型，不能等同于可直接替代聊天助手的成品。团队报告由4人在约60天内完成项目，其效率与能力比较仍属发布方测试；权重采用自定义River许可，分发衍生或下游模型须在名称中包含River。",
+          "analysis": "这为具备大规模算力的团队提供了后训练底座和稀疏架构参考。激活参数主要关系到计算量，不能据此推断整套权重适合个人电脑；商业采用前仍应审阅完整许可与部署成本。",
+          "importance": 4,
+          "importanceReason": "大规模基础模型实际开放权重，对可控部署和后训练生态有价值。",
+          "tags": [
+            "River-1-Base",
+            "MoE",
+            "基础模型",
+            "开放权重",
+            "后训练"
+          ],
+          "sources": [
+            {
+              "title": "River官方发布与架构说明",
+              "url": "https://river.ai/river-1-base"
+            },
+            {
+              "title": "Hugging Face权重入口",
+              "url": "https://huggingface.co/riverai-org/River-1-Base"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+              "alt": "River-1-Base官方训练效率发布图",
+              "sourceUrl": "https://river.ai/river-1-base",
+              "caption": "图中比较为发布方自测与计算口径，非独立验证。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-02-rml",
+          "title": "Meta发布RML-Agent代码：先判断实验为何失败，再决定是否放弃假设",
+          "category": "软件工程 / 研究智能体",
+          "eventDate": "GitHub仓库创建于2026-12-31；近七天补充。相关DEC-MEM预印本12月8日提交、12月20日修订",
+          "summary": "Meta的RML-Agent仓库收集两类实验可靠性方法：DEC-MEM区分假设错误、执行环境问题、计算不足与指标错误后再写入记忆；REPRISE用新的随机种子复测看似成功的候选。仓库将DEC-MEM标为完成、REPRISE标为进行中，并注明受控评估依赖的数据表尚未包含在本次发布中。代码采用CC BY-NC 4.0非商业许可，相关研究仍为预印本。",
+          "analysis": "对自动调参、代码实验和研究型Agent，失败归因与成功复测比只存最终分数更有参考价值。应把它视为研究方法与代码发布，不能声称已经完整复现，也不应直接按普通商业开源组件使用。",
+          "importance": 3,
+          "importanceReason": "有实际代码的Agent可靠性方法，但复现材料与商用许可存在明确限制。",
+          "tags": [
+            "Meta",
+            "RML-Agent",
+            "DEC-MEM",
+            "REPRISE",
+            "实验复现",
+            "非商业许可"
+          ],
+          "sources": [
+            {
+              "title": "Meta官方RML-Agent仓库",
+              "url": "https://github.com/facebookresearch/rml-agent"
+            },
+            {
+              "title": "DEC-MEM预印本及版本日期",
+              "url": "https://arxiv.org/abs/2612.14007"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://opengraph.githubassets.com/6bfe0908ac083d12f703669ef7b6ad3b13c9cf767d2639c5fcab6e00cf9e06be/facebookresearch/rml-agent",
+              "alt": "facebookresearch/rml-agent官方GitHub仓库卡片",
+              "sourceUrl": "https://github.com/facebookresearch/rml-agent",
+              "caption": "仓库公开预览图。"
+            }
+          ]
+        },
+        {
+          "id": "daily-brief-2027-01-02-jam",
+          "title": "10万美元游戏开发赛事启动：AI工具可选，需披露使用情况",
+          "category": "游戏开发 / 行业",
+          "eventDate": "2026-12-30公布；制作期自2027-01-01美国中部时间开始，作为当前启动事件收录",
+          "summary": "Asmongold Initiative Game Jam启动为期约一个月的原型开发赛事，设10万美元现金奖励及其他奖励，主办方确认活动持续至2月1日决赛。赛事报道列明提交截止为1月28日23:59美国中部时间，仅接收赛事期间新制作的游戏，团队规模、主题与引擎不限。AI工具并非强制，但参赛者须列明所用AI工具或声明未使用；参赛与投票均要求年满18岁。",
+          "analysis": "它提供了观察AI辅助游戏从单次演示走向持续迭代的公开样本，值得跟踪成品的可玩性与稳定性。参赛前应核对主办方现行完整规则和素材权利，奖金与流量不代表商业发行成功。",
+          "importance": 3,
+          "importanceReason": "对独立开发和AI辅助原型实践有具体参与窗口，影响范围主要在赛事与社区。",
+          "tags": [
+            "Game Jam",
+            "独立游戏",
+            "AI辅助开发",
+            "原型",
+            "比赛"
+          ],
+          "sources": [
+            {
+              "title": "赛事官方网站",
+              "url": "https://joinaigamejam.com/"
+            },
+            {
+              "title": "Inven Global：赛事日期、奖励及参赛规则",
+              "url": "https://labs.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://joinaigamejam.com/assets/jam-2027.jpg",
+              "alt": "游戏开发赛事官方海报：骑士与猫眺望城堡",
+              "sourceUrl": "https://joinaigamejam.com/",
+              "caption": "主办方公开赛事海报，非参赛游戏实机画面。"
+            }
+          ]
+        }
+      ],
+      "rawText": "# 最新资讯｜2027-01-02\n\n截至北京时间2027年1月2日09:04。假期新增较少，精选5条；近七天补充明确注明事件日期，避免将旧公告写成今日发布。\n\n## 今日精选\n\n### 1. Grok 5进入测试：API限申请开放，半价与百万上下文须分开看\n\n**时间：**官方公告为2026-12-31；北京时间2027-01-01中文报道，近七天未收录补充。\n\nSpaceX Super Intelligence发布面向编程、工程与知识工作的Grok 5测试版，API访问需要申请，企业客户可联系客户团队。官方标准价为每百万词元输入2美元、输出6美元、缓存输入0.2美元，测试期间API价格减半；百万上下文被列为测试期后按标准价三倍提供的计划。公告强调自家工程基准成绩，这类厂商自测不能直接视为所有真实任务领先的独立结论。\n\n**为什么值得关注：**开发者多了一个工程智能体候选，但选型应先确认账号资格、测试期规则和任务实测。当前半价不能直接当作长期成本，计划中的长上下文也不能当成已普遍开放。\n\n**重要性：4/5。**头部模型新版本及API可用性、价格发生实质变化。\n\n![Grok 5官方发布封面](https://spacexsi.com/images/news-covers/cards/grok-5.png)\n\n官方发布图，非独立能力评测。 [图片出处](https://spacexsi.com/news/grok-5)\n\n**来源：**[SpaceXSI：Introducing Grok 5](https://spacexsi.com/news/grok-5)；[IT之家：1月1日Grok 5相关报道](https://www.ithome.com/1/050/731.htm)。\n\n### 2. 纽约RAISE法案生效：前沿模型须报重大事件，大型开发者另有安全义务\n\n**时间：**2027-01-01生效；纽约州州长办公室同日确认。\n\n纽约州确认RAISE法案已生效，适用的前沿AI开发者须在72小时内向DIGIT报告关键安全事件，事件如存在迫近的死亡或严重人身伤害风险，还须在24小时内通知适当主管机关。发布新模型或重大变更的前沿模型时须提供透明度报告；大型前沿开发者另须公开安全框架、提交季度灾难性风险评估并注册。州政府公布的已注册名单包括Anthropic、Google、Meta、Microsoft、OpenAI及SpaceXSI。\n\n**为什么值得关注：**这使安全披露、事故响应和风险评估成为受覆盖模型公司的持续运营要求，可能影响企业采购时要求的证明材料。它是纽约州针对法定前沿开发者的规则，不能泛化为所有应用开发者或全球统一义务。\n\n**重要性：4/5。**已生效的监管变化直接覆盖多家主要AI公司。\n\n![纽约州金融服务部门的AI安全主题配图](https://www.dfs.ny.gov/sites/default/files/media/2026/09/AI-Safety.jpg)\n\n州金融服务部门发布稿所用AI安全示意图，不是实际事故照片。 [图片出处](https://www.einpresswire.com/article/966098595/governor-hochul-holds-ai-developers-accountable-as-new-york-s-nation-leading-raise-act-now-in-effect)\n\n**来源：**[纽约州州长办公室：RAISE法案现已生效](https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect)。\n\n### 3. River-1-Base开放权重：2.66万亿总参数，激活量不代表部署内存\n\n**时间：**2026-12-31发布；近七天未收录补充。\n\nRiver开放River-1-Base权重，披露总参数2.66万亿、每词元激活528亿，原生上下文约100万词元。它是尚未完成指令微调或强化学习后训练的基础模型，不能等同于可直接替代聊天助手的成品。团队报告由4人在约60天内完成项目，其效率与能力比较仍属发布方测试；权重采用自定义River许可，分发衍生或下游模型须在名称中包含River。\n\n**为什么值得关注：**这为具备大规模算力的团队提供了后训练底座和稀疏架构参考。激活参数主要关系到计算量，不能据此推断整套权重适合个人电脑；商业采用前仍应审阅完整许可与部署成本。\n\n**重要性：4/5。**大规模基础模型实际开放权重，对可控部署和后训练生态有价值。\n\n![River-1-Base官方训练效率发布图](https://river.ai/assets/river-1-base-og.jpg?v=4)\n\n图中比较为发布方自测与计算口径，非独立验证。 [图片出处](https://river.ai/river-1-base)\n\n**来源：**[River官方发布与架构说明](https://river.ai/river-1-base)；[Hugging Face权重入口](https://huggingface.co/riverai-org/River-1-Base)。\n\n### 4. Meta发布RML-Agent代码：先判断实验为何失败，再决定是否放弃假设\n\n**时间：**GitHub仓库创建于2026-12-31；近七天补充。相关DEC-MEM预印本12月8日提交、12月20日修订。\n\nMeta的RML-Agent仓库收集两类实验可靠性方法：DEC-MEM区分假设错误、执行环境问题、计算不足与指标错误后再写入记忆；REPRISE用新的随机种子复测看似成功的候选。仓库将DEC-MEM标为完成、REPRISE标为进行中，并注明受控评估依赖的数据表尚未包含在本次发布中。代码采用CC BY-NC 4.0非商业许可，相关研究仍为预印本。\n\n**为什么值得关注：**对自动调参、代码实验和研究型Agent，失败归因与成功复测比只存最终分数更有参考价值。应把它视为研究方法与代码发布，不能声称已经完整复现，也不应直接按普通商业开源组件使用。\n\n**重要性：3/5。**有实际代码的Agent可靠性方法，但复现材料与商用许可存在明确限制。\n\n![facebookresearch/rml-agent官方GitHub仓库卡片](https://opengraph.githubassets.com/6bfe0908ac083d12f703669ef7b6ad3b13c9cf767d2639c5fcab6e00cf9e06be/facebookresearch/rml-agent)\n\n仓库公开预览图。 [图片出处](https://github.com/facebookresearch/rml-agent)\n\n**来源：**[Meta官方RML-Agent仓库](https://github.com/facebookresearch/rml-agent)；[DEC-MEM预印本及版本日期](https://arxiv.org/abs/2612.14007)。\n\n### 5. 10万美元游戏开发赛事启动：AI工具可选，需披露使用情况\n\n**时间：**2026-12-30公布；制作期自2027-01-01美国中部时间开始，作为当前启动事件收录。\n\nAsmongold Initiative Game Jam启动为期约一个月的原型开发赛事，设10万美元现金奖励及其他奖励，主办方确认活动持续至2月1日决赛。赛事报道列明提交截止为1月28日23:59美国中部时间，仅接收赛事期间新制作的游戏，团队规模、主题与引擎不限。AI工具并非强制，但参赛者须列明所用AI工具或声明未使用；参赛与投票均要求年满18岁。\n\n**为什么值得关注：**它提供了观察AI辅助游戏从单次演示走向持续迭代的公开样本，值得跟踪成品的可玩性与稳定性。参赛前应核对主办方现行完整规则和素材权利，奖金与流量不代表商业发行成功。\n\n**重要性：3/5。**对独立开发和AI辅助原型实践有具体参与窗口，影响范围主要在赛事与社区。\n\n![游戏开发赛事官方海报：骑士与猫眺望城堡](https://joinaigamejam.com/assets/jam-2027.jpg)\n\n主办方公开赛事海报，非参赛游戏实机画面。 [图片出处](https://joinaigamejam.com/)\n\n**来源：**[赛事官方网站](https://joinaigamejam.com/)；[Inven Global：赛事日期、奖励及参赛规则](https://labs.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam)。\n\n## 今日观察\n\n模型能力扩展正在与可用性、许可和安全治理同步变化。对开发团队，实际接入条件、证据可靠性与迭代成本比单一榜单或演示更值得核实。\n\n检索记录：生成时间：2027-01-02T01:04:47Z，北京时间2027-01-02 09:04:47。主要检索最近24小时，并补充最近7天未收录的重要事件；已通过GitHub连接读取规范、目录、索引及2026年9月至2027年1月月文件，重点对最近7天去重。覆盖中英文科技媒体、公司官方公告、纽约州政府原文、GitHub代码与仓库元数据、arXiv预印本及游戏赛事官网和可靠报道。Grok、River、RML仓库的12月31日日期均明确标注，DEC-MEM旧论文不包装为新论文；游戏赛事按1月1日启动收录。五张图片均从实际页面提取并HTTPS GET成功、解码核对。\n"
+    },
     {
       "id": "daily-brief-2027-01-01",
       "collectionId": "daily-brief",
